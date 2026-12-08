@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudia: Prótesis sobre implantes</title>
+<meta name="claude:search" content="Página de estudio del módulo Prótesis sobre implantes de 2º de Prótesis Dentales. Resúmenes cortos por tema y apartado y tests de cuatro opciones con corrección, nota por tema y repaso de fallos. Estética de libreta cuadriculada con subrayador y un temporizador pomodoro flotante.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--grid:#e6ebf6;--ink:#1a1c2b;--soft:#5b6075;--pen:#2340d8;--hl:#ffe14d;--pink:#e0307f;--ok:#11865a;--card:#fff;--line:#cfd6e6}
+@media (prefers-color-scheme:dark){:root{--bg:#13151d;--grid:#1f2333;--ink:#eef0f8;--soft:#a6abc2;--pen:#8fa2ff;--pink:#ff7ab6;--ok:#4fd69c;--card:#1a1d29;--line:#2c3146}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;overflow-x:hidden}
+main{max-width:860px;margin:0 auto;padding:22px 14px 120px}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(28px,6vw,44px)}h2{font-size:24px;margin-bottom:8px}h3{font-size:19px}
+.mark{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);color:inherit}
+.lead{color:var(--soft);margin:6px 0 18px}
+.tabs{display:flex;gap:6px;margin-bottom:-2px;position:relative;z-index:1}
+.tab{flex:1;font:600 16px Fredoka,sans-serif;border:2px solid var(--line);border-bottom:0;background:var(--grid);color:var(--soft);padding:10px 8px;border-radius:12px 12px 0 0;cursor:pointer;min-height:46px}
+.tab[aria-selected=true]{background:var(--card);color:var(--ink);border-color:var(--ink)}
+.sheet{background:var(--card);border:2px solid var(--ink);border-radius:0 0 14px 14px;padding:clamp(14px,3vw,28px);box-shadow:5px 5px 0 var(--pen)}
+.btn{font:600 17px Fredoka,sans-serif;border:2px solid var(--ink);background:var(--hl);color:#1a1c2b;padding:11px 18px;border-radius:12px;cursor:pointer;min-height:46px;box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,.opt:focus-visible,.tab:focus-visible,summary:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.small{font-size:14px;color:var(--soft)}
+.ut{font:600 14px Fredoka,sans-serif;color:var(--pen);margin:20px 0 6px}
+details.tema{border:2px solid var(--line);border-radius:12px;margin:8px 0;background:var(--bg)}
+details.tema[open]{border-color:var(--pen)}
+summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;font:600 18px Fredoka,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary .small{font:14px Nunito,sans-serif;white-space:nowrap}
+.body{padding:0 14px 14px}
+.ap{margin:12px 0 0;padding-left:12px;border-left:4px solid var(--hl)}.ap p{margin:2px 0 0}
+.ap strong{font-family:Fredoka,sans-serif;font-weight:500;color:var(--pen)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.chip{display:flex;gap:8px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:8px 12px;cursor:pointer;background:var(--bg);font-weight:700;min-height:44px}
+.chip input{width:20px;height:20px;accent-color:var(--pen)}
+.chip.on{border-color:var(--pen)}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--ink);font:600 15px Fredoka,sans-serif;padding:8px 14px;min-height:42px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.opts{display:grid;gap:10px;margin:16px 0}
+.opt{text-align:left;font:16px/1.4 Nunito,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:48px;display:flex;gap:10px}
+.opt b{font-family:Fredoka,sans-serif;color:var(--pen)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.opt.wrong{border-color:var(--pink);background:color-mix(in srgb,var(--pink) 14%,var(--bg))}
+.opt:disabled{cursor:default}
+.expl{background:color-mix(in srgb,var(--hl) 30%,var(--bg));border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.bar{height:10px;background:var(--grid);border-radius:99px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--pen)}
+.qtag{display:inline-block;font-size:13px;background:var(--grid);border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.big{font:600 64px/1 Fredoka,sans-serif;color:var(--pen)}
+.stat{display:flex;justify-content:space-between;gap:10px}
+.note{font-size:14px;color:var(--soft);border-top:2px dashed var(--line);margin-top:18px;padding-top:12px}
+[hidden]{display:none!important}
+#pomoBtn{position:fixed;right:16px;bottom:16px;z-index:9;width:64px;height:64px;border-radius:50%;border:2px solid var(--ink);background:#ff6b5a;color:#fff;font:600 15px Fredoka,sans-serif;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+#pomo{position:fixed;right:16px;bottom:92px;z-index:9;width:min(280px,calc(100vw - 32px));background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:16px;box-shadow:5px 5px 0 var(--pen);text-align:center}
+#pomo .big{font-size:52px;margin:6px 0 10px;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+  <h1>Prótesis sobre <span class="mark">implantes</span></h1>
+  <p class="lead">C.F.G.S. 2º Prótesis Dentales. Resúmenes y tests sacados solo de tu temario (unidades 1 y 2, págs. 1-41).</p>
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-v="res">Resúmenes</button>
+    <button class="tab" role="tab" aria-selected="false" data-v="test">Test</button>
+  </nav>
+
+  <section class="sheet" id="v-res">
+    <div class="row" style="justify-content:space-between">
+      <h2>Temas</h2>
+      <span class="small" id="progreso"></span>
+    </div>
+    <p class="small" style="margin-top:0">Toca un tema para ver sus resúmenes. Cada apartado tiene menos de 300 caracteres.</p>
+    <div id="temas"></div>
+    <p class="note">Incluye las páginas 1 a 41 del temario (la 2 no estaba en las fotos).</p>
+  </section>
+
+  <section class="sheet" id="v-test" hidden>
+    <div id="setup">
+      <h2>Prepara tu test</h2>
+      <p class="small" style="margin:0">Marca solo los temas que entran. No saldrá nada de los demás.</p>
+      <div class="chips" id="chips"></div>
+      <div class="row" style="margin-bottom:10px">
+        <button class="btn ghost" id="todos">Marcar todos</button>
+        <button class="btn ghost" id="ninguno">Quitar todos</button>
+      </div>
+      <div class="row" style="margin:14px 0">
+        <span class="small">Preguntas:</span>
+        <div class="seg" id="nseg"><button aria-pressed="false">10</button><button aria-pressed="true">20</button><button aria-pressed="false">40</button><button aria-pressed="false">Todas</button></div>
+      </div>
+      <div class="row" style="margin:14px 0">
+        <span class="small">Orden:</span>
+        <div class="seg" id="oseg"><button aria-pressed="true" data-o="mix">Aleatorio</button><button aria-pressed="false" data-o="tema">Por tema</button></div>
+      </div>
+      <div class="row">
+        <button class="btn" id="go">Empezar test</button>
+        <button class="btn ghost" id="fallos" hidden>Repasar mis fallos</button>
+      </div>
+      <p class="small" id="aviso" role="status"></p>
+    </div>
+    <div id="quiz" hidden></div>
+  </section>
+</main>
+
+<button id="pomoBtn" aria-expanded="false" aria-controls="pomo">25:00</button>
+<div id="pomo" hidden>
+  <h3 id="pmode">A estudiar</h3>
+  <div class="big" id="ptime">25:00</div>
+  <div class="row" style="justify-content:center"><button class="btn" id="pgo">Empezar</button><button class="btn ghost" id="preset">Reiniciar</button></div>
+  <p class="small" style="margin:10px 0 0">25 min de estudio y 5 de descanso. Cada 4, descanso de 15.</p>
+</div>
+
+<script>
+// Contenido sacado solo del temario de "Prótesis sobre implantes" (fotos de las páginas 1-41).
+// En cada pregunta, la opción correcta es SIEMPRE la primera; la web las baraja al mostrarlas.
+const TEMAS = [
+{id:"t1",ut:"Unidad 1",titulo:"Anatomía: los huesos",pags:"págs. 3-6",
+ap:[
+{t:"Por qué le importa al protésico",r:"El protésico colabora indicando u orientando la colocación del implante, aunque quien lo coloca es el odontólogo o el cirujano maxilofacial. Al nacer tenemos unos 300 huesos; al fusionarse, el adulto tiene 206."},
+{t:"Dos criterios de clasificación",r:"Por su forma o estructura externa: huesos largos y huesos cortos, irregulares y planos. Por su estructura interna: hueso compacto y hueso esponjoso."},
+{t:"Huesos largos",r:"Tienen diáfisis (tallo tubular de hueso compacto con cavidad medular, que en adultos tiene grasa: médula amarilla) y epífisis (extremos ensanchados, compacto por fuera y esponjoso por dentro). Membranas: periostio por fuera y endostio por dentro."},
+{t:"Cortos, irregulares y planos",r:"Capa de hueso compacto cubierta por periostio y centro de hueso esponjoso cubierto por endostio. Los planos parecen un sándwich: dos capas de compacto y relleno de esponjoso. No tienen diáfisis."},
+{t:"Hueso compacto",r:"Está en la zona externa. Parece sólido, pero al microscopio tiene pasadizos para nervios y vasos. Su unidad es la osteona: lamelas concéntricas con colágeno, canal de Havers en el centro y osteocitos en lagunas entre lamelas."},
+{t:"Hueso esponjoso",r:"Formado solo por trabéculas. Parecen desordenadas pero están alineadas con exactitud y dan al hueso la mayor resistencia posible a las cargas."},
+{t:"Remodelación ósea",r:"El hueso es dinámico: cada semana reciclamos entre el 5 y el 7% de la masa ósea. Los osteoblastos crean hueso nuevo, los osteoclastos lo reabsorben. Al quedar dentro de las lamelas pasan a ser osteocitos (células maduras)."}
+],
+q:[
+{p:"¿Cuántos huesos tiene un adulto?",o:["206","300","212","180"],e:"Al nacer hay unos 300, pero algunos se fusionan y el adulto queda con 206."},
+{p:"¿Quién coloca los implantes dentales según el temario?",o:["El odontólogo o el cirujano maxilofacial","El protésico dental","El higienista dental","El auxiliar de clínica"],e:"El protésico colabora indicando u orientando, pero lo coloca el odontólogo o el cirujano maxilofacial."},
+{p:"¿Qué es la diáfisis?",o:["El tramo tubular o tallo del hueso largo","El extremo ensanchado del hueso largo","La membrana externa del hueso","La capa interna del hueso plano"],e:"La diáfisis es el tallo que define el eje longitudinal; los extremos son las epífisis."},
+{p:"En un adulto, la cavidad medular de la diáfisis contiene…",o:["Grasa (médula amarilla)","Médula roja","Trabéculas","Cartílago articular"],e:"En adultos contiene grasa, por eso se llama cavidad ósea de médula amarilla."},
+{p:"¿Cómo es la epífisis por dentro?",o:["Hueso esponjoso","Hueso compacto","Cavidad medular hueca","Cartílago"],e:"La parte externa de la epífisis es hueso compacto y el interior es esponjoso."},
+{p:"¿Cuál es la membrana interna del hueso?",o:["Endostio","Periostio","Lamela","Osteona"],e:"El periostio recubre por fuera y el endostio por dentro."},
+{p:"¿Qué tipo de hueso NO tiene diáfisis?",o:["Los huesos cortos, irregulares y planos","Los huesos largos","El fémur","Todos tienen diáfisis"],e:"Los cortos, irregulares y planos no tienen diáfisis; los planos parecen un sándwich."},
+{p:"¿Cuál es la unidad estructural del hueso compacto?",o:["La osteona","La trabécula","El osteoclasto","La epífisis"],e:"La osteona es una columna de lamelas cilíndricas concéntricas."},
+{p:"¿Qué hay en el canal de Havers?",o:["Vasos sanguíneos y fibras nerviosas","Médula amarilla","Osteoclastos","Cartílago"],e:"Está en el centro de cada osteona y contiene vasos que la nutren y fibras nerviosas."},
+{p:"¿Qué aportan las lamelas al hueso gracias a sus fibras de colágeno?",o:["Cierta elasticidad","Color","Más densidad mineral","Capacidad de reabsorción"],e:"Las fibras de colágeno de las lamelas dan al hueso cierta elasticidad."},
+{p:"¿Dónde se encuentran los osteocitos?",o:["En lagunas entre una lamela y otra","En el canal de Havers","En la cavidad medular","En el periostio solamente"],e:"En la unión entre lamelas hay microcavidades o lagunas, cada una con un osteocito."},
+{p:"Sobre las trabéculas del hueso esponjoso, es cierto que…",o:["Están alineadas con exactitud para resistir cargas","Están colocadas al azar","Solo existen en huesos largos","Forman la zona externa del hueso"],e:"Parecen desordenadas, pero están alineadas y dan la mayor resistencia posible a las cargas."},
+{p:"¿Qué porcentaje de masa ósea reciclamos cada semana?",o:["Entre el 5 y el 7%","Entre el 1 y el 2%","Entre el 15 y el 20%","El 50%"],e:"El hueso es tan activo que cada semana reciclamos entre el 5 y el 7%."},
+{p:"¿Qué células generan hueso nuevo?",o:["Osteoblastos","Osteoclastos","Osteocitos","Condrocitos"],e:"Los osteoblastos crean hueso; los osteoclastos lo reabsorben."},
+{p:"La reabsorción ósea la realizan…",o:["Los osteoclastos","Los osteoblastos","Los osteocitos","Las lamelas"],e:"Los osteoclastos reabsorben hueso antiguo mediante la reabsorción ósea."},
+{p:"¿Qué son los osteocitos?",o:["Células maduras del hueso","Células que destruyen hueso","Células del cartílago","Vasos del canal de Havers"],e:"Los osteoblastos que quedan dentro de las lamelas pasan a ser células maduras u osteocitos."}
+]},
+{id:"t2",ut:"Unidad 1",titulo:"Zonas implantológicas superiores",pags:"págs. 7-10",
+ap:[
+{t:"Nombre correcto",r:"Se suele llamar zona implantológica maxilar, pero es erróneo porque hay más huesos. El nombre correcto es zona anatómica implantológica superior y la forman tres huesos: maxilar superior, palatino y esfenoides."},
+{t:"Maxilar superior",r:"Hueso par (al nacer son dos) unido en la línea media por la sutura intermaxilar. Forma parte de la cavidad bucal, el paladar duro, las fosas orbitarias, las fosas nasales y la fosa cigomática. Tiene tres áreas: anterior, media y posterior."},
+{t:"Zona anterior",r:"De la sutura intermaxilar a la eminencia canina (incisivos y caninos). Detrás de 11 y 21 está la fosita incisiva con vasos y nervios nasopalatinos: no comprimirla. Si falta cortical vestibular, el fresado se inicia hacia palatino."},
+{t:"Zona media",r:"De la eminencia canina a la cresta cigomático-alveolar: premolares y primer molar. La eminencia canina es zona noble (hueso de muy buena calidad). En palatino hay dos surcos con arteria y nervio palatino: invadirlos causa hemorragias y parálisis."},
+{t:"Zona posterior",r:"Distal a la cresta cigomático-alveolar: zona del segundo y tercer molar. Es muy conflictiva para colocar implantes por sus características anatómicas."},
+{t:"Palatino",r:"El hueso más común para implantes en la zona superior es el maxilar superior. El palatino puede alojar implantes, sobre todo para anclaje de tracciones de ortodoncia."},
+{t:"Esfenoides",r:"Hueso impar en la parte media de la base del cráneo. Es la localización más llamativa: se usa en atrofias extremas del maxilar superior con implantes pterigoideos, colocados en la apófisis pterigoides."}
+],
+q:[
+{p:"¿Cuál es el nombre correcto de la zona implantológica superior?",o:["Zona anatómica implantológica superior","Zona implantológica maxilar","Zona maxilar superior","Zona palatina"],e:"\"Zona maxilar\" es erróneo porque intervienen más huesos que el maxilar."},
+{p:"¿Qué huesos forman la zona anatómica implantológica superior?",o:["Maxilar superior, palatino y esfenoides","Maxilar superior, mandíbula y palatino","Maxilar superior, cigomático y frontal","Palatino, vómer y esfenoides"],e:"Son tres huesos: maxilar superior, palatino y esfenoides."},
+{p:"El maxilar superior es un hueso…",o:["Par, unido por la sutura intermaxilar","Impar y simétrico","Impar situado en la base del cráneo","Par sin sutura"],e:"Al nacer son dos huesos que se suturan en la línea media por la sutura intermaxilar."},
+{p:"¿Cuántas áreas implantológicas tiene el maxilar superior?",o:["Tres: anterior, media y posterior","Dos: anterior y posterior","Cuatro","Una sola"],e:"Zona anterior, zona media y zona posterior (distal a la cresta cigomático-alveolar)."},
+{p:"¿Hasta dónde llega la zona anterior del maxilar?",o:["Desde la sutura intermaxilar hasta la eminencia canina","Desde la eminencia canina hasta la cresta cigomático-alveolar","Hasta el primer molar","Hasta el segundo premolar"],e:"Incluye el grupo anterior: incisivos y caninos."},
+{p:"¿Dónde está la fosita incisiva?",o:["En la cara palatina, detrás de los alveolos de 11 y 21","En vestibular del canino","En la zona del segundo molar","En la apófisis pterigoides"],e:"De ella salen vasos sanguíneos y los nervios nasopalatinos."},
+{p:"Si en la zona anterior falta cortical vestibular, el fresado debe iniciarse…",o:["Hacia palatino","Hacia vestibular","Hacia distal","Hacia la fosita incisiva"],e:"Se inicia hacia palatino, huyendo del defecto, para conseguir la posición deseada."},
+{p:"¿Qué dientes ocupan la zona media del maxilar?",o:["Premolares y primer molar","Incisivos y caninos","Segundo y tercer molar","Solo caninos"],e:"Va desde la eminencia canina hasta la cresta cigomático-alveolar o infratemporal."},
+{p:"En implantología, una \"zona noble\" es…",o:["Una zona con hueso de muy buena calidad donde los implantes suelen dar buen resultado","Una zona sin nervios","Una zona donde no se pueden poner implantes","Una zona de hueso esponjoso poco denso"],e:"La eminencia canina se considera zona noble del maxilar."},
+{p:"¿Qué pasa por los dos surcos palatinos de la zona media?",o:["La arteria palatina y el nervio palatino","El nervio dentario inferior","Los nervios nasopalatinos","La arteria sublingual"],e:"Invadirlos en cirugía puede provocar hemorragias y parálisis."},
+{p:"¿Qué zona del maxilar corresponde al segundo y tercer molar?",o:["Zona posterior","Zona media","Zona anterior","Eminencia canina"],e:"Es distal a la cresta cigomático-alveolar y muy conflictiva para implantes."},
+{p:"¿Cuál es el hueso más común para implantes en la zona superior?",o:["Maxilar superior","Palatino","Esfenoides","Cigomático"],e:"El palatino puede alojarlos, pero el más común es el maxilar superior."},
+{p:"¿Para qué se suelen poner implantes en el hueso palatino?",o:["Para anclaje de tracciones de ortodoncia","Para prótesis híbridas","Para atrofias extremas del maxilar","Para coronas unitarias anteriores"],e:"Sobre todo con la finalidad de anclaje para tracciones de ortodoncia."},
+{p:"Los implantes pterigoideos se colocan en…",o:["La apófisis pterigoides del esfenoides","El hueso palatino","La eminencia canina","La sutura intermaxilar"],e:"Se usan en casos extremos de atrofia del maxilar superior."},
+{p:"El esfenoides es un hueso…",o:["Impar situado en la parte media de la base del cráneo","Par unido por sutura","Que forma la mandíbula","Que solo forma el paladar"],e:"Forma parte de la estructura profunda de la cara, las fosas nasales y el cráneo."}
+]},
+{id:"t3",ut:"Unidad 1",titulo:"Zonas implantológicas inferiores",pags:"págs. 11-13",
+ap:[
+{t:"La mandíbula",r:"En la arcada inferior solo la mandíbula aloja implantes. Es central, impar y simétrica, con cuerpo en herradura y dos ramas. Hueso esponjoso muy denso rodeado de compacto grueso: zona más noble que el maxilar superior."},
+{t:"Hueso alveolar y basal",r:"El alveolar sustenta los dientes. El basal está debajo y es el único que queda en edéntulos totales, porque al perder los dientes el alveolar se reabsorbe."},
+{t:"Zonas según el orificio mentoniano",r:"Zona anterior: mesial al orificio mentoniano. Zona posterior: distal al orificio mentoniano."},
+{t:"Zona anterior",r:"La más noble en implantología, receptora y donante de injertos. Es la que más tratamientos recibe. La cara vestibular se lingualiza con la edad; el hueso vestibular es más fino que el lingual. Ojo con el nervio mentoniano (2º premolar)."},
+{t:"Zona posterior",r:"Su estructura más importante es el nervio dentario inferior, rama del trigémino que va por el conducto mandibular y sale por el orificio mentoniano. También la arteria sublingual: su desgarro causa los únicos casos de muerte documentados."},
+{t:"Localizar el conducto mandibular",r:"Tiene cortical superior e inferior. En la ortopantomografía se ve la inferior; el nervio va 3 mm por encima. Hay que dejar margen porque la cortical superior no se ve al fresar. El TAC es mucho más fiable."}
+],
+q:[
+{p:"¿Qué hueso de la arcada inferior puede alojar implantes?",o:["Solo la mandíbula","Mandíbula e hioides","Mandíbula y temporal","Ninguno"],e:"En la arcada inferior solo la mandíbula puede ser objeto de implantes."},
+{p:"¿Cómo es la mandíbula?",o:["Central, impar y simétrica, con cuerpo en herradura y dos ramas","Par y unida por sutura","Impar y asimétrica","Formada por dos huesos en el adulto"],e:"Sus extremos laterales se llaman ramas."},
+{p:"¿Por qué la mandíbula es más noble que el maxilar superior para implantes?",o:["Hueso esponjoso de gran densidad rodeado de compacto grueso","Porque no tiene nervios","Porque es más blanda","Porque no se reabsorbe nunca"],e:"Esa composición la hace, de entrada, una zona más noble."},
+{p:"¿Qué hueso queda en un edéntulo total?",o:["El hueso basal","El hueso alveolar","Ambos por igual","Ninguno"],e:"Al perder los dientes el alveolar se reabsorbe y solo queda el basal."},
+{p:"¿Qué estructura divide la mandíbula en zona anterior y posterior?",o:["El orificio mentoniano","La eminencia canina","La sutura intermaxilar","La cresta cigomático-alveolar"],e:"Anterior es mesial al orificio mentoniano; posterior es distal."},
+{p:"¿Qué zona recibe más tratamientos implantológicos?",o:["La zona anterior mandibular","La zona posterior mandibular","La zona posterior del maxilar","El esfenoides"],e:"También es la zona donante habitual de injertos óseos."},
+{p:"¿Cómo cambia con la edad la cara vestibular de la mandíbula?",o:["Se va lingualizando","Se vuelve más recta","Se engrosa","No cambia"],e:"Es más recta cuanto más joven es el paciente; con la edad y la pérdida ósea se lingualiza."},
+{p:"En la zona anterior mandibular, el hueso vestibular es…",o:["Más fino que el lingual","Más grueso que el lingual","Igual que el lingual","Inexistente"],e:"La porción vestibular es más fina que la lingual."},
+{p:"¿A la altura de qué diente está aproximadamente el orificio mentoniano?",o:["Segundo premolar","Primer molar","Canino","Incisivo central"],e:"Por él sale el nervio mentoniano hacia los dientes anteriores."},
+{p:"Comprimir el nervio mentoniano al colocar un implante puede causar…",o:["Neuralgia por compresión","Hemorragia de la arteria palatina","Fractura del implante","Edema de vías aéreas"],e:"Hay que tener cuidado de no seccionarlo ni comprimirlo."},
+{p:"¿Cuál es la estructura más importante de la zona posterior mandibular?",o:["El nervio dentario inferior","El nervio mentoniano","La fosita incisiva","El nervio nasopalatino"],e:"Es rama del trigémino y recorre el conducto mandibular."},
+{p:"El nervio dentario inferior es rama del nervio…",o:["Trigémino","Facial","Palatino","Nasopalatino"],e:"Al bajar entra en el conducto mandibular y sale por el orificio mentoniano."},
+{p:"Los únicos casos de muerte documentados por colocar un implante se relacionan con…",o:["El desgarro de la arteria sublingual","La lesión del nervio dentario inferior","La perforación del seno","La infección postquirúrgica"],e:"El desgarro provoca edema de vías aéreas superiores y la muerte."},
+{p:"En una ortopantomografía, ¿a qué distancia de la cortical inferior va el nervio dentario inferior?",o:["3 mm por encima","3 mm por debajo","1 cm por encima","Justo en la cortical"],e:"Se ve la cortical inferior y 3 mm por encima discurre el nervio."},
+{p:"¿Por qué hay que dejar margen de seguridad al fresar cerca del conducto mandibular?",o:["Porque durante el fresado la cortical superior no es visible","Porque el nervio se mueve","Porque la fresa se calienta","Porque el TAC no lo muestra"],e:"La cortical superior no se ve durante el fresado."},
+{p:"¿Qué prueba localiza el nervio dentario inferior de forma más fiable?",o:["El TAC","La ortopantomografía","La radiografía periapical","La exploración visual"],e:"El TAC (tomografía axial computarizada) es mucho más fiable que la ortopantomografía."}
+]},
+{id:"t4",ut:"Unidad 1",titulo:"Osteointegración: tiempos, fases y factores",pags:"págs. 13-16",
+ap:[
+{t:"Implante y osteointegración",r:"Implante: producto sanitario que va en el maxilar o la mandíbula para sustituir la raíz perdida y soportar una prótesis. Osteointegración: unión directa, estructural y funcional entre implante y hueso alveolar, sin tejido periodontal ni tejidos blandos."},
+{t:"Cuánto tarda",r:"3-5 meses en la mandíbula y 4-6 meses en el maxilar superior. Es el tiempo mínimo antes de la prótesis definitiva. Una removible provisional puede ponerse a los pocos días o el mismo día, sobre todo si compromete la estética."},
+{t:"Las 3 fases",r:"Fase 1: del día 1 a mes o mes y medio, formación de hueso reticular. Fase 2: desde el segundo mes, el hueso nuevo se adapta a la presión de la provisional. Fase 3: desde el tercer mes y toda la vida, adaptación a la definitiva."},
+{t:"Biología",r:"Las 3-4 primeras semanas no hay signos en la radiografía. A los 3 meses ya se ve contacto hueso-implante y más resistencia a la tracción. De los 6 a los 72 meses la resistencia a la tracción sigue aumentando."},
+{t:"Factores de éxito",r:"Tipo y calidad del hueso receptor, técnica quirúrgica adecuada, acción de las fuerzas oclusales, material biocompatible y morfología adecuada del implante."},
+{t:"Tipo de hueso y técnica",r:"El compacto es más estable por su densidad; el esponjoso menos, por eso el maxilar superior tarda más. En cirugía el corte de encía debe ser pequeño e irrigar con suero: el calor del fresado perjudica la osteointegración."},
+{t:"Fuerzas oclusales",r:"Dañan los implantes, sobre todo con bruxismo. Estáticas: las de la prótesis al colocarla, se reducen con buen ajuste pasivo en laboratorio. Dinámicas: las de la masticación. Riesgo: más en molares, más de 30 min/día es bruxismo, la peor es la compresión."}
+],
+q:[
+{p:"¿Qué es la osteointegración?",o:["La unión directa, estructural y funcional entre implante y hueso alveolar, sin tejido periodontal","La unión del implante a la encía","La unión del diente natural al hueso mediante ligamento","La fijación de la corona al pilar"],e:"Durante ella crece hueso sin tejidos blandos entre hueso e implante."},
+{p:"¿Cuánto tarda la osteointegración en la mandíbula?",o:["3-5 meses","4-6 meses","1-2 meses","6-12 meses"],e:"En la mandíbula 3-5 meses; en el maxilar superior 4-6 meses."},
+{p:"¿Cuánto tarda la osteointegración en el maxilar superior?",o:["4-6 meses","3-5 meses","1 mes","72 meses"],e:"Tarda más porque el hueso es menos denso."},
+{p:"¿Por qué el maxilar superior necesita más tiempo de osteointegración?",o:["Por su menor densidad ósea","Porque tiene más nervios","Porque recibe más fuerza","Porque tiene más hueso compacto"],e:"El hueso esponjoso, menos denso, es menos estable para la osteointegración."},
+{p:"¿Cuándo se puede poner una prótesis removible provisional?",o:["A los pocos días o incluso el mismo día","Nunca antes de 6 meses","Solo tras la fase 3","A los 72 meses"],e:"Sobre todo si faltan dientes anteriores que comprometen la estética."},
+{p:"¿Qué ocurre en la fase 1 de la osteointegración?",o:["Formación de hueso reticular","Adaptación a la prótesis definitiva","Adaptación a la provisional","Retirada de puntos"],e:"Va desde el día 1 hasta pasado un mes o mes y medio."},
+{p:"La fase 2 de la osteointegración consiste en…",o:["La adaptación del hueso nuevo a la presión de la prótesis provisional","La formación de hueso reticular","La adaptación a la prótesis definitiva","La colocación del tornillo de cobertura"],e:"Empieza a partir del segundo mes."},
+{p:"¿Cuánto dura la fase 3 de la osteointegración?",o:["Desde el tercer mes y toda la vida","Del mes 1 al 2","Solo el primer mes","Hasta los 6 meses"],e:"En ella el hueso se adapta a la prótesis definitiva."},
+{p:"Durante las 3-4 primeras semanas tras colocar el implante, en la radiografía…",o:["No hay signos visibles de osteointegración","Ya se ve contacto hueso-implante","Se ve la máxima resistencia","Se ve el ligamento periodontal"],e:"El contacto hueso-implante se empieza a ver a partir de los 3 meses."},
+{p:"¿Entre qué meses sigue aumentando la resistencia del hueso nuevo a la tracción?",o:["De los 6 a los 72 meses","De los 3 a los 6 meses","Del 1 al 3","Solo el primer año"],e:"Según el temario, de los 6 a los 72 meses."},
+{p:"¿Cuál NO aparece como factor de éxito de la osteointegración?",o:["El color del implante","El tipo y calidad del hueso","La técnica quirúrgica","Que el material sea biocompatible"],e:"Los factores son: hueso, técnica, fuerzas oclusales, material biocompatible y morfología."},
+{p:"¿Por qué se irriga con suero durante el fresado?",o:["Porque las altas temperaturas afectan negativamente a la osteointegración","Para limpiar la encía","Para anestesiar","Para endurecer el hueso"],e:"La fresa debe estar siempre húmeda y fresca."},
+{p:"¿Cómo debe ser el corte en la encía?",o:["Preciso y pequeño","Amplio para ver bien","Doble","No se corta la encía"],e:"Debe afectar a una zona lo más pequeña posible."},
+{p:"¿Cómo se reducen las cargas estáticas?",o:["Con un buen ajuste pasivo de la prótesis hecho en el laboratorio","Masticando menos","Con implantes lisos","Con una prótesis más alta"],e:"Las cargas estáticas son las que ejerce la prótesis al colocarse, sin masticar."},
+{p:"Las cargas dinámicas son las que…",o:["Se generan durante la masticación","Ejerce la prótesis al colocarla","Produce el fresado","Produce la placa bacteriana"],e:"Las estáticas aparecen sin masticación."},
+{p:"¿Cuánto tiempo al día de fuerzas masticatorias podría considerarse bruxismo?",o:["Más de 30 minutos","Más de 5 minutos","Más de 2 horas","Más de 10 minutos"],e:"No deberían superar los 30 minutos al día."},
+{p:"¿Cuál es el peor tipo de fuerza para el implante?",o:["La compresión","La tracción","La torsión","Ninguna afecta"],e:"El temario dice que la peor es la compresión."},
+{p:"¿Dónde es mayor la magnitud de la fuerza oclusal?",o:["En los molares","En el sector anterior","Igual en toda la boca","En los caninos"],e:"Siempre es mayor en molares que en el sector anterior."}
+]},
+{id:"t5",ut:"Unidad 1",titulo:"Pérdida, complicaciones y estabilidad",pags:"págs. 16-18",
+ap:[
+{t:"Destrucción de la osteointegración",r:"Se produce por dos factores: la placa bacteriana y el trauma oclusal."},
+{t:"Placa bacteriana",r:"Acumulación de bacterias por mala higiene. Sus subproductos destruyen el hueso directamente con enzimas y transforman osteoblastos en osteoclastos, desequilibrando la remodelación ósea."},
+{t:"Trauma oclusal",r:"Daño en hueso y ligamento por fuerzas oclusales repetitivas; difícil de detectar, por eso hay revisiones. Primario: fuerza anormal con periodonto sano. Secundario: fuerza normal con periodonto enfermo. En implantes se pierde hueso, no ligamento."},
+{t:"Complicaciones",r:"Generales (hemorragia, lesiones, dolor), infección postcirugía, falta de integración (se ve en radiografía o al manipular el implante) y problemas en la fase protésica: fractura, conexiones flojas del tornillo o pilar, alergias."},
+{t:"Estabilidad primaria y secundaria",r:"Primaria: se logra al colocarlo, porque el implante es algo más ancho que el orificio. Secundaria: tras cicatrizar y formarse hueso nuevo; depende de la tasa de reabsorción (osteoblastos frente a osteoclastos)."},
+{t:"Carga inmediata",r:"Osteointegración dinámica: se coloca con la prótesis ya puesta, en una sola sesión. Tiene más rechazos (fumadores, mayores) por micromovimientos. Ayuda: sin oclusión con el antagonista, buena estabilidad primaria, roscados de más de 10 mm."},
+{t:"Implante inmediato",r:"No es lo mismo que carga inmediata: se coloca justo tras extraer el diente. Lo normal es esperar 4-6 meses tras la extracción. Va bien si el hueso está libre de infección y se respeta el tiempo de osteointegración."}
+],
+q:[
+{p:"¿Cuáles son los dos factores que destruyen la osteointegración?",o:["La placa bacteriana y el trauma oclusal","El titanio y el circonio","La edad y el sexo","El fresado y la sutura"],e:"Son los dos factores que cita el temario en el apartado 4.2."},
+{p:"¿Qué provocan los subproductos de la placa bacteriana?",o:["Destrucción del hueso por enzimas y transformación de osteoblastos en osteoclastos","Más formación de hueso","Endurecimiento de la encía","Fractura del tornillo"],e:"Por eso la remodelación ósea deja de ser equilibrada."},
+{p:"La placa bacteriana se debe a…",o:["Una higiene deficiente","Un exceso de fuerza oclusal","Un mal ajuste pasivo","El calor del fresado"],e:"Es la acumulación de bacterias por higiene deficiente."},
+{p:"Trauma oclusal primario es…",o:["Fuerza oclusal anormal sobre periodonto sano","Fuerza normal sobre periodonto enfermo","Fuerza anormal sobre periodonto enfermo","Infección tras la cirugía"],e:"En el secundario la fuerza es normal pero el periodonto está enfermo."},
+{p:"Trauma oclusal secundario es…",o:["Fuerza oclusal normal sobre periodonto enfermo","Fuerza anormal sobre periodonto sano","Un golpe accidental","La pérdida del tornillo"],e:"La consecuencia, igual que en el primario, es la destrucción de hueso."},
+{p:"¿Por qué hay que hacer revisiones periódicas por el trauma oclusal?",o:["Porque es difícil de detectar","Porque siempre duele","Porque se ve fácilmente","Porque lo exige el fabricante"],e:"La osteointegración se va destruyendo por fuerzas repetitivas sin que se note."},
+{p:"En un implante con trauma oclusal, ¿qué NO se pierde?",o:["El ligamento periodontal, porque no existe","El hueso","La osteointegración","La estabilidad"],e:"El implante no tiene ligamento periodontal; lo que se pierde es hueso."},
+{p:"¿Cómo se detecta la falta de integración?",o:["En una radiografía o al manipular el implante para tomar medidas","Solo por dolor","Por el color de la encía","No se puede detectar"],e:"Ejemplo del temario: implante inferior sin integrar a los 5 meses."},
+{p:"¿Cuál es un problema de la fase protésica?",o:["La fractura del implante","La infección postcirugía","La hemorragia","La formación de hueso reticular"],e:"También alteración de conexiones del tornillo o pilar y alergias."},
+{p:"¿Cómo se consigue la estabilidad primaria?",o:["El diámetro del implante es algo mayor que el orificio creado","Esperando a que crezca hueso","Cementando la corona","Con el tornillo de cobertura"],e:"Es la estabilidad por impactación directa durante la colocación."},
+{p:"La estabilidad secundaria se consigue…",o:["Tras la cicatrización y la formación de hueso nuevo","Durante la colocación","Con el ajuste pasivo","Con un implante más ancho"],e:"Su tiempo depende de la tasa de reabsorción (osteoblastos/osteoclastos)."},
+{p:"La osteointegración dinámica corresponde a un implante…",o:["De carga inmediata","Inmediato","Enterrado","Subperióstico"],e:"La integración se realiza con la prótesis ya colocada."},
+{p:"Ventaja de la carga inmediata:",o:["Una sola sesión clínica","Mayor éxito de osteointegración","No necesita estabilidad primaria","Va bien en fumadores"],e:"El paciente se va con el implante y la prótesis definitiva-provisional."},
+{p:"¿Por qué fracasan más los implantes de carga inmediata?",o:["Por los micromovimientos en un hueso aún no cicatrizado","Por el calor del fresado","Por usar titanio","Por la placa bacteriana solamente"],e:"Hay más rechazos, sobre todo en fumadores y pacientes mayores."},
+{p:"Para la carga inmediata, los implantes deben ser…",o:["Roscados y de más de 10 mm","Lisos y cortos","Láminas perforadas","Subperiósticos"],e:"Además: sin oclusión con el antagonista y buena estabilidad primaria."},
+{p:"¿Qué es un implante inmediato?",o:["El que se coloca justo después de extraer el diente","El que lleva la prótesis el mismo día","El que no necesita osteointegración","El que se coloca sin cirugía"],e:"No hay que confundirlo con un implante de carga inmediata."},
+{p:"En circunstancias normales, ¿cuánto se espera tras una extracción para poner el implante?",o:["4-6 meses","1 semana","1 año","72 meses"],e:"Así lo indica el temario en el recuadro del implante inmediato."}
+]},
+{id:"t6",ut:"Unidad 1",titulo:"Materiales de los implantes",pags:"págs. 19-23",
+ap:[
+{t:"Biomaterial",r:"Sustancia farmacológicamente inerte para implantarse en un sistema vivo y reemplazar tejidos. Su éxito depende de 3 factores: propiedades y biocompatibilidad del material, salud del receptor y habilidad del cirujano."},
+{t:"Requisitos",r:"Biocompatible, no tóxico ni cancerígeno, químicamente estable, resistencia mecánica y tiempo de fatiga adecuados, densidad y peso adecuados, buen diseño y relativamente barato y fácil de fabricar. Fatiga: rotura más fácil con cargas cíclicas."},
+{t:"Metales y titanio",r:"Los metales son densos, conductores, grisáceos, maleables y resistentes. El titanio es el más empleado: estable, biocompatible, elástico como el hueso. Integra bien si no es liso. No admite porcelana convencional: se oxida por encima de 800 ºC."},
+{t:"Cerámicos",r:"Biocerámicas. Bioactivas (reaccionan con el tejido): vitrocerámicas e hidroxiapatita, el biomaterial más usado, que recubre el titanio. Bioinertes (no se unen ni dan alergia): alúmina y circonio. Los poliméricos se usan en cirugía estética."},
+{t:"Compuestos y aleaciones",r:"Aleaciones (mezcla de metales, en odontología de 4 a 6) y composites (resina reforzada con sílice o porcelana, color diente). Alta nobleza: oro, cara. Noble (>25%): paladio, la plata se oxida. Metal base (<25%): titanio, Ni-Cr, Co-Cr."},
+{t:"Superficie del implante",r:"La respuesta biológica depende de la superficie (rugosidad, adherencia, microdureza). Puede ser lisa/mecanizada o texturizada/rugosa. La rugosa aumenta el área de contacto y da mayor osteointegración."},
+{t:"Cómo hacerla rugosa",r:"Adición: plasma de titanio (gotas que pueden despegarse) o hidroxiapatita (riesgo de contaminación). Sustracción: arenado (hoy con calcio y fósforo), grabado ácido, combinado, sustancias bioactivas y nanosuperficies."}
+],
+q:[
+{p:"¿De qué 3 factores depende el éxito de un biomaterial?",o:["Propiedades y biocompatibilidad, salud del receptor y habilidad del cirujano","Precio, color y peso","Marca, tamaño y forma","Edad, sexo y dieta"],e:"Así lo enumera el temario en el apartado 5."},
+{p:"\"Biocompatible\" significa que el material…",o:["Es aceptado por el organismo sin provocar rechazos","Es barato","Es muy duro","Se reabsorbe"],e:"Es el primer requisito de un biomaterial."},
+{p:"¿Qué es la fatiga de un material?",o:["La rotura más fácil bajo cargas dinámicas cíclicas que con cargas estáticas","La oxidación con el tiempo","El cambio de color","La pérdida de peso"],e:"Por eso se exige un tiempo de fatiga adecuado."},
+{p:"¿Cuál es el único metal que NO es sólido a temperatura ambiente?",o:["El mercurio","El titanio","El oro","El cromo"],e:"Además, el mercurio es tóxico para el organismo."},
+{p:"¿Cuál es el biomaterial metálico más empleado en implantes dentales?",o:["Titanio","Oro","Cromo cobalto","Acero"],e:"Por su estabilidad química, biocompatibilidad y elasticidad parecida al hueso."},
+{p:"¿Por qué el titanio no se recubre con porcelana feldespática convencional?",o:["Porque se oxida por encima de 800 ºC","Porque es demasiado blando","Porque no es biocompatible","Porque se disuelve"],e:"Esa es la temperatura que requiere la porcelana convencional."},
+{p:"El titanio da buena osteointegración siempre que…",o:["El implante no tenga la superficie lisa","Sea de color blanco","Se use con mercurio","Se cemente"],e:"Así lo indica el temario."},
+{p:"¿Con qué metales se alea el titanio?",o:["Aluminio y vanadio","Oro y plata","Mercurio y plomo","Cobre y cinc"],e:"Solo o aleado con aluminio y vanadio cumple todos los requisitos."},
+{p:"Las biocerámicas bioactivas…",o:["Poseen reactividad con el tejido vivo","No se unen al tejido","Son metales","Solo se usan en estética"],e:"Las bioinertes no se unen química ni biológicamente."},
+{p:"¿Cuál es el biomaterial más utilizado en general?",o:["La hidroxiapatita","La alúmina","El circonio","El oro"],e:"Es el principal componente de huesos, esmalte y dentina y recubre implantes de titanio."},
+{p:"¿Cuáles son biocerámicas bioinertes?",o:["Alúmina y circonio","Hidroxiapatita y vitrocerámica","Titanio y oro","Composite y resina"],e:"No se absorben, no dan alergias y resisten la corrosión."},
+{p:"¿Para qué se usan los materiales poliméricos?",o:["En cirugía estética","Para coronas de oro","Para implantes pterigoideos","Para tornillos"],e:"Es lo que indica el apartado 5.4."},
+{p:"En odontología, las aleaciones constan casi siempre de…",o:["4 a 6 metales","1 metal","2 metales exactamente","10 metales"],e:"Una aleación es una mezcla de dos o más metales o de metal y no metal."},
+{p:"¿Qué característica define a un metal noble?",o:["La inalterabilidad: no se oxida ni se corroe","Ser muy barato","Ser magnético","Ser líquido"],e:"Ejemplos: oro, platino, rodio, paladio."},
+{p:"Desventaja de las aleaciones de alta nobleza:",o:["Son muy caras","La plata se oxida","Dificultad en los ajustes","Poca unión a porcelana"],e:"Su ventaja es la alta unión a porcelanas."},
+{p:"Aleaciones con predominio de metal base (noble < 25%):",o:["Titanio, níquel cromo y cromo cobalto","Oro, oro paladio y oro plata","Paladio plata y paladio cobre","Solo plata"],e:"Son económicas y resistentes a la corrosión, pero difíciles de ajustar."},
+{p:"¿De qué están compuestos los composites?",o:["Resina reforzada con sílice o porcelana","Titanio y aluminio","Oro y paladio","Hidroxiapatita pura"],e:"Tienen color diente y se usan en obturaciones y recubrimientos."},
+{p:"Una superficie rugosa en el implante…",o:["Aumenta el área de contacto y da mayor osteointegración","Reduce la osteointegración","Impide la placa","No influye"],e:"Por eso se tratan las superficies para hacerlas rugosas."},
+{p:"Inconveniente del plasma de titanio:",o:["Las gotas se pueden despegar","Contaminación","Partículas no biocompatibles","Es muy caro"],e:"Consiste en rociar gotas de titanio fundido sobre el implante."},
+{p:"¿Con qué se soluciona hoy el problema del arenado?",o:["Con materiales biocompatibles: calcio y fósforo","Con mercurio","Con más grabado ácido","Con plasma de titanio"],e:"El problema era que quedaban partículas no biocompatibles adheridas."},
+{p:"El método combinado consiste en…",o:["Primero arenado y luego grabado ácido","Primero grabado y luego plasma","Hidroxiapatita y titanio a la vez","Pulir y lacar"],e:"Mezcla de los dos procesos de sustracción anteriores."},
+{p:"¿Cuál es un proceso de ADICIÓN de partículas?",o:["Hidroxiapatita rociada","Grabado ácido","Arenado","Nanosuperficies"],e:"Los de adición son plasma de titanio e hidroxiapatita."}
+]},
+{id:"t7",ut:"Unidad 2",titulo:"El implante, fases del proceso y tipos",pags:"págs. 26-31",
+ap:[
+{t:"El implante dental",r:"Lo habitual es que sea roscado y de material biocompatible, con distintas texturas. Su gran ventaja frente a removibles o puentes es que conserva más hueso: sin el estímulo de la raíz, el hueso se reabsorbe. No hay ligamento periodontal."},
+{t:"Fases del proceso",r:"Estudio y diagnóstico, cirugía, retirada de puntos a los 7-10 días y revisiones. A los 3-6 meses: impresiones, prótesis definitiva a los 20-30 días y revisión cada 6 meses. Si el implante va enterrado, antes hay 2ª cirugía y 7-10 días."},
+{t:"Enterrado o expuesto",r:"Enterrado: mala estabilidad primaria, hueso de mala calidad, fumadores, mala higiene. Expuesto: buena estabilidad primaria, paciente colaborador, buena calidad de hueso. El diagnóstico y la colocación son en clínica; la confección, en laboratorio."},
+{t:"Subperiósticos o yuxtaóseos",r:"Estructuras en silla de montar de acero o titanio sobre la cresta, bajo el periostio, con postes que atravesaban la encía (años 70-80). Útiles con gran reabsorción. Se abandonaron porque había que abrir el hueso para las impresiones."},
+{t:"Endoóseos cilíndricos",r:"Se introducen en el hueso alveolar; hoy los más usados. Lisos (impactados): con hidroxiapatita, peor biomecánica, última fresa igual al implante. Roscados: más contacto y estabilidad primaria, última fresa 4-6 décimas menor."},
+{t:"Láminas perforadas",r:"Láminas de titanio con perforaciones por las que crece hueso y pilares soldados. Eran para crestas estrechas; hoy no se usan porque hay gran variedad de diámetros de implante cilíndrico."}
+],
+q:[
+{p:"¿Cuál es la gran ventaja de reponer dientes con implantes frente a removibles o puentes?",o:["Se conserva mayor cantidad de hueso","Es más barato","No necesita cirugía","Se coloca en un día siempre"],e:"Sin el estímulo de la raíz, el hueso se reabsorbe."},
+{p:"¿Qué forma es la más habitual en un implante?",o:["Roscada","Lámina","Silla de montar","Esférica"],e:"Puede tener varias formas, pero lo más habitual es la roscada."},
+{p:"¿Cuándo se retiran los puntos tras la cirugía?",o:["A los 7-10 días","A los 3-6 meses","A los 20-30 días","Al día siguiente"],e:"Después vienen las revisiones."},
+{p:"¿Cuánto pasa desde la toma de impresiones hasta colocar la prótesis definitiva?",o:["20-30 días","7-10 días","3-6 meses","1 año"],e:"Así aparece en el esquema de fases."},
+{p:"¿Cada cuánto son las revisiones tras poner la prótesis definitiva?",o:["Cada 6 meses","Cada mes","Cada 2 años","No hay revisiones"],e:"El esquema indica revisión cada 6 meses."},
+{p:"¿Qué paso extra tiene el implante enterrado?",o:["Una 2ª cirugía para exponer el implante","Retirar el pilar","Una segunda extracción","Un TAC adicional"],e:"Tras la 2ª cirugía pasan 7-10 días hasta las impresiones."},
+{p:"¿En qué caso se elige dejar el implante enterrado?",o:["Mala estabilidad primaria o paciente fumador","Buena calidad de hueso","Paciente colaborador","Buena estabilidad primaria"],e:"También con hueso de mala calidad o mala higiene oral."},
+{p:"¿Dónde se confecciona la prótesis?",o:["En el laboratorio de prótesis","En la clínica dental","En la fábrica del implante","En casa del paciente"],e:"Diagnóstico, colocación, impresiones y pruebas se hacen en clínica."},
+{p:"¿Cómo se clasifican los implantes según su localización respecto al hueso?",o:["Subperiósticos (yuxtaóseos) y endoóseos","Lisos y roscados","Cementados y atornillados","Anteriores y posteriores"],e:"Es la clasificación del apartado 2."},
+{p:"¿Cuándo se usaron los implantes subperiósticos?",o:["En los años 70 y 80 del siglo XX","Hoy son los más usados","En el siglo XIX","Desde 2010"],e:"Se apoyaban en el hueso, debajo del periostio."},
+{p:"¿Por qué se dejaron de usar los implantes subperiósticos?",o:["Había que abrir y exponer el hueso solo para tomar impresiones","Eran de oro","No servían con reabsorción","Se oxidaban a 800 ºC"],e:"Luego había que volver a abrir para colocar la estructura."},
+{p:"¿En qué pacientes estaban indicados los subperiósticos?",o:["Con gran reabsorción ósea","Con mucho hueso","Niños","Con bruxismo"],e:"Como iban sobre el hueso, daba igual su espesor."},
+{p:"¿Cuáles son hoy los implantes más utilizados?",o:["Los endoóseos","Los subperiósticos","Las láminas perforadas","Los yuxtaóseos"],e:"Se introducen en el hueso alveolar."},
+{p:"En un implante liso o impactado, la última fresa es…",o:["Del mismo diámetro que el implante","4-6 décimas menor","Mayor que el implante","No se usa fresa"],e:"Se termina de colocar con un pequeño golpe."},
+{p:"En un implante roscado, la última fresa es…",o:["4 a 6 décimas menor que el diámetro del implante","Igual al implante","Mayor que el implante","El doble del implante"],e:"Eso, en parte, le da mayor estabilidad primaria."},
+{p:"¿De qué están recubiertos los implantes cilíndricos lisos?",o:["Hidroxiapatita","Plasma de oro","Composite","Circonio"],e:"Algunos tienen perforaciones, pero se usan poco porque el proceso es muy lento."},
+{p:"¿Por qué los roscados tienen mejor biomecánica que los lisos?",o:["La rosca aumenta la superficie de contacto con el hueso","Son más cortos","Se impactan","Son de plástico"],e:"Los lisos tardan más en integrarse y se mueven más fácilmente."},
+{p:"Las láminas perforadas…",o:["Hoy no se utilizan","Son los más usados","Se usan en el esfenoides","Son de hidroxiapatita"],e:"Eran para crestas estrechas; hoy hay muchos diámetros de implante cilíndrico."}
+]},
+{id:"t8",ut:"Unidad 2",titulo:"Componentes o aditamentos",pags:"págs. 31-37",
+ap:[
+{t:"Aditamentos",r:"Son los componentes que permiten insertar el implante y rehabilitarlo. Cada marca los da en un set quirúrgico y suelen ser exclusivos: no se pueden aprovechar en implantes de otra marca."},
+{t:"Partes del implante",r:"Módulo de cresta: parte superior, visible al quitar la prótesis y con la conexión protésica; la que más interesa al protésico. Cuerpo: parte intermedia, con muchos diámetros, longitudes y roscas. Ápice: punta, la parte más profunda."},
+{t:"Conexión protésica",r:"Conexión macho-hembra en hexágono. Externo: el implante es macho y el aditamento hembra. Interno: el implante es hembra y el aditamento macho. Antirrotatorias (hexágono) para coronas unitarias; rotatorias (circulares) para puentes."},
+{t:"Tornillo de cobertura y cicatrización",r:"Cobertura: tapón que evita que crezca tejido en la rosca; solo en implantes enterrados. Cicatrización: sella la encía y le da forma. En expuestos va en la cirugía; en enterrados, en la 2ª fase, quitando el de cobertura."},
+{t:"Pilar",r:"Aditamento atornillado al implante por la conexión protésica que sostiene la prótesis. La prótesis se sujeta de tres formas: atornillada, cementada o con retenedores (bolas, locator…), estas últimas en sobredentaduras removibles."},
+{t:"Transfer y análogo",r:"Transfer: lleva la posición del implante al modelo; técnica indirecta, a cubeta cerrada o abierta. Análogo: copia del implante en acero o bronce que va en el yeso; su cabeza debe ser exacta al módulo de cresta."},
+{t:"Calcinable y tornillo definitivo",r:"Calcinable: plástico delgado para modelar la estructura metálica; se encera y en el horno se calcina, dejando su hueco al metal. Tornillo de retención: fija el pilar de forma definitiva, de mejor calidad, de titanio u oro."}
+],
+q:[
+{p:"¿Cómo se llaman los componentes de los implantes?",o:["Aditamentos","Pilares únicamente","Biomateriales","Trabéculas"],e:"Permiten la inserción del implante y su rehabilitación protésica."},
+{p:"¿Por qué no se suelen poder usar aditamentos de una marca en implantes de otra?",o:["Porque los sistemas de cada marca suelen ser exclusivos","Porque son de otro material","Por ley","Porque cambian de color"],e:"Cada casa comercial los presenta en su set quirúrgico."},
+{p:"¿Qué parte del implante interesa más al protésico?",o:["El módulo de cresta","El ápice","El cuerpo","La rosca"],e:"En él está la conexión protésica."},
+{p:"El ápice del implante es…",o:["La punta, la parte más profunda en el hueso","La parte visible al quitar la prótesis","La parte intermedia","La conexión protésica"],e:"Puede tener formas diversas y a veces perforaciones."},
+{p:"En el hexágono externo, el implante tiene…",o:["El macho, y el aditamento la hembra","La hembra, y el aditamento el macho","Ambos hembra","Ninguna conexión"],e:"En el hexágono interno es al revés."},
+{p:"¿Qué tipo de conexión se usa para coronas unitarias?",o:["Antirrotatoria","Rotatoria","Cono Morse siempre","Ninguna"],e:"Tiene forma de hexágono y evita que la prótesis gire."},
+{p:"Las conexiones rotatorias…",o:["Son circulares y se usan para puentes","Sirven para coronas unitarias","Tienen forma de hexágono","Evitan la rotación"],e:"No impiden la rotación sobre el módulo de cresta."},
+{p:"¿Cuándo se usa el tornillo de cobertura?",o:["Solo en implantes que quedan enterrados","En todos los implantes","Solo en expuestos","Solo en el laboratorio"],e:"Evita el crecimiento de tejidos dentro de la rosca."},
+{p:"¿Para qué sirve el tornillo o pilar de cicatrización?",o:["Sellar la encía y darle forma para que la prótesis emerja natural","Fijar la corona definitiva","Tomar la impresión","Copiar el implante en el yeso"],e:"Prolonga el implante sobre los tejidos blandos."},
+{p:"En un implante expuesto, el tornillo de cicatrización se pone…",o:["En la misma cirugía de colocación","En la segunda cirugía","En el laboratorio","Nunca"],e:"Los expuestos no necesitan tornillo de cobertura."},
+{p:"¿Qué es el pilar?",o:["El aditamento que, atornillado al implante, sostiene la prótesis","Una copia del implante en bronce","Un tapón para la rosca","Un plástico que se calcina"],e:"Siempre va atornillado a través de la conexión protésica."},
+{p:"Las prótesis sujetas con retenedores (bolas, locator) son…",o:["Sobredentaduras removibles","Coronas cementadas","Puentes atornillados","Prótesis híbridas"],e:"El paciente puede retirarlas."},
+{p:"¿Para qué sirve el transfer?",o:["Transferir exactamente la posición del implante al modelo de trabajo","Sellar la encía","Fijar el pilar","Calcinar la cera"],e:"También se llama cofia de transferencia o poste de impresión."},
+{p:"En la técnica a cubeta abierta…",o:["Se afloja el transfer y sale con la cubeta","Se quita el transfer y luego se recoloca en la silicona","No se usa transfer","Se cementa el transfer"],e:"La cubeta tiene un orificio en la zona del implante."},
+{p:"En la técnica a cubeta cerrada…",o:["Se quita el transfer y luego se coloca en su huella de la silicona","El transfer sale pegado a la cubeta","Se usa una cubeta con orificio","No se toma impresión"],e:"Se recoloca una vez que la cubeta está fuera de la boca."},
+{p:"¿De qué material es el análogo?",o:["Acero o bronce","Titanio grado médico","Plástico calcinable","Oro"],e:"Es una copia exacta del implante en un material mucho más barato."},
+{p:"¿Qué parte del análogo debe ser exacta al implante?",o:["La cabeza, que simula el módulo de cresta","El cuerpo","El ápice","Todo, incluido el color"],e:"El cuerpo puede ser distinto porque queda en el yeso."},
+{p:"¿Qué pasa con el calcinable en el horno?",o:["Se calcina y en su espacio queda el metal","Se endurece","Se convierte en titanio","Se funde con el yeso"],e:"Sirve para modelar la estructura metálica de la prótesis."},
+{p:"El tornillo de retención o definitivo suele ser de…",o:["Titanio u oro","Plástico","Bronce","Acero inoxidable de laboratorio"],e:"Es de mejor calidad porque se queda en boca con la prótesis."},
+{p:"¿Qué aditamento se usa en técnicas indirectas junto al transfer?",o:["El análogo","El tornillo de cobertura","El pilar de cicatrización","La lámina perforada"],e:"El análogo se une al transfer tras tomar la impresión."}
+]},
+{id:"t9",ut:"Unidad 2",titulo:"Pilares",pags:"págs. 37-39",
+ap:[
+{t:"Qué es",r:"Aditamento que, unido al implante, ayuda a soportar la prótesis definitiva y se queda en la boca. Todos cumplen la misma función: la máxima unión entre prótesis e implante; cambia la forma o el material."},
+{t:"Partes del pilar",r:"1) Parte coronal: donde asienta la prótesis. 2) Parte transmucosa: en contacto con la mucosa, cónica o troncocónica. 3) Tornillo de retención: fija el pilar al implante. 4) Sistema rotacional o antirrotacional según la prótesis."},
+{t:"Clasificación",r:"Por supraestructura: cementada (rectos, angulados) o atornillada (rotatorio, antirrotatorio). Por diseño: bola, anclaje, imanes. Por material: metálicos, cerámicos, de circonio. Por rotación: para atornillar rotatorios o antirrotatorios."},
+{t:"Pilar COC y UCLA",r:"COC: cónico de titanio, para corona cementada, con hexágono interno antirrotatorio (unitarias); recto o angulado. UCLA: atornilla la prótesis directamente al implante con pilares calcinables o sobrecolados."},
+{t:"Angulados y tallados",r:"Angulados: corrigen la angulación del implante si se puso distinta a la deseada (estuche de prueba COC con 15º y 20º y alturas de 4,0, 5,5 y 7,0 mm). Tallados: se tallan buscando paralelismo en la vía de inserción, en laboratorio o clínica."}
+],
+q:[
+{p:"¿Qué función tienen todos los pilares?",o:["Garantizar la máxima unión entre prótesis e implante","Sellar la encía temporalmente","Copiar el implante en el modelo","Proteger la rosca durante la cicatrización"],e:"Lo que cambia es su forma o su material."},
+{p:"¿El pilar se queda en la boca del paciente?",o:["Sí, ayuda a soportar la prótesis definitiva","No, solo se usa en el laboratorio","Solo durante la cicatrización","Solo en la toma de impresiones"],e:"El temario lo define como aditamento que se quedará en boca."},
+{p:"¿Cuál es la parte transmucosa del pilar?",o:["La que está en contacto con la mucosa","Donde asienta la prótesis","El tornillo que lo fija","La que entra en el hueso"],e:"Puede ser cónica o troncocónica."},
+{p:"¿Dónde se asienta la prótesis en el pilar?",o:["En la parte coronal","En la parte transmucosa","En el tornillo de retención","En el ápice"],e:"Es la parte 1 del pilar."},
+{p:"El tornillo de retención del pilar…",o:["Fija el pilar al implante y puede ser parte del pilar o independiente","Sella la encía","Se calcina en el horno","Solo se usa en laboratorio"],e:"Es la parte 3 del pilar."},
+{p:"Según la supraestructura cementada, los pilares pueden ser…",o:["Rectos o angulados","Rotatorios o antirrotatorios","De bola o imanes","Metálicos o cerámicos"],e:"Los de supraestructura atornillada son rotatorios o antirrotatorios."},
+{p:"¿Cuál es una clasificación según el diseño del pilar?",o:["Tipo bola, tipo anclaje e imanes","Metálicos, cerámicos y de circonio","Rectos y angulados","Largos y cortos"],e:"El material de la superficie es otra clasificación distinta."},
+{p:"¿Para qué se usa el pilar COC?",o:["Para restaurar con una corona cementada","Para sobredentaduras","Para técnica UCLA","Para tomar impresiones"],e:"Es cónico, de titanio, con hexágono interno antirrotatorio."},
+{p:"El pilar COC tiene conexión…",o:["Hexágono interno antirrotatorio","Hexágono externo rotatorio","Circular rotatoria","De bola"],e:"Es para prótesis unitarias y puede ser recto o angulado."},
+{p:"¿En qué se basa la técnica UCLA?",o:["En atornillar la prótesis directamente al implante con pilares calcinables o sobrecolados","En cementar la corona al pilar","En usar imanes","En tallar el pilar en boca"],e:"Usa pilar calcinable o sobrecolado."},
+{p:"¿Para qué sirven los pilares angulados?",o:["Para rectificar la angulación del implante","Para sobredentaduras","Para sellar la encía","Para aumentar la altura del hueso"],e:"Por ejemplo si se colocó angulado por limitaciones anatómicas."},
+{p:"¿Qué alturas tienen los pilares de prueba del estuche COC?",o:["4,0, 5,5 y 7,0 mm","2, 4 y 6 mm","10, 12 y 14 mm","1, 2 y 3 mm"],e:"El de diámetro regular incluye también pilares angulados de 15º y 20º."},
+{p:"¿Por qué se tallan los pilares?",o:["Para buscar paralelismo en la vía de inserción","Para hacerlos más rugosos","Para que se integren al hueso","Para quitarles el tornillo"],e:"Se pueden tallar en el laboratorio o en clínica."}
+]},
+{id:"t10",ut:"Unidad 2",titulo:"Tipos de prótesis sobre implantes",pags:"págs. 40-41",
+ap:[
+{t:"Dos criterios",r:"Las prótesis sobre implantes se clasifican según la presencia o ausencia de contacto mucoso y según el tipo de fijación de la prótesis sobre el pilar."},
+{t:"Implantosoportadas",r:"La mucosa no recibe fuerza oclusal directa: todo lo soportan los implantes. Corona unitaria (1 implante, 1 corona), puente (1 implante soporta 2 coronas, 2 soportan 3, 3 soportan 5) y prótesis híbrida."},
+{t:"Prótesis híbrida",r:"Estructura fija atornillada sobre implantes, con base metálica y resina encima que simula la encía. Los dientes son de acrílico. Es fija."},
+{t:"Implantomucosoportadas",r:"Se fijan a los implantes con sistemas de anclaje (bola, locator…) y se estabilizan apoyándose en el tejido blando. Son las sobredentaduras, que son removibles."},
+{t:"Atornilladas",r:"Necesitan acceso al tornillo por oclusal a través de la chimenea. Ventaja: se retiran fácil para revisar la encía o reparar la corona. Inconveniente: la estética de la chimenea, que se obtura con composite del color de la corona."},
+{t:"Cementadas",r:"La prótesis se cementa al pilar (el pilar sí va atornillado al implante). Ventaja: estética, no hay chimenea. Desventajas: se puede descementar o, peor, aflojarse el pilar con la prótesis cementada."}
+],
+q:[
+{p:"¿Según qué dos criterios se clasifican las prótesis sobre implantes?",o:["Contacto mucoso y tipo de fijación","Material y color","Número de dientes y edad","Marca y precio"],e:"Son los apartados 5.1 y 5.2 de la unidad 2."},
+{p:"En una prótesis implantosoportada…",o:["La mucosa no recibe fuerza oclusal directa","La mucosa soporta la mayor parte","Se usa siempre un anclaje de bola","Es siempre removible"],e:"La soportan exclusivamente los implantes."},
+{p:"Según el temario, ¿cuántas coronas soportan 2 implantes en un puente?",o:["3","2","5","4"],e:"1 implante soporta 2 coronas, 2 soportan 3 y 3 soportan 5."},
+{p:"¿Cuántas coronas soportan 3 implantes en un puente?",o:["5","3","6","4"],e:"Así lo indica el temario."},
+{p:"La prótesis híbrida es…",o:["Fija y atornillada, con base metálica, resina que simula encía y dientes de acrílico","Removible con locator","Una corona unitaria de circonio","Una sobredentadura"],e:"Es un tipo de prótesis implantosoportada."},
+{p:"Las sobredentaduras son prótesis…",o:["Implantomucosoportadas y removibles","Implantosoportadas fijas","Híbridas atornilladas","Cementadas unitarias"],e:"Se fijan con anclajes (bola, locator) y apoyan en el tejido blando."},
+{p:"¿Cómo se llama el orificio de acceso al tornillo en una prótesis atornillada?",o:["Chimenea","Fosita","Laguna","Canal de Havers"],e:"Está en la cara oclusal."},
+{p:"Ventaja de la prótesis atornillada:",o:["Facilidad para retirar la corona y revisar o reparar","Mejor estética sin orificio","No necesita tornillo","No se afloja nunca"],e:"Su inconveniente es la estética de la chimenea."},
+{p:"¿Cómo se resuelve el problema estético de la chimenea?",o:["Obturándola con composite del color de la corona","Con un pilar angulado","Cementando la corona","Con oro"],e:"El temario dice que se resuelve fácilmente."},
+{p:"En una prótesis cementada, el pilar…",o:["Sí va atornillado al implante","Va cementado al implante","No existe","Va pegado a la encía"],e:"Lo que se cementa es la prótesis al pilar."},
+{p:"Ventaja principal de la prótesis cementada:",o:["Estética, porque no necesita chimenea","Es más fácil de retirar","Nunca se descementa","No necesita pilar"],e:"La ventaja es fundamentalmente estética."},
+{p:"¿Cuál es la peor desventaja de la prótesis cementada?",o:["Que se afloje el pilar estando la prótesis cementada","Que tenga chimenea","Que sea removible","Que no se pueda hacer en titanio"],e:"También puede descementarse."}
+]}
+];
+
+</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='protesis-implantes-v1';
+let S={sel:TEMAS.map(t=>t.id),fallos:[],stats:{}};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o)S=Object.assign(S,o)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ALL=[];TEMAS.forEach(t=>t.q.forEach((q,i)=>ALL.push({id:t.id+'-'+i,tema:t.id,...q})));
+const tit=id=>TEMAS.find(t=>t.id===id).titulo;
+
+// tabs
+const show=v=>{document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('#v-res').hidden=v!=='res';$('#v-test').hidden=v!=='test';window.scrollTo(0,0)};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
+
+// resúmenes
+function renderTemas(){let ut='',h='';
+  TEMAS.forEach(t=>{if(t.ut!==ut){ut=t.ut;h+=`<div class="ut">${esc(ut==='Unidad 1'?'Unidad 1 · Osteointegración y materiales de los implantes':'Unidad 2 · Implantes, pilares y tipos de rehabilitación protésica')}</div>`}
+    const st=S.stats[t.id];const pct=st&&st.n?Math.round(st.ok/st.n*100)+'% aciertos':t.q.length+' preguntas';
+    h+=`<details class="tema"><summary><span>${esc(t.titulo)}</span><span class="small">${esc(t.pags)} · ${pct}</span></summary><div class="body">${t.ap.map(a=>`<div class="ap"><strong>${esc(a.t)}</strong><p>${esc(a.r)}</p></div>`).join('')}
+    <div class="row" style="margin-top:14px"><button class="btn" data-t="${t.id}">Test de este tema</button></div></div></details>`});
+  $('#temas').innerHTML=h;
+  $('#temas').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.sel=[b.dataset.t];save();renderChips();show('test');start()});
+  const tot=Object.values(S.stats).reduce((a,s)=>({n:a.n+s.n,ok:a.ok+s.ok}),{n:0,ok:0});
+  $('#progreso').textContent=tot.n?`Llevas ${tot.n} respuestas, ${Math.round(tot.ok/tot.n*100)}% bien`:`${ALL.length} preguntas en total`;
+}
+
+// test setup
+let nQ=20,order='mix',quiz=null;
+function renderChips(){$('#chips').innerHTML=TEMAS.map(t=>`<label class="chip ${S.sel.includes(t.id)?'on':''}"><input type="checkbox" value="${t.id}" ${S.sel.includes(t.id)?'checked':''}>${esc(t.titulo)}</label>`).join('');
+  $('#chips').querySelectorAll('input').forEach(c=>c.onchange=()=>{S.sel=[...$('#chips').querySelectorAll('input:checked')].map(x=>x.value);save();renderChips()});
+  $('#fallos').hidden=!S.fallos.length;$('#fallos').textContent=`Repasar mis fallos (${S.fallos.length})`}
+$('#todos').onclick=()=>{S.sel=TEMAS.map(t=>t.id);save();renderChips()};
+$('#ninguno').onclick=()=>{S.sel=[];save();renderChips()};
+const seg=(id,cb)=>$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(b)});
+seg('#nseg',b=>nQ=b.textContent==='Todas'?9999:+b.textContent);seg('#oseg',b=>order=b.dataset.o);
+
+function build(pool){
+  let qs=shuffle(pool.slice()).slice(0,nQ);
+  if(order==='tema'){const idx=id=>TEMAS.findIndex(t=>t.id===id);qs.sort((a,b)=>idx(a.tema)-idx(b.tema))}
+  return qs.map(q=>({...q,ops:shuffle(q.o.map((o,i)=>({o,ok:i===0})))}));
+}
+function start(pool){
+  pool=pool||ALL.filter(q=>S.sel.includes(q.tema));
+  if(!pool.length){$('#aviso').textContent='Marca al menos un tema.';return}
+  $('#aviso').textContent='';quiz={qs:build(pool),i:0,ans:[]};$('#setup').hidden=true;$('#quiz').hidden=false;renderQ();
+}
+$('#go').onclick=()=>start();
+$('#fallos').onclick=()=>start(ALL.filter(q=>S.fallos.includes(q.id)));
+
+function renderQ(){
+  const {qs,i}=quiz;if(i>=qs.length)return end();
+  const q=qs[i],ok=quiz.ans.filter(a=>a.ok).length;
+  $('#quiz').innerHTML=`<div class="row" style="justify-content:space-between"><span class="small">Pregunta ${i+1} de ${qs.length}</span><span class="small">Aciertos: ${ok}</span></div>
+  <div class="bar"><i style="width:${i/qs.length*100}%"></i></div><span class="qtag">${esc(tit(q.tema))}</span>
+  <h2 style="font-size:21px">${esc(q.p)}</h2>
+  <div class="opts">${q.ops.map((o,k)=>`<button class="opt" data-k="${k}"><b>${'ABCD'[k]}</b><span>${esc(o.o)}</span></button>`).join('')}</div>
+  <div id="after" hidden><div class="expl" id="ex"></div><div class="row"><button class="btn" id="next">${i+1<qs.length?'Siguiente':'Ver nota'}</button><button class="btn ghost" id="salir">Salir</button></div></div>`;
+  $('#quiz').querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(+b.dataset.k));
+}
+function answer(k){
+  const q=quiz.qs[quiz.i],ok=q.ops[k].ok;quiz.ans.push({ok,q});
+  const st=S.stats[q.tema]||(S.stats[q.tema]={n:0,ok:0});st.n++;if(ok)st.ok++;
+  S.fallos=S.fallos.filter(f=>f!==q.id);if(!ok)S.fallos.push(q.id);save();
+  $('#quiz').querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true;if(q.ops[j].ok)b.classList.add('right');else if(j===k)b.classList.add('wrong')});
+  $('#ex').innerHTML=`<strong>${ok?'¡Bien!':'Casi. La buena es la verde.'}</strong> `;$('#ex').append(q.e);
+  $('#after').hidden=false;$('#next').onclick=()=>{quiz.i++;renderQ()};$('#salir').onclick=()=>{quiz.i=quiz.qs.length;renderQ()};
+  $('#next').scrollIntoView({block:'nearest',behavior:'smooth'});
+}
+function end(){
+  const a=quiz.ans,n=a.length,ok=a.filter(x=>x.ok).length;
+  if(!n){back();return}
+  const by={};a.forEach(x=>{const t=x.q.tema;by[t]=by[t]||{n:0,ok:0};by[t].n++;if(x.ok)by[t].ok++});
+  const f=a.filter(x=>!x.ok);
+  $('#quiz').innerHTML=`<h2>Tu nota</h2><div class="big">${(ok/n*10).toFixed(1).replace('.',',')}</div><p class="small">${ok} de ${n} bien</p>
+  ${Object.entries(by).map(([t,v])=>`<div class="stat"><span>${esc(tit(t))}</span><span class="small">${v.ok}/${v.n}</span></div><div class="bar"><i style="width:${v.ok/v.n*100}%"></i></div>`).join('')}
+  ${f.length?`<h3 style="margin-top:18px">Repasa estas</h3>${f.map(x=>`<div class="ap"><strong>${esc(x.q.p)}</strong><p>${esc(x.q.o[0])}</p></div>`).join('')}`:'<p>¡Todas bien! 🎉</p>'}
+  <div class="row" style="margin-top:18px">${f.length?'<button class="btn" id="rf">Otra vez solo con los fallos</button>':''}<button class="btn ghost" id="otro">Otro test</button></div>`;
+  if(f.length)$('#rf').onclick=()=>start(f.map(x=>x.q));
+  $('#otro').onclick=back;renderTemas();
+}
+function back(){$('#quiz').hidden=true;$('#setup').hidden=false;renderChips()}
+
+// pomodoro
+let pm={work:true,left:1500,t:null,n:0},ac=null;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const pdraw=()=>{$('#ptime').textContent=fmt(pm.left);$('#pomoBtn').textContent=fmt(pm.left);$('#pmode').textContent=pm.work?'A estudiar':'Descanso';$('#pgo').textContent=pm.t?'Pausa':'Empezar';$('#pomoBtn').style.background=pm.work?'#ff6b5a':'#11865a'};
+const beep=()=>{try{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.2,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+1.2);o.start();o.stop(ac.currentTime+1.2)}catch(e){}try{navigator.vibrate&&navigator.vibrate([300,100,300])}catch(e){}};
+const tick=()=>{if(--pm.left>0)return pdraw();beep();if(pm.work){pm.n++;pm.work=false;pm.left=pm.n%4?300:900}else{pm.work=true;pm.left=1500}pdraw()};
+$('#pomoBtn').onclick=()=>{const p=$('#pomo');p.hidden=!p.hidden;$('#pomoBtn').setAttribute('aria-expanded',!p.hidden)};
+$('#pgo').onclick=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}if(pm.t){clearInterval(pm.t);pm.t=null}else pm.t=setInterval(tick,1000);pdraw()};
+$('#preset').onclick=()=>{clearInterval(pm.t);pm={work:true,left:1500,t:null,n:0};pdraw()};
+
+renderTemas();renderChips();pdraw();
+}
+</script>
+</body>
+</html>
