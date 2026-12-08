@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudia: Restauraciones y recubrimientos estéticos</title>
+<meta name="claude:search" content="Página de estudio del módulo Restauraciones y recubrimientos estéticos de 2º de Prótesis Dentales. Resúmenes cortos por tema y apartado y tests de cuatro opciones con corrección, nota por tema y repaso de fallos. Estética de libreta cuadriculada con subrayador y un temporizador pomodoro flotante.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--grid:#e6ebf6;--ink:#1a1c2b;--soft:#5b6075;--pen:#2340d8;--hl:#ffe14d;--pink:#e0307f;--ok:#11865a;--card:#fff;--line:#cfd6e6}
+@media (prefers-color-scheme:dark){:root{--bg:#13151d;--grid:#1f2333;--ink:#eef0f8;--soft:#a6abc2;--pen:#8fa2ff;--pink:#ff7ab6;--ok:#4fd69c;--card:#1a1d29;--line:#2c3146}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;overflow-x:hidden}
+main{max-width:860px;margin:0 auto;padding:22px 14px 120px}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(28px,6vw,44px)}h2{font-size:24px;margin-bottom:8px}h3{font-size:19px}
+.mark{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);color:inherit}
+.lead{color:var(--soft);margin:6px 0 18px}
+.tabs{display:flex;gap:6px;margin-bottom:-2px;position:relative;z-index:1}
+.tab{flex:1;font:600 16px Fredoka,sans-serif;border:2px solid var(--line);border-bottom:0;background:var(--grid);color:var(--soft);padding:10px 8px;border-radius:12px 12px 0 0;cursor:pointer;min-height:46px}
+.tab[aria-selected=true]{background:var(--card);color:var(--ink);border-color:var(--ink)}
+.sheet{background:var(--card);border:2px solid var(--ink);border-radius:0 0 14px 14px;padding:clamp(14px,3vw,28px);box-shadow:5px 5px 0 var(--pen)}
+.btn{font:600 17px Fredoka,sans-serif;border:2px solid var(--ink);background:var(--hl);color:#1a1c2b;padding:11px 18px;border-radius:12px;cursor:pointer;min-height:46px;box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,.opt:focus-visible,.tab:focus-visible,summary:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.small{font-size:14px;color:var(--soft)}
+.ut{font:600 14px Fredoka,sans-serif;color:var(--pen);margin:20px 0 6px}
+details.tema{border:2px solid var(--line);border-radius:12px;margin:8px 0;background:var(--bg)}
+details.tema[open]{border-color:var(--pen)}
+summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;font:600 18px Fredoka,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary>span:first-child{min-width:0;flex:1 1 auto;overflow-wrap:anywhere}
+summary .small{font:14px Nunito,sans-serif;white-space:nowrap;flex:0 0 auto;text-align:right}
+@media (max-width:480px){summary{flex-wrap:wrap;font-size:17px}summary .small{flex-basis:100%;text-align:left;white-space:normal}}
+.body{padding:0 14px 14px}
+.ap{margin:12px 0 0;padding-left:12px;border-left:4px solid var(--hl)}.ap p{margin:2px 0 0}
+.ap strong{font-family:Fredoka,sans-serif;font-weight:500;color:var(--pen)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.chip{display:flex;gap:8px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:8px 12px;cursor:pointer;background:var(--bg);font-weight:700;min-height:44px}
+.chip input{width:20px;height:20px;accent-color:var(--pen)}
+.chip.on{border-color:var(--pen)}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--ink);font:600 15px Fredoka,sans-serif;padding:8px 14px;min-height:42px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.opts{display:grid;gap:10px;margin:16px 0}
+.opt{text-align:left;font:16px/1.4 Nunito,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:48px;display:flex;gap:10px}
+.opt b{font-family:Fredoka,sans-serif;color:var(--pen)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.opt.wrong{border-color:var(--pink);background:color-mix(in srgb,var(--pink) 14%,var(--bg))}
+.opt:disabled{cursor:default}
+.expl{background:color-mix(in srgb,var(--hl) 30%,var(--bg));border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.bar{height:10px;background:var(--grid);border-radius:99px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--pen)}
+.qtag{display:inline-block;font-size:13px;background:var(--grid);border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.big{font:600 64px/1 Fredoka,sans-serif;color:var(--pen)}
+.stat{display:flex;justify-content:space-between;gap:10px}
+.note{font-size:14px;color:var(--soft);border-top:2px dashed var(--line);margin-top:18px;padding-top:12px}
+[hidden]{display:none!important}
+#pomoBtn{position:fixed;right:16px;bottom:16px;z-index:9;width:64px;height:64px;border-radius:50%;border:2px solid var(--ink);background:#ff6b5a;color:#fff;font:600 15px Fredoka,sans-serif;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+#pomo{position:fixed;right:16px;bottom:92px;z-index:9;width:min(280px,calc(100vw - 32px));background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:16px;box-shadow:5px 5px 0 var(--pen);text-align:center}
+#pomo .big{font-size:52px;margin:6px 0 10px;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+  <h1>Restauraciones y <span class="mark">recubrimientos estéticos</span></h1>
+  <p class="lead">C.F.G.S. 2º Prótesis Dentales. Resúmenes y tests sacados solo de tu temario (temas 1 a 3, págs. 9-49).</p>
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-v="res">Resúmenes</button>
+    <button class="tab" role="tab" aria-selected="false" data-v="test">Test</button>
+  </nav>
+
+  <section class="sheet" id="v-res">
+    <div class="row" style="justify-content:space-between">
+      <h2>Temas</h2>
+      <span class="small" id="progreso"></span>
+    </div>
+    <p class="small" style="margin-top:0">Toca un tema para ver sus resúmenes. Cada apartado tiene menos de 300 caracteres.</p>
+    <div id="temas"></div>
+    <p class="note">Incluye las páginas 9 a 49 del libro, sacadas del vídeo.</p>
+  </section>
+
+  <section class="sheet" id="v-test" hidden>
+    <div id="setup">
+      <h2>Prepara tu test</h2>
+      <p class="small" style="margin:0">Marca solo los temas que entran. No saldrá nada de los demás.</p>
+      <div class="chips" id="chips"></div>
+      <div class="row" style="margin-bottom:10px">
+        <button class="btn ghost" id="todos">Marcar todos</button>
+        <button class="btn ghost" id="ninguno">Quitar todos</button>
+      </div>
+      <div class="row" style="margin:14px 0">
+        <span class="small">Preguntas:</span>
+        <div class="seg" id="nseg"><button aria-pressed="false">10</button><button aria-pressed="true">20</button><button aria-pressed="false">40</button><button aria-pressed="false">Todas</button></div>
+      </div>
+      <div class="row" style="margin:14px 0">
+        <span class="small">Orden:</span>
+        <div class="seg" id="oseg"><button aria-pressed="true" data-o="mix">Aleatorio</button><button aria-pressed="false" data-o="tema">Por tema</button></div>
+      </div>
+      <div class="row">
+        <button class="btn" id="go">Empezar test</button>
+        <button class="btn ghost" id="fallos" hidden>Repasar mis fallos</button>
+      </div>
+      <p class="small" id="aviso" role="status"></p>
+    </div>
+    <div id="quiz" hidden></div>
+  </section>
+</main>
+
+<button id="pomoBtn" aria-expanded="false" aria-controls="pomo">25:00</button>
+<div id="pomo" hidden>
+  <h3 id="pmode">A estudiar</h3>
+  <div class="big" id="ptime">25:00</div>
+  <div class="row" style="justify-content:center"><button class="btn" id="pgo">Empezar</button><button class="btn ghost" id="preset">Reiniciar</button></div>
+  <p class="small" style="margin:10px 0 0">25 min de estudio y 5 de descanso. Cada 4, descanso de 15.</p>
+</div>
+
+<script>
+// Contenido sacado solo del temario "Restauraciones y recubrimientos estéticos" (vídeo del libro, págs. 9-49).
+// En cada pregunta, la opción correcta es SIEMPRE la primera; la web las baraja al mostrarlas.
+const TEMAS = [
+{id:"a1",ut:"Tema 1 · Restauraciones provisionales en resina",titulo:"Provisionales: concepto, funciones e indicaciones",pags:"págs. 9-10 y 12",
+ap:[
+{t:"Qué son",r:"Prótesis temporales sobre dientes preparados o implantes mientras se hace la definitiva. Mantienen función, estética y salud de los tejidos. Suelen ser de resina acrílica o compuesta, sencilla de manejar y barata."},
+{t:"Formas en prótesis fija",r:"Coronas provisionales unitarias, puentes provisionales, provisionales implantosoportados y provisionales estéticos anteriores. Un buen provisional influye directamente en el éxito del tratamiento definitivo."},
+{t:"Funciones",r:"Proteger el diente tallado (dentina expuesta, sensibilidad), mantener la masticación y la estética, conservar la posición dental (evitar migraciones), proteger la encía y evaluar la definitiva: forma, longitud coronaria, estética y oclusión."},
+{t:"Indicaciones",r:"Tras tallar para coronas o puentes, rehabilitaciones extensas o largas, tratamientos estéticos anteriores, tratamientos implantológicos, cambios oclusales, proteger la encía y pacientes con alta demanda estética."}],
+q:[
+{p:"¿Qué es una restauración provisional?",o:["Una prótesis temporal que se pone mientras se hace la definitiva","La prótesis definitiva de cerámica","Un modelo de yeso","Una llave de silicona"],e:"Son prótesis temporales sobre dientes preparados o implantes mientras se confecciona la definitiva."},
+{p:"¿Con qué materiales se fabrican normalmente los provisionales?",o:["Resinas acrílicas o resinas compuestas provisionales","Porcelana feldespática","Oro y paladio","Yeso tipo IV"],e:"Se fabrican normalmente con resinas acrílicas o resinas compuestas provisionales."},
+{p:"¿Cuál de estas NO es una forma de provisional en prótesis fija según el temario?",o:["Dentadura completa removible","Corona provisional unitaria","Puente provisional","Provisional implantosoportado"],e:"Formas: coronas unitarias, puentes, implantosoportados y estéticos anteriores."},
+{p:"¿Por qué el provisional protege el diente tallado?",o:["Porque tras el tallado la dentina queda expuesta y puede haber sensibilidad","Porque endurece el esmalte","Porque blanquea el diente","Porque sustituye al implante"],e:"Después del tallado la dentina queda expuesta y puede aparecer sensibilidad."},
+{p:"¿Qué evita la función de conservación de la posición dental?",o:["Las migraciones dentarias","La sensibilidad","La placa","Los cambios de color"],e:"Conservación de la posición dental: evitan migraciones dentarias."},
+{p:"¿En qué sector es especialmente importante mantener la estética con el provisional?",o:["En el sector anterior","En los terceros molares","En el paladar","En ninguno"],e:"Mantenimiento de la estética: especialmente importante en el sector anterior."},
+{p:"¿Qué permite comprobar el provisional de cara a la prótesis definitiva?",o:["Forma dental, longitud coronaria, estética de la sonrisa y función oclusal","Solo el color del metal","La temperatura del horno","El tipo de yeso"],e:"Permiten comprobar forma, longitud coronaria, estética de la sonrisa y función oclusal."},
+{p:"¿Cuál de estas es una indicación de los provisionales?",o:["Tratamientos implantológicos","Limpieza dental rutinaria","Ortodoncia con brackets","Blanqueamiento"],e:"Indicaciones: tras tallado, rehabilitaciones extensas, estéticos anteriores, implantológicos y cambios oclusales."},
+{p:"Según el temario, un provisional no es simplemente…",o:["«Un diente de paso»","«Una corona de oro»","«Un modelo de estudio»","«Una prótesis removible»"],e:"Un provisional no es simplemente 'un diente de paso': tiene un papel fundamental en clínica y laboratorio."},
+{p:"¿Qué tres tipos de requisitos debe cumplir un provisional?",o:["Funcionales, biológicos y estéticos","Solo estéticos","Térmicos y eléctricos","Solo económicos"],e:"Aunque sean provisionales, deben cumplir requisitos funcionales, biológicos y estéticos."}]},
+
+{id:"a2",ut:"Tema 1 · Restauraciones provisionales en resina",titulo:"Materiales y estética del provisional",pags:"págs. 11 y 13",
+ap:[
+{t:"Resinas acrílicas (PMMA)",r:"El material más usado en provisionales de laboratorio. Ventajas: fácil de manipular, barato y con buena estética provisional. Inconvenientes: menor resistencia y contracción de polimerización. (Junto a esta página la alumna anotó «Cae».)"},
+{t:"Bis-acrílicas y CAD-CAM",r:"Bis-acrílicas: más modernas, con menos contracción, más estabilidad de color y menos calor. CAD-CAM: bloques fresados digitalmente, con más precisión, mejor adaptación y estabilidad estructural."},
+{t:"Circunstancias estéticas",r:"Color parecido al diente natural, forma anatómica (cúspides, bordes incisales), volumen sin sobrecontornos, perfil de emergencia y simetría, sobre todo en incisivos."},
+{t:"Si está mal diseñado",r:"Un provisional mal diseñado puede provocar inflamación gingival, migración dental, problemas de mordida e insatisfacción estética."}],
+q:[
+{p:"¿Cuál es el material más utilizado en provisionales de laboratorio?",o:["Resina acrílica (PMMA)","Resina bis-acrílica","Bloques CAD-CAM","Cerámica"],e:"Resinas acrílicas (PMMA): material más utilizado en provisionales de laboratorio."},
+{p:"¿Cuál es un inconveniente de las resinas acrílicas (PMMA)?",o:["Contracción de polimerización","Coste muy alto","Mala estética","Difícil manipulación"],e:"Inconvenientes de la PMMA: menor resistencia y contracción de polimerización."},
+{p:"¿Qué ventaja tienen las resinas bis-acrílicas frente a otras?",o:["Menor contracción y mayor estabilidad de color","Son las más baratas","Se fresan digitalmente","Son metálicas"],e:"Bis-acrílicas: menor contracción, mayor estabilidad cromática y menor generación de calor."},
+{p:"¿Qué resinas generan menos calor según el temario?",o:["Las bis-acrílicas","Las acrílicas PMMA","Las de autocurado clásicas","Ninguna"],e:"Las bis-acrílicas tienen menor generación de calor."},
+{p:"¿Cómo se obtienen las resinas provisionales CAD-CAM?",o:["Fresando bloques de resina de forma digital","Vertiendo resina en una llave","Con polvo y líquido a mano","Cociéndolas en el horno cerámico"],e:"Son bloques de resina fresados digitalmente."},
+{p:"¿Qué ofrecen las resinas provisionales CAD-CAM?",o:["Mayor precisión, mejor adaptación y estabilidad estructural","Menor precio","Más contracción","Peor ajuste"],e:"CAD-CAM: mayor precisión, mejor adaptación y estabilidad estructural."},
+{p:"En las circunstancias estéticas, ¿qué hay que evitar en el volumen?",o:["Los sobrecontornos","Los contactos","El color","El brillo"],e:"Volumen: evitar sobrecontornos."},
+{p:"¿Qué puede provocar un provisional mal diseñado?",o:["Inflamación gingival","Mejor oclusión","Menos placa","Mayor resistencia"],e:"Puede provocar inflamación gingival, migración dental, problemas de mordida e insatisfacción estética."},
+{p:"¿Cuál es una ventaja de la PMMA?",o:["Bajo coste","Mayor resistencia que todas","Sin contracción","Fresado digital"],e:"Ventajas de la PMMA: fácil manipulación, bajo coste y buena estética provisional."}]},
+
+{id:"a3",ut:"Tema 1 · Restauraciones provisionales en resina",titulo:"Técnicas, encerado y llave de silicona",pags:"págs. 13-15",
+ap:[
+{t:"Técnica directa",r:"Se hace en clínica, en la boca del paciente. Más rápida pero menos precisa, y con más riesgo térmico si no se controla la resina."},
+{t:"Técnica indirecta y mixta",r:"Indirecta: en laboratorio sobre modelo de yeso; más precisión, mejor acabado y más control de anatomía y contactos. Es la más usada por su calidad final. Mixta: parte en clínica y parte en laboratorio."},
+{t:"Separador y encerado",r:"Antes de encerar se aplica separador al yeso: evita que la cera se pegue, facilita el despegado y protege el modelo. El encerado reproduce altura, anchura mesiodistal, caras, contactos, surcos y bordes. Define la forma final."},
+{t:"Llave de silicona",r:"Molde negativo que copia el encerado. Silicona normalmente de adición: mezclar base y catalizador, colocar, esperar fraguado y retirar con cuidado. Sin burbujas, bien adaptada y con espesor suficiente. Guía la anatomía de la resina."}],
+q:[
+{p:"¿Dónde se realiza la técnica directa?",o:["En clínica, en la boca del paciente","En el laboratorio sobre yeso","En el horno","En una fresadora"],e:"La técnica directa se realiza en clínica, en la boca del paciente."},
+{p:"¿Qué inconveniente tiene la técnica directa?",o:["Menos precisa y con más riesgo térmico","Es la más lenta","Necesita modelo de yeso","No se puede hacer en clínica"],e:"Directa: más rápida, menos precisa y con mayor riesgo térmico."},
+{p:"¿Qué técnica es la más utilizada en el laboratorio por su calidad final?",o:["La indirecta","La directa","La mixta","Ninguna"],e:"En prótesis dental de laboratorio, la técnica indirecta es la más utilizada por su calidad final."},
+{p:"¿Sobre qué se realiza la técnica indirecta?",o:["Sobre un modelo de yeso","En la boca del paciente","Sobre el metal colado","Sobre el opaquer"],e:"Se realiza en laboratorio sobre modelo de yeso."},
+{p:"¿Qué es la técnica mixta?",o:["Parte se hace en clínica y parte en laboratorio","Mezclar dos resinas","Usar cera y yeso","Fresar y colar"],e:"Técnica mixta: parte en clínica y parte en laboratorio; combina rapidez y precisión."},
+{p:"¿Para qué se aplica el separador antes de modelar con cera?",o:["Para que la cera no se adhiera al yeso","Para endurecer la cera","Para dar color","Para crear espacio al cemento"],e:"El separador evita que la cera se adhiera al yeso, facilita el despegado y protege el modelo."},
+{p:"¿Qué es la llave de silicona?",o:["Un molde negativo que copia la forma del encerado","Una herramienta para abrir el horno","Un tipo de resina","Un articulador"],e:"La llave de silicona es un molde negativo que copiará la forma del encerado."},
+{p:"¿Qué silicona se usa normalmente para la llave?",o:["De adición","De condensación","Alginato","No se usa silicona"],e:"Seleccionar silicona adecuada (normalmente de adición)."},
+{p:"¿Cuál de estos es un aspecto a vigilar en la llave de silicona?",o:["Ausencia de burbujas","Que esté muy caliente","Que sea muy fina","Que tenga color rojo"],e:"Aspectos a vigilar: ausencia de burbujas, buena adaptación, espesor suficiente y no deformarla al retirarla."},
+{p:"¿Qué define el encerado del provisional?",o:["La forma final del provisional","El color del metal","La temperatura de cocción","El tipo de yeso"],e:"Aquí se define la forma final del provisional: buen encerado, buen resultado."}]},
+
+{id:"a4",ut:"Tema 1 · Restauraciones provisionales en resina",titulo:"Resina, polimerizadora y orden",pags:"págs. 16-18",
+ap:[
+{t:"Mezcla y llenado",r:"La resina acrílica es el material principal. Seguir la proporción polvo/líquido del fabricante, mezclar lento, sin burbujas y esperar la fase plástica. Resina en la llave, llave sobre los muñones, presionar suave y quitar excesos."},
+{t:"Errores de llenado",r:"Un mal llenado produce porosidades, falta de ajuste y debilidad estructural."},
+{t:"Polimerizadora",r:"La resina se endurece en olla de presión o polimerizadora. Presión: menos poros y más compactación. Temperatura: activa la reacción (controlada). Tiempo: reacción completa y resistencia. Si falla: fragilidad, cambios de color u olor a monómero."},
+{t:"Orden y conclusión",r:"Limpieza y orden evitan contaminación y errores. Un provisional mal hecho puede arruinar un buen tratamiento: debe hacerse con la misma precisión que una definitiva."}],
+q:[
+{p:"¿Cuál es el material principal del provisional?",o:["La resina acrílica","La cerámica","El metal","El yeso"],e:"La resina acrílica es el material principal del provisional."},
+{p:"¿Qué proporción hay que seguir en la mezcla de resina?",o:["La de polvo/líquido indicada por el fabricante","Siempre mitad y mitad","A ojo","Más líquido que polvo siempre"],e:"Mezcla correcta: seguir proporción polvo/líquido indicada por el fabricante."},
+{p:"¿En qué fase de la resina se rellena la llave?",o:["En la fase plástica adecuada","Cuando ya está dura","Cuando es polvo seco","Después de polimerizar"],e:"Esperar fase plástica adecuada."},
+{p:"¿Qué produce un mal llenado de la llave?",o:["Porosidades, falta de ajuste y debilidad estructural","Más brillo","Mejor color","Menos peso"],e:"Un mal llenado produce porosidades, falta de ajuste y debilidad estructural."},
+{p:"¿Dónde suele polimerizarse la resina en el laboratorio?",o:["En una olla de presión o polimerizadora","En el horno cerámico","Al aire libre","En agua fría"],e:"Suele realizarse en una olla de presión o polimerizadora."},
+{p:"¿Qué aporta la presión durante la polimerización?",o:["Reduce los poros y mejora la compactación","Cambia el color","Aumenta la contracción","Nada"],e:"Presión: reduce la formación de poros y mejora la compactación."},
+{p:"¿Qué hace la temperatura en la polimerización?",o:["Activa la reacción de polimerización","Elimina el monómero sin más","Hace la resina transparente","Nada"],e:"Temperatura: activa la reacción; debe controlarse para evitar deformaciones o cambios de color."},
+{p:"¿Qué problema puede aparecer si no se respetan presión, temperatura y tiempo?",o:["Olores residuales de monómero","Más resistencia","Mejor estética","Menos porosidad"],e:"Problemas: fragilidad, cambios de color y olores residuales de monómero."},
+{p:"Según la conclusión, ¿cómo debe hacerse un provisional?",o:["Con la misma precisión que una restauración definitiva","Rápido y sin cuidado","Sin modelo","Solo en clínica"],e:"Aunque sea temporal, debe hacerse con la misma precisión que una definitiva."},
+{p:"¿Cuál de estas es una buena práctica de orden y limpieza?",o:["Clasificar correctamente los residuos","Dejar el instrumental sucio","Mezclar materiales","Trabajar con la mesa llena"],e:"Buenas prácticas: limpiar el instrumental, mesa ordenada, clasificar residuos y entregar limpio."}]},
+{id:"a5",ut:"Tema 2 · Prótesis metal-resina",titulo:"Metal-resina: concepto, materiales y preparación del metal",pags:"págs. 19-22",
+ap:[
+{t:"Qué es",r:"Prótesis fija con estructura metálica interna (resistencia y estabilidad) y recubrimiento de resina (estética). Equilibra coste, resistencia y estética, y enseña adhesión, estratificación y acabado. Son las llamadas coronas Veneer."},
+{t:"Elegir materiales",r:"Compatibilidad metal-resina, resistencia al desgaste, estabilidad del color, facilidad de manipulación, fabricante fiable y buen pulido. Los materiales de baja calidad pueden dar fracturas, cambios de color o desprendimientos."},
+{t:"Preparar el metal",r:"Objetivos: retención mecánica, superficie limpia y adhesión duradera. 1) Arenado con óxido de aluminio. 2) Limpieza con chorro de vapor o baño ultrasónico. 3) Retenciones: perlas, mallas, surcos. 4) Secado completo."},
+{t:"Error típico",r:"Un metal demasiado pulido o con grasa o polvo impide la unión con la resina y el recubrimiento puede desprenderse."}],
+q:[
+{p:"¿Qué aporta la estructura metálica en la prótesis metal-resina?",o:["Resistencia y estabilidad","Estética y naturalidad","Color","Translucidez"],e:"Estructura metálica interna → aporta resistencia y estabilidad."},
+{p:"¿Qué aporta el recubrimiento de resina?",o:["Estética y naturalidad","Resistencia","Retención mecánica","Conductividad"],e:"Recubrimiento de resina → aporta estética y naturalidad."},
+{p:"¿Cómo se llaman también las coronas metal-resina según el temario?",o:["Coronas Veneer","Coronas Jacket","Coronas Maryland","Coronas Richmond"],e:"Son las denominadas coronas Veneer."},
+{p:"¿Qué principios enseña la técnica metal-resina?",o:["Adhesión, estratificación y acabado","Colado y revestimiento","Fresado y sinterizado","Ortodoncia"],e:"Enseña principios básicos de adhesión, estratificación y acabado."},
+{p:"¿Qué puede provocar usar materiales de baja calidad?",o:["Fracturas, cambios de color o desprendimiento de la resina","Más brillo","Más resistencia","Menos peso"],e:"Pueden provocar fracturas, cambios de color o desprendimiento del recubrimiento."},
+{p:"¿Con qué se arena la estructura metálica?",o:["Con óxido de aluminio","Con arena de playa","Con yeso","Con alcohol"],e:"Arenado con óxido de aluminio para generar una ligera rugosidad."},
+{p:"¿Cómo se limpia la estructura después del arenado?",o:["Con chorro de vapor o baño ultrasónico","Con los dedos","Con cera","No se limpia"],e:"Se limpia mediante chorro de vapor o baño ultrasónico."},
+{p:"¿Cuál de estos es un sistema de retención mecánica para la resina?",o:["Perlas de retención","Laca espaciadora","Separador de yeso","Bebedero"],e:"Perlas de retención, mallas metálicas o surcos/microperforaciones."},
+{p:"¿Por qué un metal excesivamente pulido es un problema?",o:["Impide la correcta unión con la resina","Brilla demasiado","Pesa más","Se oxida"],e:"Un metal excesivamente pulido o contaminado impide la unión con la resina."},
+{p:"¿Cómo debe estar la estructura antes de aplicar materiales?",o:["Completamente seca","Húmeda","Engrasada","Caliente al rojo"],e:"Antes de aplicar cualquier material, la estructura debe estar completamente seca."}]},
+
+{id:"a6",ut:"Tema 2 · Prótesis metal-resina",titulo:"Color y opaquer",pags:"págs. 22-23",
+ap:[
+{t:"Elegir el color",r:"Se basa en la guía de colores que envía la clínica. Luz natural o lámparas de temperatura neutra. Los dientes jóvenes son más claros y translúcidos y los mayores, más oscuros y saturados. Hay que integrarlo con los vecinos y el grosor cambia el color."},
+{t:"Qué es el opaquer",r:"Capa intermedia entre el metal y la resina. Oculta el color oscuro o gris del metal, ayuda a la adhesión y es la base cromática para las masas de resina. (En la página la alumna anotó «muy importante».)"},
+{t:"Cómo se aplica",r:"Capa fina y homogénea sobre el metal preparado, sin acumulaciones, polimerizada según el fabricante y con una segunda capa si hace falta para cubrir todo el metal. Mal aplicado da zonas oscuras, diferencias de color o mala adhesión."}],
+q:[
+{p:"¿Con qué luz debe seleccionarse el color?",o:["Luz natural o lámparas de temperatura neutra","Luz roja","Oscuridad","Luz ultravioleta"],e:"Bajo luz natural o lámparas de temperatura neutra."},
+{p:"¿Cómo suelen ser los dientes jóvenes?",o:["Más claros y translúcidos","Más oscuros y saturados","Grises","Opacos"],e:"Los dientes jóvenes suelen ser más claros y translúcidos."},
+{p:"¿Cómo suelen ser los dientes de pacientes de mayor edad?",o:["Más oscuros y con mayor saturación","Más claros","Más translúcidos","Sin color"],e:"En pacientes mayores presentan tonos más oscuros y mayor saturación."},
+{p:"¿Qué información usa el técnico para el color?",o:["La guía de colores enviada por la clínica","Su gusto personal","El color del metal","El color del yeso"],e:"El técnico utiliza la información enviada por el odontólogo, basada en una guía de colores."},
+{p:"¿Cómo influye el grosor de la restauración en el color?",o:["Modifica la translucidez y la intensidad cromática","No influye","Solo cambia el peso","Lo vuelve gris siempre"],e:"El espesor del material influye en la percepción del color final."},
+{p:"¿Qué es el opaquer?",o:["Una capa intermedia entre el metal y la resina","La capa final de brillo","Un tipo de yeso","Un bebedero"],e:"El opaquer es una capa intermedia entre la estructura metálica y la resina estética."},
+{p:"¿Cuál es la función principal del opaquer?",o:["Ocultar el color oscuro del metal","Pulir la resina","Dar textura","Endurecer el yeso"],e:"Su función principal es ocultar el color oscuro del metal y crear una base para las masas."},
+{p:"¿Cómo debe aplicarse el opaquer?",o:["En capa fina y homogénea","En capa muy gruesa","Solo en los bordes","Mezclado con cera"],e:"Aplicar una capa fina y homogénea sobre la superficie metálica preparada."},
+{p:"¿Qué se hace si una capa de opaquer no cubre el metal?",o:["Aplicar una segunda capa","Dejarlo así","Pintar con laca","Arenar la resina"],e:"Aplicar una segunda capa si es necesario para cubrir completamente el metal."},
+{p:"¿Qué puede producir un opaquer mal aplicado?",o:["Zonas oscuras, diferencias de color o problemas de adhesión","Más brillo","Mejor ajuste","Nada"],e:"Un opaquer mal aplicado puede producir zonas oscuras, diferencias de color o problemas de adhesión."}]},
+
+{id:"a7",ut:"Tema 2 · Prótesis metal-resina",titulo:"Masas, polimerización, pulido y comprobaciones",pags:"págs. 24-28",
+ap:[
+{t:"Masas de resina",r:"Se aplican por capas. Dentina: color base y volumen. Esmalte: translucidez y luminosidad. Incisal: zona más translúcida del borde. Modificadores: matices. Maquillajes: fisuras, manchas o halos. Respetar la anatomía y el perfil de emergencia."},
+{t:"Polimerización",r:"La resina pasa de plástica a sólida. Sistemas: luz halógena o LED, olla de presión y hornos específicos. Factores: tiempo de exposición, distancia a la luz, temperatura y presión. Si es insuficiente: fragilidad, desgaste y cambios de color."},
+{t:"Repasado y pulido",r:"Fresas de carburo o diamante, discos, gomas de silicona, cepillos y pastas de brillo. Una superficie rugosa acumula placa, así que el pulido mejora la estética y la salud de la encía."},
+{t:"Comprobaciones finales",r:"Ajuste marginal, oclusión sin interferencias, contactos ni muy apretados ni abiertos, morfología natural y color integrado. (La alumna anotó «muy importante».) Requisitos: resistencia, estética, buen ajuste, superficie pulida y función."}],
+q:[
+{p:"¿Qué masa aporta el color base y el volumen principal del diente?",o:["Dentina","Esmalte","Incisal","Maquillaje"],e:"Dentina: aporta el color base y constituye el volumen principal."},
+{p:"¿Qué masa aporta translucidez y luminosidad imitando el esmalte natural?",o:["Esmalte","Dentina","Opaquer","Modificador"],e:"Esmalte: proporciona translucidez y luminosidad."},
+{p:"¿Para qué se usan los maquillajes?",o:["Añadir detalles finales como fisuras, manchas o halos incisales","Dar el volumen principal","Ocultar el metal","Pegar la resina"],e:"Maquillajes: detalles estéticos finales, como fisuras, manchas o halos incisales."},
+{p:"¿Dónde se aplica la masa incisal?",o:["En el borde incisal","En cervical","Sobre el metal directamente","En el muñón"],e:"Incisal: se utiliza en el borde incisal para reproducir la zona más translúcida."},
+{p:"¿Qué sistema de polimerización se usa con resinas fotopolimerizables?",o:["Luz halógena o LED","Olla de presión","Horno cerámico","Agua caliente"],e:"Luz halógena o LED: resinas fotopolimerizables."},
+{p:"¿Qué pasa si la fuente de luz está demasiado lejos?",o:["Se reduce la intensidad de la polimerización","Polimeriza más rápido","Cambia el color a blanco","Nada"],e:"Una distancia excesiva puede reducir la intensidad de la polimerización."},
+{p:"¿Qué puede provocar una polimerización insuficiente?",o:["Fragilidad, desgaste prematuro y cambios de color","Más dureza","Más brillo","Mejor ajuste"],e:"Puede provocar fragilidad, desgaste prematuro y alteraciones de color."},
+{p:"¿Para qué se usan las gomas de silicona en el repasado?",o:["Para el pulido progresivo de la superficie","Para eliminar grandes excesos","Para tomar el color","Para polimerizar"],e:"Gomas de silicona: pulido progresivo de la superficie."},
+{p:"¿Por qué es importante un buen pulido para la encía?",o:["Las superficies rugosas acumulan placa bacteriana","Porque calienta la encía","Porque cambia el color de la encía","No es importante"],e:"Las superficies rugosas favorecen la acumulación de placa."},
+{p:"En las comprobaciones finales, ¿cómo deben ser los puntos de contacto?",o:["Ni demasiado apretados ni demasiado abiertos","Muy apretados","Abiertos","Inexistentes"],e:"Los contactos con los vecinos deben ser adecuados, ni muy apretados ni muy abiertos."},
+{p:"¿Qué se comprueba en el ajuste marginal?",o:["Que la restauración se adapte al margen del muñón sin espacios","El color","El brillo","La temperatura"],e:"Ajuste marginal: que se adapte correctamente al margen del muñón, sin dejar espacios."}]},
+{id:"a8",ut:"Tema 3 · Prótesis metal-cerámica y cocción",titulo:"Metal-cerámica: concepto y capas",pags:"págs. 29-30",
+ap:[
+{t:"Qué es",r:"Restauración para reemplazar o cubrir un diente dañado, fracturado o perdido. Metal interno (resistencia y soporte) y cerámica o porcelana externa (color y forma natural). Se usa en coronas, puentes y algunas prótesis fijas."},
+{t:"Ventajas y desventajas",r:"Ventajas: resistente, duradera, bastante natural y más barata que la cerámica pura o el zirconio. Desventajas: con el tiempo puede verse una línea oscura en la encía, es menos estética que la 100% cerámica y puede exigir desgastar más el diente. (Nota: «Cae».)"},
+{t:"Capas, en orden",r:"1) Estructura metálica. 2) Capa de óxido: une químicamente metal y cerámica. 3) Opaquer: tapa el metal y da la base de color. 4) Dentina cerámica: color y volumen. 5) Esmalte cerámico: translucidez. 6) Glaseado: brillo y sellado."}],
+q:[
+{p:"¿Qué parte de la prótesis metal-cerámica da resistencia y soporte?",o:["El metal (parte interna)","La cerámica externa","El glaseado","El opaquer"],e:"Metal (parte interna): le da resistencia y soporte."},
+{p:"¿Cuál es una desventaja de la metal-cerámica?",o:["Con el tiempo puede verse una línea oscura cerca de la encía","Es poco resistente","Dura muy poco","Es más cara que el zirconio"],e:"Desventaja: con el tiempo puede verse una línea oscura cerca de la encía por el metal."},
+{p:"Comparada con una prótesis toda de porcelana o zirconio, la metal-cerámica suele ser…",o:["Más económica","Más cara","Más estética","Más translúcida"],e:"Generalmente es más económica que una totalmente de porcelana o zirconio."},
+{p:"¿Qué capa favorece la unión química entre el metal y la cerámica?",o:["La capa de óxido","El glaseado","El esmalte cerámico","La dentina"],e:"La capa de óxido se forma al oxidar el metal y favorece la unión química."},
+{p:"¿Qué capa es la última y aporta brillo y sellado?",o:["El glaseado","El opaquer","La dentina","La capa de óxido"],e:"Glaseado: capa final que proporciona brillo y sellado superficial."},
+{p:"¿Qué capa oculta el color oscuro del metal?",o:["El opaquer","El esmalte","El glaseado","La dentina"],e:"Opaquer: capa cerámica opaca que oculta el color del metal."},
+{p:"¿Qué capa da el color principal y el volumen del diente?",o:["La dentina cerámica","El esmalte cerámico","El glaseado","La capa de óxido"],e:"Dentina cerámica: color principal y volumen."},
+{p:"¿Qué capa imita el esmalte con translucidez y luminosidad?",o:["El esmalte cerámico","La dentina","El opaquer","El óxido"],e:"Esmalte cerámico: translucidez y luminosidad."},
+{p:"¿Para qué se usa la metal-cerámica?",o:["Coronas, puentes y algunas prótesis fijas","Solo prótesis removibles","Ortodoncia","Férulas de descarga"],e:"Se utiliza en coronas, puentes y algunas prótesis fijas."}]},
+
+{id:"a9",ut:"Tema 3 · Prótesis metal-cerámica y cocción",titulo:"El color: luz, matiz, croma y valor",pags:"págs. 31-34",
+ap:[
+{t:"La luz",r:"Energía que el ojo percibe entre unos 380 y 780 nm. En odontología la referencia es la luz blanca, porque contiene todo el espectro. Parte de la luz se absorbe y parte se refleja, y vemos el color reflejado."},
+{t:"Tres parámetros",r:"El color es una percepción subjetiva. Matiz: familia del color. Croma: intensidad o saturación. Valor: claridad u oscuridad. Sirven para comunicarse entre clínica y laboratorio."},
+{t:"Matiz: guía VITA",r:"VITAPAN Classical en 4 grupos. A (A1 a A4): marrón rojizo, el más frecuente. B (B1-B4): amarillo rojizo, el más claro. C (C1-C4): gris, más apagado. D (D2-D4): gris rojizo."},
+{t:"Croma y valor",r:"El croma es mayor en el tercio cervical (más grueso) y baja hacia incisal. Chromascop (Ivoclar Vivadent) va de 100 (blanco) a 500 (marrón): a más número, más saturación. Valor: brillo o luminosidad, de blanco a negro."}],
+q:[
+{p:"¿Entre qué longitudes de onda aproximadas percibe el ojo los colores?",o:["380 y 780 nm","100 y 500 nm","1000 y 2000 nm","10 y 50 nm"],e:"Rango visible aproximado entre 380 y 780 nm."},
+{p:"¿Qué luz se usa como referencia en odontología?",o:["La luz blanca","La luz roja","La luz ultravioleta","La luz azul"],e:"Se utiliza como referencia la luz blanca, que contiene todos los colores del espectro."},
+{p:"¿Qué es el matiz?",o:["La familia del color","La intensidad del color","La claridad del color","El brillo de la superficie"],e:"Matiz: familia del color (amarillo, marrón, gris…)."},
+{p:"¿Qué es el croma?",o:["La intensidad o saturación del color","La familia del color","La claridad","La textura"],e:"Croma: intensidad o saturación del color."},
+{p:"¿Qué es el valor?",o:["El nivel de claridad u oscuridad (luminosidad)","La saturación","La familia cromática","La translucidez"],e:"Valor: nivel de claridad u oscuridad; también brillo o luminosidad."},
+{p:"En la guía VITA clásica, ¿qué matiz tiene el grupo A?",o:["Marrón rojizo","Amarillo rojizo","Gris","Gris rojizo"],e:"Grupo A: marrón rojizo; tonos cálidos muy frecuentes."},
+{p:"En la guía VITA clásica, ¿qué grupo tiene los tonos más luminosos y claros?",o:["B","A","C","D"],e:"Grupo B: amarillo rojizo, tonos más luminosos y claros."},
+{p:"¿Qué matiz predominante tiene el grupo C de VITA?",o:["Gris","Marrón rojizo","Amarillo rojizo","Gris rojizo"],e:"Grupo C: gris; tonos más apagados y con menor luminosidad."},
+{p:"¿Cómo empieza la numeración del grupo D de VITA?",o:["D2 (D2-D3-D4)","D1","D0","D5"],e:"Grupo D: D2-D3-D4, gris rojizo."},
+{p:"¿En qué tercio del diente hay mayor saturación?",o:["En el tercio cervical","En el tercio incisal","En el tercio medio","Igual en todos"],e:"Mayor saturación en el tercio cervical (más grueso), reduciéndose hacia incisal."},
+{p:"En la guía Chromascop, ¿qué indica un número más alto?",o:["Mayor saturación","Más blanco","Menos croma","Más translucidez"],e:"Valores del 100 (blanco) al 500 (marrón); los más altos indican mayor saturación."},
+{p:"¿Qué fabricante tiene la guía Chromascop?",o:["Ivoclar Vivadent","VITA","Zeiser","Ney"],e:"La guía de color Chromascop de Ivoclar Vivadent."}]},
+
+{id:"a10",ut:"Tema 3 · Prótesis metal-cerámica y cocción",titulo:"Translucidez, opalescencia, masas y textura",pags:"págs. 35-39",
+ap:[
+{t:"Translucidez y opalescencia",r:"Translucidez: deja pasar parte de la luz. Opalescencia: refleja la luz de forma difusa, filtra las ondas cortas y refleja las largas, con tonos fríos (violeta, azul) y cálidos (rojo, amarillo)."},
+{t:"Toma de color y bio-emulación",r:"La toma de color usa guías, buena luz y datos de la clínica, y de ella salen las masas. Bio-emulación: imitar la estructura del diente. La dentina da color base y opacidad; el esmalte, translucidez y brillo."},
+{t:"Grupos de masas",r:"Dentina (absorbe la luz y tapa el metal): opaquer (máxima opacidad), dentina opaca (intermedia) y dentina (menos). Translúcidas: transparentes, opalescentes, perladas o incisales. Caracterización: croma, halo y mamelones."},
+{t:"Textura superficial",r:"Influye en cómo se refleja la luz. Los dientes jóvenes son más marcados y brillantes. Relieves horizontales: estrías de Retzius o periquematías. Verticales: lóbulos de desarrollo. Se modelan primero los verticales y luego los horizontales."}],
+q:[
+{p:"¿Qué es la translucidez?",o:["La capacidad de un material de dejar pasar parte de la luz","El color base","La saturación","El brillo del glaseado"],e:"Se refiere a la capacidad para permitir el paso parcial de la luz."},
+{p:"En la opalescencia, ¿qué ondas se filtran y cuáles se reflejan?",o:["Se filtran las cortas y se reflejan las largas","Se filtran las largas y se reflejan las cortas","Se reflejan todas","No se refleja ninguna"],e:"Filtrando las ondas cortas y reflejando las ondas largas de luz visible."},
+{p:"¿Qué tonos «fríos» puede producir la opalescencia?",o:["Violeta y azul","Rojo y amarillo","Marrón y gris","Blanco y negro"],e:"Tonos fríos como el violeta y el azul; cálidos como el rojo y el amarillo."},
+{p:"¿Qué es la bio-emulación o biomimética?",o:["Reproducir con materiales artificiales la estructura y comportamiento del diente natural","Usar dientes de animales","Cocer a baja temperatura","Pulir con pasta"],e:"Consiste en reproducir la estructura y el comportamiento de los dientes naturales."},
+{p:"En el diente natural, ¿qué aporta la dentina?",o:["El color base y la opacidad","La translucidez y el brillo","La textura","El glaseado"],e:"La dentina aporta el color base y la opacidad; el esmalte, translucidez y brillo."},
+{p:"Según su opacidad, ¿qué masa tiene la máxima opacidad?",o:["Opaquer","Dentina opaca","Dentina","Esmalte"],e:"Opaquer: máxima opacidad; dentina opaca: intermedia; dentina: menor."},
+{p:"¿Cuál de estos es un efecto de las masas de caracterización?",o:["Efecto mamelones","Efecto opaquer","Efecto óxido","Efecto sellador"],e:"Ejemplos de caracterización: efectos de croma, halo y mamelones."},
+{p:"¿Cuál de estos efectos pertenece a las masas translúcidas?",o:["Efectos opalescentes","Efectos halo","Efectos de croma","Efectos mamelones"],e:"Translúcidas: efectos transparentes, opalescentes y perlados o incisales."},
+{p:"¿Cómo se llaman las líneas horizontales de crecimiento del esmalte?",o:["Estrías de Retzius o periquematías","Lóbulos de desarrollo","Mamelones","Crestas marginales"],e:"Horizontales: estrías de Retzius o periquematías."},
+{p:"¿Qué relieves se modelan primero?",o:["Las formas verticales","Las líneas horizontales","Las manchas","Los halos"],e:"Normalmente se modelan primero las formas verticales y después las horizontales."},
+{p:"¿Por qué los dientes mayores parecen más oscuros?",o:["Porque la textura se desgasta y refleja menos luz","Porque tienen más esmalte","Porque son más translúcidos","Por el glaseado"],e:"Con el tiempo la textura se desgasta, reflejando menos luz."}]},
+{id:"a11",ut:"Tema 3 · Prótesis metal-cerámica y cocción",titulo:"Preparar el metal, oxidado y opaquer",pags:"págs. 40-42",
+ap:[
+{t:"Preparar la estructura",r:"1) Desbastar todas las caras. 2) Arenar con óxido de aluminio (Al2O3) con buena presión y ángulo plano para que no penetre: crea micro-retenciones y quita óxidos. 3) Limpiar con vapor o agua. Si no, la cerámica se descascarilla."},
+{t:"Oxidado",r:"Proceso térmico en el horno cerámico que crea una capa de óxido controlada para unir metal y cerámica. Controlar temperatura según la aleación, tiempo, velocidad de subida y enfriamiento. Si sale mal: sin adhesión, cambios de color o descascarillado."},
+{t:"Opaquer cerámico",r:"Primera capa sobre el metal: lo tapa, da la base de color y ayuda a la adhesión. Capa fina, sin acumular, secar algo y cocer. Tras cocer no debe verse metal; a veces mejor dos capas finas. Secarlo muy rápido da huecos o desprendimientos."},
+{t:"Sellador y separador",r:"Antes de estratificar sobre el muñón de escayola: el sellador endurece el yeso y el separador evita que la cerámica o la humedad se peguen. Así se puede retirar la restauración sin dañarla."}],
+q:[
+{p:"¿Con qué se arena la estructura antes de la cerámica?",o:["Óxido de aluminio (Al2O3)","Bicarbonato","Sílice líquida","Yeso"],e:"Arenado (chorreado) con óxido de aluminio (Al2O3)."},
+{p:"¿Por qué se arena con ángulo plano?",o:["Para evitar que el abrasivo penetre en la aleación","Para ir más rápido","Para dar brillo","Para calentar el metal"],e:"Aplicar con presión adecuada y ángulo plano para evitar que el abrasivo penetre en la aleación."},
+{p:"¿Qué puede pasar si la preparación del metal no es correcta?",o:["La cerámica puede descascarillarse o desprenderse en la cocción","El metal se funde","Nada","Mejor estética"],e:"Si no se realiza correctamente, la cerámica puede descascarillarse o desprenderse."},
+{p:"¿Para qué sirve el oxidado del metal?",o:["Formar una capa de óxido que favorece la unión metal-cerámica","Limpiar el metal","Cambiar el color a blanco","Endurecer la cerámica"],e:"Se forma una capa de óxido controlada que favorece la unión."},
+{p:"¿Dónde se realiza el oxidado?",o:["En el horno cerámico","En la olla de presión","En la polimerizadora de luz","Al aire libre"],e:"Proceso térmico que se realiza en el horno cerámico antes de aplicar la cerámica."},
+{p:"¿Por qué se controla la velocidad de subida de temperatura en el oxidado?",o:["Para evitar tensiones en el material","Para ahorrar luz","Para que brille","No se controla"],e:"Velocidad de subida de temperatura, para evitar tensiones en el material."},
+{p:"¿Cuál es una consecuencia de un oxidado incorrecto?",o:["Falta de adhesión entre metal y cerámica","Mayor brillo","Más resistencia","Mejor color"],e:"Consecuencias: falta de adhesión, alteraciones de color, fracturas o descascarillado."},
+{p:"¿Cuál es la primera capa cerámica sobre el metal?",o:["El opaquer","La dentina","El esmalte","El glaseado"],e:"El opaquer cerámico es la primera capa sobre el metal."},
+{p:"Tras cocer el opaquer, ¿qué no debe verse?",o:["Ninguna estructura metálica","El color blanco","La dentina","El margen"],e:"No debe ser visible ninguna estructura metálica; si hace falta, repetir."},
+{p:"¿Qué se recomienda a veces en vez de una capa gruesa de opaquer?",o:["Dos capas finas","Tres capas gruesas","No poner opaquer","Mezclarlo con dentina"],e:"A veces se aplican dos capas finas en lugar de una gruesa."},
+{p:"¿Qué puede causar un secado demasiado rápido del opaquer?",o:["Pequeños huecos o desprendimiento","Más brillo","Mejor adhesión","Color más claro"],e:"Puede causar la formación de pequeños huecos o desprendimiento del opaquer."},
+{p:"¿Qué hace el sellador en el muñón de escayola?",o:["Endurece la superficie del yeso","Evita la humedad en la cerámica","Da color","Pega la cerámica"],e:"Sellador: endurece la superficie del yeso. Separador: evita que la cerámica o humedad se adhieran."}]},
+
+{id:"a12",ut:"Tema 3 · Prótesis metal-cerámica y cocción",titulo:"Estratificación: dentina, esmalte y separación",pags:"págs. 43-45",
+ap:[
+{t:"Estratificación",r:"Se construye la anatomía con capas de masas: dentina (base y volumen), esmalte (translucidez), incisal, cervicales (más saturadas) y modificadores. Cada cocción tiene su programa de temperatura, vacío, tiempo y enfriamiento."},
+{t:"Horno y sinterizado",r:"Temperatura del sistema cerámico, vacío inicial, tiempo controlado y enfriamiento gradual para evitar tensiones. La cerámica no se seca, se sinteriza: sus partículas se compactan por la temperatura."},
+{t:"Dentina y esmalte",r:"Dentina: empezar por las crestas mesiales y distales, reducir el tercio superior para dejar sitio al esmalte y humedecer desde palatino. Esmalte: en porciones pequeñas y algo más grande, porque la cocción contrae."},
+{t:"Separación",r:"Antes de la primera cocción de dentina, separar los elementos con una cuchilla húmeda hasta el opaquer. Después, completar los contactos con dentina o incisal, tallarlos en el modelo y limpiar el polvo con vapor antes de la segunda cocción."}],
+q:[
+{p:"¿Qué masas presentan mayor saturación para reproducir la zona cervical?",o:["Masas cervicales","Masas incisales","Esmalte","Glaseado"],e:"Masas cervicales: mayor saturación cromática para la zona cervical."},
+{p:"¿Qué se ajusta en la programación del horno para cada cocción?",o:["Temperatura, vacío, tiempo de mantenimiento y enfriamiento","Solo el color","La presión de arenado","Nada"],e:"Ajustando temperatura, vacío, tiempo de mantenimiento y enfriamiento."},
+{p:"¿Qué le ocurre a la cerámica en el horno según el temario?",o:["Se sinteriza: sus partículas se compactan por la temperatura","Se seca como el barro","Se funde y se cuela","Se polimeriza con luz"],e:"La cerámica no se 'seca', sino que se sinteriza."},
+{p:"¿Por qué el enfriamiento debe ser gradual?",o:["Para evitar tensiones en el material","Para ahorrar tiempo","Para cambiar el color","No importa"],e:"Enfriamiento gradual para evitar tensiones en el material."},
+{p:"¿Por dónde se empieza a aplicar la dentina?",o:["Por las crestas mesiales y distales","Por el borde incisal","Por el glaseado","Por palatino solo"],e:"Comenzar aplicando la dentina en las crestas mesiales y distales."},
+{p:"¿Por qué se reduce la dentina en el tercio superior?",o:["Para dejar espacio suficiente para el esmalte","Para ahorrar material","Para que se vea el metal","Para el glaseado"],e:"Reducir la dentina en el tercio superior para dejar espacio al esmalte."},
+{p:"¿Por qué la corona se hace algo más grande al aplicar el esmalte?",o:["Para compensar la contracción de la cocción","Por estética","Porque luego se pule mucho","Para que pese más"],e:"Compensar la contracción asegurándose de que sea ligeramente más grande."},
+{p:"¿Con qué se separan los elementos del puente antes de la primera cocción de dentina?",o:["Con una cuchilla ligeramente humedecida","Con una fresa de carburo","Con la mano","Con un disco de corte de metal"],e:"Separar cada elemento con una cuchilla ligeramente humedecida hasta el opaquer."},
+{p:"¿Hasta dónde se corta al separar los elementos del puente?",o:["Hasta el opaquer","Hasta el metal","Solo la superficie","Hasta el yeso"],e:"Entre los espacios interdentales hasta el opaquer."},
+{p:"¿Con qué se limpia el polvo antes de la segunda cocción?",o:["Con chorros de vapor","Con aire caliente","Con alcohol","Con agua y jabón"],e:"Limpiar el polvo producido durante la mecanización con chorros de vapor."}]},
+
+{id:"a13",ut:"Tema 3 · Prótesis metal-cerámica y cocción",titulo:"Acabado, glaseado, comprobaciones y entrega",pags:"págs. 45-49",
+ap:[
+{t:"Acabado y texturizado",r:"Tras la última cocción: ajustar crestas marginales y anatomía, y texturizar con fresas de diamante de grano fino. La superficie no debe quedar lisa o plana, sino con una ligera textura que imite el esmalte."},
+{t:"Glaseado y caracterización",r:"Glaseado: brillo, sellado, menos placa, más resistencia superficial y estética. Caracterización: manchas, fisuras, halo incisal y cervicales más oscuros. Después, una cocción corta final para fijar los efectos."},
+{t:"Comprobaciones finales",r:"Ajuste marginal, oclusión, contactos oclusales firmes pero no excesivos, contactos proximales, morfología, color y brillo vítreo, no plástico. Si falla, se repasa con diamante y se vuelve a glasear."},
+{t:"Método y entrega",r:"La cerámica no se improvisa: se planifica, se estratifica y se cuece con exactitud. Para entregar: desinfectar sin dañar la cerámica, envasar protegido y etiquetar con paciente, restauración, fecha, técnico y clínica (trazabilidad)."}],
+q:[
+{p:"¿Con qué se texturiza la superficie cerámica?",o:["Con fresas de diamante de grano fino","Con lija de madera","Con gomas de silicona solo","Con chorro de arena"],e:"Texturizar la superficie con fresas de diamante de grano fino."},
+{p:"¿Cómo debe quedar la superficie final de la cerámica?",o:["Con una ligera textura que imite el esmalte","Totalmente lisa y plana","Muy rugosa","Mate y sin brillo"],e:"La superficie no debe quedar lisa o 'plana', sino con una ligera textura."},
+{p:"¿Cuál de estas es una función del glaseado?",o:["Reducir la retención de placa","Ocultar el metal","Unir metal y cerámica","Dar volumen"],e:"Glaseado: brillo, sellado, reduce placa, mejora resistencia superficial y estética."},
+{p:"¿Qué se hace después de aplicar glaseado y caracterización?",o:["Una cocción corta final para fijar los efectos","Arenar de nuevo","Pintar opaquer","Nada"],e:"Se realiza una cocción corta final para fijar y sellar los efectos estéticos."},
+{p:"¿Cuál de estas es una caracterización individual?",o:["Añadir manchas, fisuras o halo incisal","Arenar el metal","Programar el oxidado","Colocar bebederos"],e:"Caracterización: manchas, fisuras o halo incisal, oscurecer cervicales, detalles naturales."},
+{p:"En las comprobaciones finales, ¿qué brillo se busca?",o:["Aspecto vítreo, no plástico","Totalmente mate","Brillo metálico","Ninguno"],e:"Brillo: aspecto vítreo, no plástico."},
+{p:"¿Cómo deben ser los puntos de contacto oclusales?",o:["Firmes, pero no excesivos","Inexistentes","Muy fuertes","Solo en excéntrica"],e:"Puntos de contacto oclusales: firmes, pero no excesivos."},
+{p:"Si las comprobaciones fallan, ¿qué se hace?",o:["Repasar con fresas de diamante y volver a glasear","Tirarla siempre","Enviarla igual","Añadir opaquer"],e:"Si es necesario: se repasa con fresas de diamante y se vuelve a glasear."},
+{p:"Completa: «La cerámica no se improvisa: se planifica, se estratifica y se…»",o:["cuece con exactitud","pinta a mano","cuela en metal","pule sin más"],e:"La cerámica no se improvisa: se planifica, se estratifica y se cuece con exactitud."},
+{p:"¿Qué debe evitarse al desinfectar una restauración cerámica?",o:["Productos que alteren o dañen la superficie cerámica","Usar soluciones desinfectantes","Envasarla","Etiquetarla"],e:"Evitar productos que puedan alterar o dañar la superficie cerámica."},
+{p:"¿Qué dato debe incluir como mínimo el etiquetado?",o:["El nombre o código del paciente","El precio","La marca del horno","El color del yeso"],e:"Etiquetado: paciente, tipo de restauración, fecha, técnico responsable y clínica destinataria."},
+{p:"¿Qué garantiza el etiquetado según la normativa?",o:["La trazabilidad del trabajo protésico","El color correcto","La resistencia","El brillo"],e:"Garantiza trazabilidad, seguridad sanitaria y profesionalidad."},
+{p:"¿Qué tres habilidades desarrolla el técnico en metal-cerámica?",o:["Control del horno, estratificación estética y adhesión metal-cerámica","Colado, revestimiento y pulido","Tallado, impresión y cementado","Fresado, escaneado y diseño"],e:"Control térmico del horno, dominio de la estratificación y precisión en la adhesión metal-cerámica."}]}
+];
+
+</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='recubrimientos-esteticos-v1';
+let S={sel:TEMAS.map(t=>t.id),fallos:[],stats:{}};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o)S=Object.assign(S,o)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ALL=[];TEMAS.forEach(t=>t.q.forEach((q,i)=>ALL.push({id:t.id+'-'+i,tema:t.id,...q})));
+const tit=id=>TEMAS.find(t=>t.id===id).titulo;
+
+// tabs
+const show=v=>{document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('#v-res').hidden=v!=='res';$('#v-test').hidden=v!=='test';window.scrollTo(0,0)};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
+
+// resúmenes
+function renderTemas(){let ut='',h='';
+  TEMAS.forEach(t=>{if(t.ut!==ut){ut=t.ut;h+=`<div class="ut">${esc(ut)}</div>`}
+    const st=S.stats[t.id];const pct=st&&st.n?Math.round(st.ok/st.n*100)+'% bien':t.q.length+' T';
+    h+=`<details class="tema"><summary><span>${esc(t.titulo)}</span><span class="small">${esc(t.pags)} · ${pct}</span></summary><div class="body">${t.ap.map(a=>`<div class="ap"><strong>${esc(a.t)}</strong><p>${esc(a.r)}</p></div>`).join('')}
+    <div class="row" style="margin-top:14px"><button class="btn" data-t="${t.id}">Test de este tema</button></div></div></details>`});
+  $('#temas').innerHTML=h;
+  $('#temas').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.sel=[b.dataset.t];save();renderChips();show('test');start()});
+  const tot=Object.values(S.stats).reduce((a,s)=>({n:a.n+s.n,ok:a.ok+s.ok}),{n:0,ok:0});
+  $('#progreso').textContent=tot.n?`Llevas ${tot.n} respuestas, ${Math.round(tot.ok/tot.n*100)}% bien`:`${ALL.length} preguntas en total`;
+}
+
+// test setup
+let nQ=20,order='mix',quiz=null;
+function renderChips(){$('#chips').innerHTML=TEMAS.map(t=>`<label class="chip ${S.sel.includes(t.id)?'on':''}"><input type="checkbox" value="${t.id}" ${S.sel.includes(t.id)?'checked':''}>${esc(t.titulo)}</label>`).join('');
+  $('#chips').querySelectorAll('input').forEach(c=>c.onchange=()=>{S.sel=[...$('#chips').querySelectorAll('input:checked')].map(x=>x.value);save();renderChips()});
+  $('#fallos').hidden=!S.fallos.length;$('#fallos').textContent=`Repasar mis fallos (${S.fallos.length})`}
+$('#todos').onclick=()=>{S.sel=TEMAS.map(t=>t.id);save();renderChips()};
+$('#ninguno').onclick=()=>{S.sel=[];save();renderChips()};
+const seg=(id,cb)=>$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(b)});
+seg('#nseg',b=>nQ=b.textContent==='Todas'?9999:+b.textContent);seg('#oseg',b=>order=b.dataset.o);
+
+function build(pool){
+  let qs=shuffle(pool.slice()).slice(0,nQ);
+  if(order==='tema'){const idx=id=>TEMAS.findIndex(t=>t.id===id);qs.sort((a,b)=>idx(a.tema)-idx(b.tema))}
+  return qs.map(q=>({...q,ops:shuffle(q.o.map((o,i)=>({o,ok:i===0})))}));
+}
+function start(pool){
+  pool=pool||ALL.filter(q=>S.sel.includes(q.tema));
+  if(!pool.length){$('#aviso').textContent='Marca al menos un tema.';return}
+  $('#aviso').textContent='';quiz={qs:build(pool),i:0,ans:[]};$('#setup').hidden=true;$('#quiz').hidden=false;renderQ();
+}
+$('#go').onclick=()=>start();
+$('#fallos').onclick=()=>start(ALL.filter(q=>S.fallos.includes(q.id)));
+
+function renderQ(){
+  const {qs,i}=quiz;if(i>=qs.length)return end();
+  const q=qs[i],ok=quiz.ans.filter(a=>a.ok).length;
+  $('#quiz').innerHTML=`<div class="row" style="justify-content:space-between"><span class="small">Pregunta ${i+1} de ${qs.length}</span><span class="small">Aciertos: ${ok}</span></div>
+  <div class="bar"><i style="width:${i/qs.length*100}%"></i></div><span class="qtag">${esc(tit(q.tema))}</span>
+  <h2 style="font-size:21px">${esc(q.p)}</h2>
+  <div class="opts">${q.ops.map((o,k)=>`<button class="opt" data-k="${k}"><b>${'ABCD'[k]}</b><span>${esc(o.o)}</span></button>`).join('')}</div>
+  <div id="after" hidden><div class="expl" id="ex"></div><div class="row"><button class="btn" id="next">${i+1<qs.length?'Siguiente':'Ver nota'}</button><button class="btn ghost" id="salir">Salir</button></div></div>`;
+  $('#quiz').querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(+b.dataset.k));
+}
+function answer(k){
+  const q=quiz.qs[quiz.i],ok=q.ops[k].ok;quiz.ans.push({ok,q});
+  const st=S.stats[q.tema]||(S.stats[q.tema]={n:0,ok:0});st.n++;if(ok)st.ok++;
+  S.fallos=S.fallos.filter(f=>f!==q.id);if(!ok)S.fallos.push(q.id);save();
+  $('#quiz').querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true;if(q.ops[j].ok)b.classList.add('right');else if(j===k)b.classList.add('wrong')});
+  $('#ex').innerHTML=`<strong>${ok?'¡Bien!':'Casi. La buena es la verde.'}</strong> `;$('#ex').append(q.e);
+  $('#after').hidden=false;$('#next').onclick=()=>{quiz.i++;renderQ()};$('#salir').onclick=()=>{quiz.i=quiz.qs.length;renderQ()};
+  $('#next').scrollIntoView({block:'nearest',behavior:'smooth'});
+}
+function end(){
+  const a=quiz.ans,n=a.length,ok=a.filter(x=>x.ok).length;
+  if(!n){back();return}
+  const by={};a.forEach(x=>{const t=x.q.tema;by[t]=by[t]||{n:0,ok:0};by[t].n++;if(x.ok)by[t].ok++});
+  const f=a.filter(x=>!x.ok);
+  $('#quiz').innerHTML=`<h2>Tu nota</h2><div class="big">${(ok/n*10).toFixed(1).replace('.',',')}</div><p class="small">${ok} de ${n} bien</p>
+  ${Object.entries(by).map(([t,v])=>`<div class="stat"><span>${esc(tit(t))}</span><span class="small">${v.ok}/${v.n}</span></div><div class="bar"><i style="width:${v.ok/v.n*100}%"></i></div>`).join('')}
+  ${f.length?`<h3 style="margin-top:18px">Repasa estas</h3>${f.map(x=>`<div class="ap"><strong>${esc(x.q.p)}</strong><p>${esc(x.q.o[0])}</p></div>`).join('')}`:'<p>¡Todas bien! 🎉</p>'}
+  <div class="row" style="margin-top:18px">${f.length?'<button class="btn" id="rf">Otra vez solo con los fallos</button>':''}<button class="btn ghost" id="otro">Otro test</button></div>`;
+  if(f.length)$('#rf').onclick=()=>start(f.map(x=>x.q));
+  $('#otro').onclick=back;renderTemas();
+}
+function back(){$('#quiz').hidden=true;$('#setup').hidden=false;renderChips()}
+
+// pomodoro
+let pm={work:true,left:1500,t:null,n:0},ac=null;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const pdraw=()=>{$('#ptime').textContent=fmt(pm.left);$('#pomoBtn').textContent=fmt(pm.left);$('#pmode').textContent=pm.work?'A estudiar':'Descanso';$('#pgo').textContent=pm.t?'Pausa':'Empezar';$('#pomoBtn').style.background=pm.work?'#ff6b5a':'#11865a'};
+const beep=()=>{try{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.2,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+1.2);o.start();o.stop(ac.currentTime+1.2)}catch(e){}try{navigator.vibrate&&navigator.vibrate([300,100,300])}catch(e){}};
+const tick=()=>{if(--pm.left>0)return pdraw();beep();if(pm.work){pm.n++;pm.work=false;pm.left=pm.n%4?300:900}else{pm.work=true;pm.left=1500}pdraw()};
+$('#pomoBtn').onclick=()=>{const p=$('#pomo');p.hidden=!p.hidden;$('#pomoBtn').setAttribute('aria-expanded',!p.hidden)};
+$('#pgo').onclick=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}if(pm.t){clearInterval(pm.t);pm.t=null}else pm.t=setInterval(tick,1000);pdraw()};
+$('#preset').onclick=()=>{clearInterval(pm.t);pm={work:true,left:1500,t:null,n:0};pdraw()};
+
+renderTemas();renderChips();pdraw();
+}
+</script>
+</body>
+</html>
