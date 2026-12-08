@@ -31,7 +31,9 @@ details.tema{border:2px solid var(--line);border-radius:12px;margin:8px 0;backgr
 details.tema[open]{border-color:var(--pen)}
 summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;font:600 18px Fredoka,sans-serif}
 summary::-webkit-details-marker{display:none}
-summary .small{font:14px Nunito,sans-serif;white-space:nowrap}
+summary>span:first-child{min-width:0;flex:1 1 auto;overflow-wrap:anywhere}
+summary .small{font:14px Nunito,sans-serif;white-space:nowrap;flex:0 0 auto;text-align:right}
+@media (max-width:480px){summary{flex-wrap:wrap;font-size:17px}summary .small{flex-basis:100%;text-align:left;white-space:normal}}
 .body{padding:0 14px 14px}
 .ap{margin:12px 0 0;padding-left:12px;border-left:4px solid var(--hl)}.ap p{margin:2px 0 0}
 .ap strong{font-family:Fredoka,sans-serif;font-weight:500;color:var(--pen)}
@@ -422,7 +424,7 @@ document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
 // resúmenes
 function renderTemas(){let ut='',h='';
   TEMAS.forEach(t=>{if(t.ut!==ut){ut=t.ut;h+=`<div class="ut">${esc(ut==='Unidad 1'?'Unidad 1 · Osteointegración y materiales de los implantes':'Unidad 2 · Implantes, pilares y tipos de rehabilitación protésica')}</div>`}
-    const st=S.stats[t.id];const pct=st&&st.n?Math.round(st.ok/st.n*100)+'% aciertos':t.q.length+' preguntas';
+    const st=S.stats[t.id];const pct=st&&st.n?Math.round(st.ok/st.n*100)+'% bien':t.q.length+' T';
     h+=`<details class="tema"><summary><span>${esc(t.titulo)}</span><span class="small">${esc(t.pags)} · ${pct}</span></summary><div class="body">${t.ap.map(a=>`<div class="ap"><strong>${esc(a.t)}</strong><p>${esc(a.r)}</p></div>`).join('')}
     <div class="row" style="margin-top:14px"><button class="btn" data-t="${t.id}">Test de este tema</button></div></div></details>`});
   $('#temas').innerHTML=h;
