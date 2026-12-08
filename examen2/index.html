@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudia: Restauraciones y estructuras metálicas en prótesis fija</title>
+<meta name="claude:search" content="Página de estudio del módulo Restauraciones y estructuras metálicas en prótesis fija de 2º de Prótesis Dentales. Resúmenes cortos por tema y apartado y tests de cuatro opciones con corrección, nota por tema y repaso de fallos. Estética de libreta cuadriculada con subrayador y un temporizador pomodoro flotante.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--grid:#e6ebf6;--ink:#1a1c2b;--soft:#5b6075;--pen:#2340d8;--hl:#ffe14d;--pink:#e0307f;--ok:#11865a;--card:#fff;--line:#cfd6e6}
+@media (prefers-color-scheme:dark){:root{--bg:#13151d;--grid:#1f2333;--ink:#eef0f8;--soft:#a6abc2;--pen:#8fa2ff;--pink:#ff7ab6;--ok:#4fd69c;--card:#1a1d29;--line:#2c3146}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;overflow-x:hidden}
+main{max-width:860px;margin:0 auto;padding:22px 14px 120px}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(28px,6vw,44px)}h2{font-size:24px;margin-bottom:8px}h3{font-size:19px}
+.mark{background:linear-gradient(transparent 55%,var(--hl) 55%,var(--hl) 92%,transparent 92%);color:inherit}
+.lead{color:var(--soft);margin:6px 0 18px}
+.tabs{display:flex;gap:6px;margin-bottom:-2px;position:relative;z-index:1}
+.tab{flex:1;font:600 16px Fredoka,sans-serif;border:2px solid var(--line);border-bottom:0;background:var(--grid);color:var(--soft);padding:10px 8px;border-radius:12px 12px 0 0;cursor:pointer;min-height:46px}
+.tab[aria-selected=true]{background:var(--card);color:var(--ink);border-color:var(--ink)}
+.sheet{background:var(--card);border:2px solid var(--ink);border-radius:0 0 14px 14px;padding:clamp(14px,3vw,28px);box-shadow:5px 5px 0 var(--pen)}
+.btn{font:600 17px Fredoka,sans-serif;border:2px solid var(--ink);background:var(--hl);color:#1a1c2b;padding:11px 18px;border-radius:12px;cursor:pointer;min-height:46px;box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,.opt:focus-visible,.tab:focus-visible,summary:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.small{font-size:14px;color:var(--soft)}
+.ut{font:600 14px Fredoka,sans-serif;color:var(--pen);margin:20px 0 6px}
+details.tema{border:2px solid var(--line);border-radius:12px;margin:8px 0;background:var(--bg)}
+details.tema[open]{border-color:var(--pen)}
+summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;font:600 18px Fredoka,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary>span:first-child{min-width:0;flex:1 1 auto;overflow-wrap:anywhere}
+summary .small{font:14px Nunito,sans-serif;white-space:nowrap;flex:0 0 auto;text-align:right}
+@media (max-width:480px){summary{flex-wrap:wrap;font-size:17px}summary .small{flex-basis:100%;text-align:left;white-space:normal}}
+.body{padding:0 14px 14px}
+.ap{margin:12px 0 0;padding-left:12px;border-left:4px solid var(--hl)}.ap p{margin:2px 0 0}
+.ap strong{font-family:Fredoka,sans-serif;font-weight:500;color:var(--pen)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+.chip{display:flex;gap:8px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:8px 12px;cursor:pointer;background:var(--bg);font-weight:700;min-height:44px}
+.chip input{width:20px;height:20px;accent-color:var(--pen)}
+.chip.on{border-color:var(--pen)}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:12px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--ink);font:600 15px Fredoka,sans-serif;padding:8px 14px;min-height:42px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.opts{display:grid;gap:10px;margin:16px 0}
+.opt{text-align:left;font:16px/1.4 Nunito,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;min-height:48px;display:flex;gap:10px}
+.opt b{font-family:Fredoka,sans-serif;color:var(--pen)}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--bg))}
+.opt.wrong{border-color:var(--pink);background:color-mix(in srgb,var(--pink) 14%,var(--bg))}
+.opt:disabled{cursor:default}
+.expl{background:color-mix(in srgb,var(--hl) 30%,var(--bg));border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.bar{height:10px;background:var(--grid);border-radius:99px;overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--pen)}
+.qtag{display:inline-block;font-size:13px;background:var(--grid);border-radius:99px;padding:2px 10px;margin-bottom:8px}
+.big{font:600 64px/1 Fredoka,sans-serif;color:var(--pen)}
+.stat{display:flex;justify-content:space-between;gap:10px}
+.note{font-size:14px;color:var(--soft);border-top:2px dashed var(--line);margin-top:18px;padding-top:12px}
+[hidden]{display:none!important}
+#pomoBtn{position:fixed;right:16px;bottom:16px;z-index:9;width:64px;height:64px;border-radius:50%;border:2px solid var(--ink);background:#ff6b5a;color:#fff;font:600 15px Fredoka,sans-serif;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+#pomo{position:fixed;right:16px;bottom:92px;z-index:9;width:min(280px,calc(100vw - 32px));background:var(--card);border:2px solid var(--ink);border-radius:16px;padding:16px;box-shadow:5px 5px 0 var(--pen);text-align:center}
+#pomo .big{font-size:52px;margin:6px 0 10px;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+  <h1>Estructuras metálicas en <span class="mark">prótesis fija</span></h1>
+  <p class="lead">C.F.G.S. 2º Prótesis Dentales. Resúmenes y tests sacados solo de tu temario (temas 1 a 4, págs. 11-83).</p>
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-v="res">Resúmenes</button>
+    <button class="tab" role="tab" aria-selected="false" data-v="test">Test</button>
+  </nav>
+
+  <section class="sheet" id="v-res">
+    <div class="row" style="justify-content:space-between">
+      <h2>Temas</h2>
+      <span class="small" id="progreso"></span>
+    </div>
+    <p class="small" style="margin-top:0">Toca un tema para ver sus resúmenes. Cada apartado tiene menos de 300 caracteres.</p>
+    <div id="temas"></div>
+    <p class="note">Incluye las páginas 11 a 83 del libro, sacadas del vídeo.</p>
+  </section>
+
+  <section class="sheet" id="v-test" hidden>
+    <div id="setup">
+      <h2>Prepara tu test</h2>
+      <p class="small" style="margin:0">Marca solo los temas que entran. No saldrá nada de los demás.</p>
+      <div class="chips" id="chips"></div>
+      <div class="row" style="margin-bottom:10px">
+        <button class="btn ghost" id="todos">Marcar todos</button>
+        <button class="btn ghost" id="ninguno">Quitar todos</button>
+      </div>
+      <div class="row" style="margin:14px 0">
+        <span class="small">Preguntas:</span>
+        <div class="seg" id="nseg"><button aria-pressed="false">10</button><button aria-pressed="true">20</button><button aria-pressed="false">40</button><button aria-pressed="false">Todas</button></div>
+      </div>
+      <div class="row" style="margin:14px 0">
+        <span class="small">Orden:</span>
+        <div class="seg" id="oseg"><button aria-pressed="true" data-o="mix">Aleatorio</button><button aria-pressed="false" data-o="tema">Por tema</button></div>
+      </div>
+      <div class="row">
+        <button class="btn" id="go">Empezar test</button>
+        <button class="btn ghost" id="fallos" hidden>Repasar mis fallos</button>
+      </div>
+      <p class="small" id="aviso" role="status"></p>
+    </div>
+    <div id="quiz" hidden></div>
+  </section>
+</main>
+
+<button id="pomoBtn" aria-expanded="false" aria-controls="pomo">25:00</button>
+<div id="pomo" hidden>
+  <h3 id="pmode">A estudiar</h3>
+  <div class="big" id="ptime">25:00</div>
+  <div class="row" style="justify-content:center"><button class="btn" id="pgo">Empezar</button><button class="btn ghost" id="preset">Reiniciar</button></div>
+  <p class="small" style="margin:10px 0 0">25 min de estudio y 5 de descanso. Cada 4, descanso de 15.</p>
+</div>
+
+<script>
+// Contenido sacado solo del temario "Restauraciones y estructuras metálicas en prótesis fija" (vídeo del libro, págs. 11-83).
+// En cada pregunta, la opción correcta es SIEMPRE la primera; la web las baraja al mostrarlas.
+const TEMAS = [
+{id:"t1",ut:"Tema 1 · Muñones individualizados",titulo:"Muñones, material e instrumental",pags:"págs. 11-12",
+ap:[
+{t:"Qué es un muñón individualizado",r:"También llamado troquel. Permite trabajar cada pieza preparada de forma independiente sin perder su posición real en el modelo. El modelo obtenido de la impresión definitiva se llama modelo maestro."},
+{t:"Qué garantiza un buen muñón",r:"Ajuste marginal correcto de la prótesis, precisión en contactos proximales, evitar errores de colado y ahorrar tiempo en ajustes posteriores. Facilita el acceso al margen cervical."},
+{t:"Materiales",r:"Escayola tipo IV o V (alta dureza), separador de escayola, laca espaciadora y adhesivos."},
+{t:"Instrumental",r:"Vibrador de yeso, espátulas, segueta o micromotor, pinceles, pines y fundas, recortadora de modelos, articulador y zócalos o placas base. La limpieza y el orden influyen directamente en la precisión."}],
+q:[
+{p:"¿Qué otro nombre reciben los muñones individualizados?",o:["Troqueles","Pónticos","Cofias","Bebederos"],e:"El temario dice: muñones individualizados, también llamados troqueles."},
+{p:"¿Cómo se llama el modelo obtenido a partir de la impresión definitiva?",o:["Modelo maestro","Modelo de estudio","Modelo antagonista","Modelo Geller"],e:"El modelo obtenido de la impresión definitiva se denomina modelo maestro."},
+{p:"¿Qué permite la obtención de muñones individualizados?",o:["Trabajar cada pieza preparada por separado sin perder su posición real en el modelo","Colar el metal sin revestimiento","Tomar la impresión sin cubeta","Montar el modelo sin articulador"],e:"Permite trabajar cada pieza dental preparada de forma independiente sin perder su posición real."},
+{p:"¿Cuál de estas cosas NO aparece entre lo que garantiza un muñón bien realizado?",o:["Mayor expansión del revestimiento","Ajuste marginal correcto","Precisión en contactos proximales","Ahorro de tiempo en ajustes posteriores"],e:"Garantiza ajuste marginal, precisión en contactos proximales, evitar errores de colado y ahorro de tiempo."},
+{p:"¿Qué tipo de escayola se usa para los muñones?",o:["Tipo IV o V (alta dureza)","Tipo I","Tipo II (yeso París)","Cualquier escayola blanda"],e:"Materiales: escayola tipo IV o V, de alta dureza."},
+{p:"¿Cuál de estos es un material (no instrumental) de la lista?",o:["Laca espaciadora","Vibrador de yeso","Recortadora de modelos","Segueta"],e:"Materiales: escayola, separador, laca espaciadora y adhesivos. Lo demás es instrumental."},
+{p:"¿Cuál de estos forma parte del instrumental?",o:["Pines y fundas","Separador de escayola","Adhesivos","Escayola tipo IV"],e:"Pines y fundas aparecen en la lista de instrumental."},
+{p:"Según el temario, ¿qué influye directamente en la precisión?",o:["La limpieza y el orden","El color de la escayola","La marca del articulador","La temperatura de la sala"],e:"Importante: la limpieza y el orden influyen directamente en la precisión."},
+{p:"La correcta elaboración de los muñones facilita el acceso a…",o:["El margen cervical","La cámara de rechupado","El centro térmico","El crisol"],e:"Facilita el acceso al margen cervical y mejora la adaptación final."}]},
+
+{id:"t2",ut:"Tema 1 · Muñones individualizados",titulo:"Siliconas de impresión",pags:"págs. 12-15",
+ap:[
+{t:"Qué son",r:"Polímeros sintéticos muy usados en prótesis fija. Son materiales irreversibles: una vez mezclados y polimerizados no vuelven a su estado original."},
+{t:"Propiedades",r:"Precisión y detalle, elasticidad y resistencia (se sacan sin distorsionar) y compatibilidad con tejidos blandos (son suaves y cómodas para el paciente)."},
+{t:"Aplicaciones",r:"Modelos de trabajo, impresiones preliminares y definitivas, y técnica de doble impresión: primero silicona de condensación y luego una segunda impresión con silicona de adición."},
+{t:"Silicona de condensación",r:"Dos pastas (base y catalizador). Su reacción libera subproductos volátiles, como alcohol. Tiempo de trabajo de unos 1-2 minutos. Menos elástica y resistente que la de adición. Uso: impresiones preliminares y doble impresión."},
+{t:"Silicona de adición (polisiloxanos)",r:"Polimeriza sin liberar subproductos volátiles, sin contracción notable: alta precisión dimensional. Más elástica, más resistente y duradera. Uso: impresiones definitivas de prótesis fija. Hay que desinfectar las impresiones."}],
+q:[
+{p:"¿Por qué se dice que las siliconas son materiales irreversibles?",o:["Porque una vez mezcladas y polimerizadas no pueden volver a su estado original","Porque no se pueden desinfectar","Porque solo sirven una vez en el articulador","Porque se disuelven en agua"],e:"Irreversibles: una vez que se mezclan y polimerizan, no pueden regresar a su estado original."},
+{p:"¿Qué subproducto libera la silicona de condensación al reaccionar?",o:["Alcohol","Agua oxigenada","Óxido de magnesio","Ninguno"],e:"La reacción de condensación libera subproductos volátiles, como alcohol."},
+{p:"¿Cuál es el tiempo de trabajo aproximado de la silicona de condensación?",o:["1-2 minutos","10-15 minutos","20-40 minutos","Una hora"],e:"Tiene un tiempo de trabajo limitado de aproximadamente 1-2 minutos."},
+{p:"¿Qué otro nombre tienen las siliconas de adición?",o:["Polisiloxanos","Alginatos","Hidrocoloides","Silicatos"],e:"Siliconas de adición o polisiloxanos."},
+{p:"¿Por qué la silicona de adición tiene alta precisión dimensional?",o:["Porque polimeriza sin liberar subproductos volátiles y sin contracción notable","Porque se endurece en 10 segundos","Porque lleva yeso","Porque se usa con cubeta metálica"],e:"Al no liberar subproductos volátiles, polimeriza sin contracción notable."},
+{p:"¿Para qué se usa sobre todo la silicona de adición?",o:["Impresiones definitivas de alta precisión, como en prótesis fija","Impresiones preliminares de estudio","Montaje en el articulador","Hacer zócalos"],e:"Uso: ideal para impresiones definitivas donde se requiere alta precisión."},
+{p:"En la técnica de doble impresión, ¿qué orden se sigue?",o:["Primero silicona de condensación y luego de adición","Primero de adición y luego de condensación","Primero alginato y luego yeso","Dos veces silicona de adición"],e:"Se toma primero una impresión con silicona de condensación y luego una segunda con silicona de adición."},
+{p:"Comparada con la de adición, la silicona de condensación es…",o:["Menos elástica y menos resistente","Más elástica y más resistente","Igual de precisa y sin contracción","Más duradera"],e:"Propiedades mecánicas: es menos elástica y resistente que las siliconas de adición."},
+{p:"¿Qué propiedad hace que la silicona sea cómoda para el paciente en encías y mucosas?",o:["Compatibilidad con tejidos blandos (suave y flexible)","Su color","Su olor","Que fragua en caliente"],e:"Compatibilidad con tejidos blandos: son suaves y flexibles."},
+{p:"¿Qué hay que hacer con las impresiones de silicona antes de usarlas?",o:["Desinfectarlas","Calentarlas en el horno","Pintarlas con laca espaciadora","Sumergirlas en cera"],e:"Desinfección: es crucial desinfectar los modelos de impresión hechos con siliconas."},
+{p:"¿De qué depende elegir silicona de condensación o de adición?",o:["De la precisión requerida y el tipo de prótesis","Del color del paciente","De la temperatura del horno","Del tipo de articulador"],e:"La selección depende de la precisión requerida y el tipo de prótesis a fabricar."},
+{p:"La silicona de condensación se compone de…",o:["Dos pastas: base y catalizador","Un polvo y agua","Una sola pasta","Cera y yeso"],e:"Se compone de dos pastas, una base y un catalizador."}]},
+
+{id:"t3",ut:"Tema 1 · Muñones individualizados",titulo:"Tipos de yeso",pags:"págs. 16-19",
+ap:[
+{t:"Tipo I (de impresión)",r:"Antes se usaba para impresiones de la boca; hoy está casi reemplazado. Baja expansión y es frágil: no sirve para modelos definitivos."},
+{t:"Tipo II (para modelos)",r:"Conocido como yeso París. Modelos de estudio y moldes preliminares. Resistencia moderada y expansión controlada; fácil de manejar pero no para trabajos de alta precisión."},
+{t:"Tipo III (yeso piedra)",r:"Yeso dental o yeso piedra. Más resistente que el I y el II; fraguado moderadamente rápido. Modelos de estudio y diagnóstico, bases de prótesis removibles y antagonistas de prótesis fija."},
+{t:"Tipo IV (piedra mejorado)",r:"Yeso duro. Más resistente y menos poroso, fraguado relativamente rápido, baja contracción y gran precisión dimensional. Modelos de trabajo y maestros de prótesis fija y sobreimplantes."},
+{t:"Tabla resumen",r:"I: resistencia baja, expansión baja. II: moderada, controlada. III: alta, controlada. IV: muy alta, expansión baja (modelos maestros, prótesis fijas)."}],
+q:[
+{p:"¿Qué yeso se conoce como yeso París?",o:["Tipo II","Tipo I","Tipo III","Tipo IV"],e:"El yeso tipo II, conocido como yeso París."},
+{p:"¿Qué yeso se usaba antes para impresiones y hoy está casi reemplazado?",o:["Tipo I","Tipo II","Tipo III","Tipo IV"],e:"Tipo I (yeso de impresión): se utilizaba para impresiones, reemplazado por materiales más modernos."},
+{p:"¿Por qué el yeso tipo I no sirve para modelos definitivos?",o:["Porque es bastante frágil","Porque se expande demasiado","Porque tarda horas en fraguar","Porque es demasiado caro"],e:"Tiene baja expansión y es bastante frágil."},
+{p:"¿Qué otro nombre recibe el yeso tipo III?",o:["Yeso dental o yeso piedra","Yeso París","Yeso duro","Yeso de impresión"],e:"Tipo III: yeso dental o yeso piedra."},
+{p:"¿Qué otro nombre recibe el yeso tipo IV?",o:["Yeso piedra mejorado o yeso duro","Yeso París","Yeso de impresión","Yeso de ortodoncia"],e:"Tipo IV: yeso piedra mejorado o yeso duro."},
+{p:"Según la tabla, ¿qué resistencia y expansión tiene el yeso tipo IV?",o:["Resistencia muy alta y expansión baja","Resistencia baja y expansión baja","Resistencia moderada y expansión controlada","Resistencia alta y expansión alta"],e:"Tipo IV: resistencia muy alta, expansión baja."},
+{p:"¿Para qué se usa principalmente el yeso tipo IV?",o:["Modelos maestros y de trabajo de prótesis fija","Impresiones de la boca","Modelos de estudio baratos","Forrar el cilindro"],e:"Usos principales: modelos maestros, prótesis fijas."},
+{p:"¿Qué tipo de yeso se usa para bases de prótesis removibles y antagonistas de prótesis fija?",o:["Tipo III","Tipo I","Tipo II","Ninguno"],e:"El tipo III se usa para modelos de estudio, bases de prótesis removibles y antagonistas."},
+{p:"¿Por qué el yeso tipo IV da precisión dimensional superior?",o:["Por su baja contracción y alta resistencia","Porque es muy poroso","Porque fragua muy despacio","Porque es frágil"],e:"Debido a su baja contracción y alta resistencia."},
+{p:"Según la tabla, ¿qué resistencia tiene el yeso tipo II?",o:["Moderada","Baja","Alta","Muy alta"],e:"Tipo II: resistencia moderada, expansión controlada."},
+{p:"¿Qué ventaja de trabajo tiene el yeso tipo IV durante el vaciado?",o:["Consistencia fluida y manipulable","Se seca en un segundo","No necesita agua","Cambia de color al fraguar"],e:"Facilidad de trabajo: consistencia fluida y manipulable durante el vaciado y el modelado."}]},
+
+{id:"t4",ut:"Tema 1 · Muñones individualizados",titulo:"Articuladores y montaje",pags:"págs. 20-23",
+ap:[
+{t:"Para qué sirven",r:"Recrean la relación entre mandíbula y maxilares (ATM) y simulan movimientos mandibulares. Objetivos: comprobar oclusión, acceso cómodo a muñones y ajustes previos a la prótesis final."},
+{t:"Desechables y no ajustables",r:"Desechables: plástico, bajo coste e higiénicos, menos precisos (provisionales, estudio). No ajustables (clase I y II): oclusores de bisagra o charnelas, sin movimientos complejos."},
+{t:"Semiajustables y totalmente ajustables",r:"Semiajustables (clase III): simulan trayectorias condilares con valores parecidos al paciente, usando arco facial; precisión intermedia. Totalmente ajustables (clase IV): cada cóndilo por separado, datos de pantógrafo; los más precisos."},
+{t:"Montaje en articulador",r:"1) Registrar relaciones intermaxilares. 2) Montar el modelo superior con arco facial (si procede). 3) Montar el inferior en máxima intercuspidación. 4) Verificar estabilidad y paralelismo."}],
+q:[
+{p:"¿Qué articulación recrean los articuladores dentales?",o:["La temporomandibular (ATM)","La del codo","La interdental","La atlanto-occipital"],e:"Permiten recrear la relación entre mandíbula y maxilares, la articulación temporomandibular (ATM)."},
+{p:"¿Cuál es la principal ventaja de los articuladores desechables?",o:["La higiene y el bajo coste","La máxima precisión","Ajustar cada cóndilo","Usar pantógrafo"],e:"Aunque son menos precisos, su principal ventaja es la higiene y el bajo costo."},
+{p:"¿Qué otro nombre tienen los articuladores no ajustables?",o:["Oclusores de bisagra o charnelas","Pantógrafos","Arcos faciales","Semiajustables"],e:"No ajustables (clase I y II), también llamados oclusores de bisagra o charnelas."},
+{p:"¿A qué clase pertenecen los articuladores semiajustables?",o:["Clase III","Clase I","Clase II","Clase IV"],e:"Articuladores semiajustables (clase III)."},
+{p:"¿De dónde reciben los datos los articuladores semiajustables?",o:["De un arco facial","De un pantógrafo","De una placa base","No usan datos"],e:"La simulación se logra mediante la transferencia de datos desde un arco facial."},
+{p:"¿Qué instrumento usan los articuladores totalmente ajustables (clase IV)?",o:["Un pantógrafo","Una charnela","Un arco de plástico","Un zocalador"],e:"Utilizan datos registrados por un pantógrafo, que mide y transmite los movimientos de la mandíbula."},
+{p:"¿Qué articulador permite ajustar cada cóndilo de forma independiente?",o:["El totalmente ajustable (clase IV)","El desechable","El no ajustable","El semiajustable"],e:"Los totalmente ajustables permiten el ajuste independiente de cada cóndilo."},
+{p:"En el montaje, ¿cómo se monta el modelo inferior?",o:["En máxima intercuspidación","Con arco facial","Con pantógrafo","Sin el superior"],e:"Paso 3: se monta el modelo inferior en máxima intercuspidación."},
+{p:"¿Cuál es el primer paso del montaje en articulador tras obtener los modelos?",o:["Registrar las relaciones intermaxilares","Montar el inferior","Verificar paralelismo","Encerar la corona"],e:"1. Se registran relaciones intermaxilares."},
+{p:"¿Para qué tipo de trabajo son adecuados los semiajustables?",o:["Precisión intermedia, como prótesis parciales y restauraciones complejas","Solo modelos de formación","Rehabilitaciones orales complejas con pantógrafo","Prótesis provisionales desechables"],e:"Son adecuados donde se requiere precisión intermedia."},
+{p:"¿Cuál de estos NO es un objetivo del articulador según el temario?",o:["Fundir la cera","Comprobar oclusión","Acceso cómodo a muñones","Ajustes previos a la prótesis final"],e:"Objetivos: comprobar oclusión, acceso cómodo a muñones y ajustes previos a la prótesis final."}]},
+
+{id:"t5",ut:"Tema 1 · Muñones individualizados",titulo:"Individualización: pines, Pindex, Accu-Trac y Geller",pags:"págs. 23-29",
+ap:[
+{t:"Sistemas",r:"Pines (espigas metálicas): el más usado en laboratorios tradicionales; económico y preciso, pero requiere habilidad. Placas base (Zeiser): rápidas y estandarizadas. CAD/CAM: digital, preciso y rápido pero caro."},
+{t:"Técnica Pindex",r:"Vaciado (proporción agua/polvo del fabricante, vibrado suave, buen recorte), máquina Pindex (taladro y luz), pines con cianoacrilato, zócalo sin burbujas y segueteado por mesial y distal."},
+{t:"Colocación de pines",r:"Doble pin: uno principal (guía de inserción) y otro estabilizador (evita rotación). Paralelos, centrados bajo la preparación, sin perforar oclusal y con profundidad adecuada."},
+{t:"Separador, estabilidad y zocalado",r:"El separador de escayola evita que el yeso nuevo se adhiera al fraguado (capa fina y uniforme). El modelo no debe oscilar. Zocalado: manual, con zocalador o con placas prefabricadas."},
+{t:"Accu-Trac y Geller",r:"Accu-Trac: el modelo se coloca en una cubeta con yeso; se desmonta y se secciona. Geller: dados colocados en un molde de silicona del modelo maestro; los dados deben entrar y salir con facilidad."}],
+q:[
+{p:"¿Cuál es el sistema de individualización más usado en laboratorios tradicionales?",o:["El sistema de pines (espigas metálicas)","El CAD/CAM","Las placas Zeiser","El modelo Geller"],e:"Sistema de pines: el más utilizado en laboratorios tradicionales."},
+{p:"¿Cuál es la desventaja del sistema de pines?",o:["Requiere habilidad manual","Es muy caro","Es poco preciso","No permite desmontar el muñón"],e:"Ventaja: económico y preciso. Desventaja: requiere habilidad manual."},
+{p:"¿Qué desventaja tiene el sistema CAD/CAM según el temario?",o:["Coste elevado","Poca precisión","Lentitud","Necesita pines"],e:"CAD/CAM: digitalización, individualización virtual, alta precisión y rapidez, coste elevado."},
+{p:"En el sistema de doble pin, ¿para qué sirve el segundo pin?",o:["Evita movimientos de rotación del troquel","Guía la inserción del muñón","Sujeta la cera","Forma el crisol"],e:"El segundo pin estabilizador evita la rotación; el principal actúa como guía de inserción."},
+{p:"¿Qué tiene la máquina Pindex para alinear el tallado?",o:["Un taladro y una luz","Un pantógrafo","Un vibrador","Un horno"],e:"La máquina Pindex tiene un taladro y una luz que permite alinear el tallado con precisión."},
+{p:"¿Con qué se fijan los pines en los taladros en la técnica Pindex?",o:["Con una gota de cianoacrilato","Con cera de pegar","Con yeso tipo I","Con silicona"],e:"Se limpian los pines, se aplica una gota de cianoacrilato y se insertan en los taladros."},
+{p:"¿Cuál de estos es un error frecuente al colocar pines?",o:["Pins inclinados","Pins paralelos","Pins centrados","Pins con profundidad adecuada"],e:"Errores frecuentes: pins inclinados, demasiado superficiales o mal centrados."},
+{p:"¿Para qué sirve el separador de escayola?",o:["Evitar que el yeso nuevo se adhiera al modelo ya fraguado","Crear espacio para el cemento","Endurecer el yeso","Eliminar la tensión superficial de la cera"],e:"Se usa para evitar que el yeso aplicado después se adhiera al modelo previamente fraguado."},
+{p:"¿Cómo debe aplicarse el separador de escayola?",o:["En capa fina y uniforme","En capa gruesa","Solo en los bordes","Mezclado con el yeso"],e:"Debe aplicarse en capa fina y uniforme."},
+{p:"¿Por dónde se seguetea el modelo para separar las piezas?",o:["Por mesial y distal","Por vestibular y lingual","Por oclusal","Por la base del zócalo"],e:"Se seguetea el modelo por mesial y distal con cortes paralelos o convergentes."},
+{p:"¿Qué debe cumplir el muñón tras el segueteado?",o:["Entrar sin holguras, no quedar elevado y reproducir la posición exacta","Quedar más alto que el resto","Moverse ligeramente","Tener el margen cubierto de yeso"],e:"El muñón debe entrar sin holguras, no quedar elevado y reproducir posición exacta."},
+{p:"En el modelo Geller, ¿dónde se colocan los dados?",o:["En un molde de silicona tomado del modelo maestro","En una cubeta Accu-Trac","En el articulador","En el cilindro de colado"],e:"Los dados se colocan en un molde de silicona tomado del modelo maestro."},
+{p:"¿Qué provoca un modelo mal recortado?",o:["Inestabilidad posterior","Más precisión","Mayor expansión","Nada"],e:"Un modelo mal recortado provoca inestabilidad posterior."}]},
+
+{id:"t6",ut:"Tema 1 · Muñones individualizados",titulo:"Tallados, laca espaciadora y control de calidad",pags:"págs. 30-33",
+ap:[
+{t:"Terminaciones del tallado",r:"Filo de cuchillo (borde muy fino, más usado en metálicas), chaflán (redondeado y cóncavo, el más usado en metal-cerámica o metálicas), hombro recto (unos 90º, más espacio para cerámica) y hombro biselado (mejora la adaptación marginal)."},
+{t:"Rebaje y marcado del margen",r:"Tras individualizar, se rebaja el troquel quitando yeso hasta ver la línea de terminación. Antes de la laca, se marca el margen cervical con lápiz fino (rojo o de grafito)."},
+{t:"Laca espaciadora",r:"Crea un espacio uniforme para el cemento de fijación. Se aplica en capas finas y controladas y no debe invadir el margen cervical."},
+{t:"Comprobación y calidad",r:"El troquel debe encajar sin holgura, sin basculación, sin sobresalir, con contactos proximales correctos y línea de terminación visible. Un muñón mal ajustado genera errores marginales."}],
+q:[
+{p:"¿Qué terminación presenta un ángulo cercano a 90º entre la pared axial y el margen?",o:["Hombro recto","Chaflán","Filo de cuchillo","Hombro biselado"],e:"Hombro recto (shoulder): ángulo cercano a 90º; da más espacio para la cerámica."},
+{p:"¿Qué terminación es redondeada y cóncava y de las más usadas en metal-cerámica?",o:["Chaflán","Filo de cuchillo","Hombro recto","Hombro biselado"],e:"Chaflán (chamfer): terminación redondeada y cóncava."},
+{p:"¿En qué restauraciones se usaba más el filo de cuchillo?",o:["Restauraciones metálicas","Coronas de cerámica pura","Pónticos higiénicos","Prótesis removibles"],e:"Filo de cuchillo: apenas hay reducción horizontal; se utilizaba más en restauraciones metálicas."},
+{p:"¿Qué aporta el pequeño bisel del hombro biselado?",o:["Mejora la adaptación marginal","Más espacio para la cerámica","Elimina el margen","Evita usar laca"],e:"Hombro biselado: similar al recto con un bisel; mejora la adaptación marginal."},
+{p:"¿Qué terminación da más espacio para materiales estéticos como la cerámica?",o:["Hombro recto","Filo de cuchillo","Chaflán","Ninguna"],e:"El hombro recto proporciona mayor espacio para materiales estéticos."},
+{p:"¿Para qué sirve la laca espaciadora?",o:["Crear el espacio para el cemento de fijación","Separar yeso de yeso","Pegar los pines","Endurecer el muñón"],e:"Se aplica sobre el muñón para crear el espacio necesario para el cemento."},
+{p:"¿Qué NO debe hacer la laca espaciadora?",o:["Invadir el margen cervical","Aplicarse en capas finas","Crear un espacio uniforme","Mejorar el asentamiento"],e:"No debe invadir el margen cervical de la preparación."},
+{p:"¿Con qué se delimita el margen cervical antes de la laca?",o:["Con un lápiz fino, rojo o de grafito","Con cera roja","Con cianoacrilato","Con la segueta"],e:"Se recomienda delimitar el margen con un lápiz fino (habitualmente rojo o de grafito)."},
+{p:"¿En qué consiste el rebaje del troquel?",o:["Quitar el yeso alrededor del diente preparado hasta ver la línea de terminación","Cortar el muñón por la mitad","Pintar el muñón","Añadir cera al margen"],e:"Se elimina cuidadosamente el yeso alrededor del diente hasta dejar visible la línea de terminación."},
+{p:"¿Cuál de estas cosas se comprueba en la reproducción posicional?",o:["Que no exista basculación","Que el troquel tenga holgura","Que sobresalga en altura","Que la línea de terminación esté tapada"],e:"Se comprueba que encaje sin holgura, sin basculación y sin sobresalir."},
+{p:"En el control de calidad, ¿qué se exige en el vaciado?",o:["Ausencia de burbujas, proporción agua/polvo correcta y vibrado adecuado","Cortes paralelos","Línea de terminación limpia","Paralelismo de los pines"],e:"En el vaciado: ausencia de burbujas, proporción correcta agua/polvo y vibrado adecuado."},
+{p:"¿Qué genera un muñón mal ajustado?",o:["Errores marginales en la prótesis final","Más resistencia","Mejor oclusión","Nada si se corrige en metal"],e:"Un muñón mal ajustado genera errores marginales en la prótesis final."}]},
+{id:"t7",ut:"Tema 2 · Encerado de estructuras",titulo:"Encerado: ceras, instrumental y separador",pags:"págs. 34-38",
+ap:[
+{t:"Por qué es crítico",r:"La estructura en cera es el patrón de colado: lo que se modela en cera se transforma exactamente en metal, y cualquier error pasa a la estructura definitiva. Hay que respetar morfología, espacio para el material estético, contactos, oclusión, espesores y líneas de terminación."},
+{t:"Instrumental",r:"Espátulas Lecron, cuchillos de cera, instrumentos PKT (Peter K. Thomas), calentador eléctrico o mechero, pinceles, micromotor con fresas suaves y lápiz de grafito para líneas guía."},
+{t:"Tipos de cera",r:"Cervical o de margen: más dura, define el límite del tallado. De modelar: más blanda, para volúmenes. De inmersión: por baño, espesores uniformes, ideal para cofias. De contacto: alta resistencia, puntos proximales."},
+{t:"Separador de cera",r:"Evita que la cera se adhiera al yeso del muñón. Con pincel fino, sin acumulaciones, sin invadir el margen y dejando secar. Un mal separador provoca deformaciones, arranques de yeso y falta de ajuste."},
+{t:"Propiedades de las ceras",r:"Consistencias dura, media y blanda; la media es la más usada. Las duras son frágiles en márgenes finos. Colores verde, azul, gris o rojo para distinguirlas. Si el yeso es frágil, cianoacrilato (no hace falta con tipo IV)."}],
+q:[
+{p:"¿Qué es la estructura en cera respecto al colado?",o:["El patrón de colado, que luego se sustituye por metal","El revestimiento","El cilindro","La cámara de rechupado"],e:"La estructura en cera constituye el patrón de colado, que será sustituido por metal."},
+{p:"¿Qué significan las siglas PKT de los instrumentos de encerado?",o:["Peter K. Thomas","Pin Kit Técnico","Pasta, Kit y Tallador","Ninguna, es una marca de cera"],e:"Instrumentos PKT (Peter K. Thomas)."},
+{p:"¿Qué cera es la más dura y define el límite exacto del tallado?",o:["Cera cervical o de margen","Cera de modelar","Cera de inmersión","Cera de contacto"],e:"Cera cervical o de margen: más dura, alta precisión, define el límite del tallado."},
+{p:"¿Qué cera se aplica por baño y es ideal para cofias metálicas?",o:["Cera de inmersión","Cera cervical","Cera de modelar","Cera de contacto"],e:"Cera de inmersión: se aplica por baño, genera espesores uniformes, ideal para cofias."},
+{p:"¿Qué cera se usa en los puntos proximales?",o:["Cera de contacto","Cera de modelar","Cera de inmersión","Cera cervical"],e:"Cera de contacto: alta resistencia, se utiliza en puntos proximales."},
+{p:"¿Qué cera es más blanda y se usa para los volúmenes principales?",o:["Cera de modelar","Cera cervical","Cera de contacto","Cera de pegar"],e:"Cera de modelar: más blanda, fácil manipulación, volúmenes principales."},
+{p:"¿Qué consistencia de cera es la más usada en prótesis fija?",o:["Media","Dura","Blanda","Líquida"],e:"La cera de dureza media es la más comúnmente utilizada."},
+{p:"¿Qué problema tienen las ceras de consistencia dura?",o:["Son frágiles y se fracturan en márgenes finos","Son difíciles de ver","No se funden","Se adhieren al yeso"],e:"Las ceras duras son muy frágiles y tienden a fracturarse en márgenes finos."},
+{p:"¿Para qué sirven los distintos colores de las ceras?",o:["Distinguirlas visualmente de otros materiales y controlar el grosor","Indicar la marca","Indicar la temperatura de fusión exacta","Solo por estética"],e:"Los colores ayudan a distinguir la cera de otros materiales y facilitan su uso."},
+{p:"¿Qué evita el separador de cera?",o:["Que la cera se adhiera al yeso del muñón","Que el yeso se adhiera al yeso","Que el metal se oxide","Que el revestimiento se agriete"],e:"El separador de cera evita que la cera se adhiera al yeso del muñón."},
+{p:"¿Qué puede provocar un mal separador?",o:["Deformaciones, arranques de yeso y falta de ajuste","Más brillo","Mayor expansión","Colados más rápidos"],e:"Un mal separador puede provocar deformaciones, arranques de yeso y falta de ajuste."},
+{p:"¿Cuándo se recomienda aplicar cianoacrilato al modelo?",o:["Solo si el yeso es frágil; no hace falta con yeso tipo IV","Siempre","Nunca","Solo con yeso tipo IV"],e:"Aplica cianoacrilato solo si el modelo de yeso es frágil; no es necesario con tipo IV o superior."}]},
+
+{id:"t8",ut:"Tema 2 · Encerado de estructuras",titulo:"Corona colada y técnica cut-back",pags:"págs. 38-44",
+ap:[
+{t:"Antes de encerar",r:"Saber el tipo de prótesis, el material final y los espesores mínimos: metal 0,3-0,5 mm; metal-cerámica 0,3 mm de metal + 1-1,5 mm de cerámica. Prever el espacio para el recubrimiento estético."},
+{t:"Corona colada",r:"Paso 1: individualizar muñones y exponer márgenes. Paso 2: espaciador (secar bien) y separador de cera (quitar exceso con aire). Paso 3: encerado por adición con lecrón o PKT, de forma circunferencial, o por inmersión."},
+{t:"Adición frente a inmersión",r:"Adición: más control anatómico y detalles, pero más lenta y exige destreza. Inmersión: espesor uniforme, rápida e ideal para cofias, pero menos detalle. Si la cera está muy caliente, sus componentes se volatilizan."},
+{t:"Cut-back",r:"Encerado completo (puentes de 3 o más piezas), llave de silicona y rebaje de la cera para dar a la porcelana un espesor uniforme. Terminación en metal por lingual o palatino."},
+{t:"Metal y oclusión",r:"Espesor del metal: 0,5 mm en aleaciones nobles y 0,3 mm en no nobles. Contacto en céntrica sobre metal, sin contactos en excéntricas. Línea de acabado metal-cerámica en ángulo recto."}],
+q:[
+{p:"¿Cuál es el espesor mínimo indicado para metal-cerámica?",o:["0,3 mm de metal + 1-1,5 mm de cerámica","0,1 mm de metal + 3 mm de cerámica","2 mm de metal","0,5 mm de cerámica sola"],e:"Espesores mínimos: metal-cerámica 0,3 mm metal + 1-1,5 mm cerámica."},
+{p:"¿Qué espesor mínimo se indica para una estructura solo de metal?",o:["0,3-0,5 mm","1-1,5 mm","2-3 mm","0,05 mm"],e:"Metal: 0,3-0,5 mm."},
+{p:"¿Por qué se aplica la cera de forma circunferencial alrededor del muñón?",o:["Porque la cera se contrae al enfriarse y así mejora la adaptación","Para que se vea mejor","Para gastar menos cera","Para no usar separador"],e:"La cera se contrae al enfriarse; aplicarla circunferencialmente mejora la adaptación."},
+{p:"¿Qué ventaja tiene la técnica de adición de cera?",o:["Mayor control anatómico y detalles","Es más rápida","Da espesor uniforme automáticamente","No requiere destreza"],e:"Ventajas: mayor control anatómico, correcciones precisas, ideal para detalles."},
+{p:"¿Qué desventaja tiene la técnica de cera por inmersión?",o:["Menor detalle inicial y necesita retoques","Es muy lenta","No sirve para cofias","Requiere pantógrafo"],e:"Desventajas: menor detalle inicial, necesita retoques posteriores."},
+{p:"¿Qué ocurre si la cera de inmersión está demasiado caliente?",o:["Sus componentes pueden volatilizarse y empeorar el patrón","Se endurece","Cambia a color rojo","No pasa nada"],e:"Si está demasiado caliente, sus componentes pueden volatilizarse, afectando la calidad del patrón."},
+{p:"En la técnica cut-back, ¿para qué sirve la llave de silicona?",o:["De guía para rebajar la cera y repartir la porcelana de forma uniforme","Para colar el metal","Para montar el articulador","Para sellar el cilindro"],e:"La llave sirve como guía para la distribución uniforme de los espesores de la porcelana."},
+{p:"¿En qué casos se hace un encerado completo del caso antes del cut-back?",o:["En puentes de 3 o más piezas","Solo en coronas unitarias","Nunca","Solo en dientes anteriores"],e:"Para puentes de 3 o más piezas, realiza un encerado completo de todo el caso."},
+{p:"¿Cuál es el espesor del metal en aleaciones nobles?",o:["0,5 mm","0,3 mm","1 mm","1,5 mm"],e:"Aleaciones nobles: 0,5 mm. No nobles: 0,3 mm."},
+{p:"¿Cuál es el espesor del metal en aleaciones no nobles?",o:["0,3 mm","0,5 mm","1 mm","2 mm"],e:"Para aleaciones no nobles, el espesor puede ser de 0,3 mm."},
+{p:"En metal-cerámica, ¿dónde debe estar el contacto en céntrica?",o:["En metal","En cerámica","En el póntico","En la encía"],e:"El contacto en céntrica debe ser en metal, sin contactos en excursiones excéntricas."},
+{p:"¿Cómo debe ser la línea de acabado entre cerámica y metal?",o:["En ángulo recto","En filo de cuchillo","Redondeada","Sin línea"],e:"Es importante que la línea de acabado sea en ángulo recto."},
+{p:"En coronas, ¿dónde debe ir la terminación en metal?",o:["En la zona lingual o palatina","En vestibular","En oclusal siempre","En el margen cervical vestibular"],e:"La terminación en metal debe ser en la zona lingual o palatina."}]},
+
+{id:"t9",ut:"Tema 2 · Encerado de estructuras",titulo:"Pónticos: tipos y diseño",pags:"págs. 45-49",
+ap:[
+{t:"Qué es un póntico",r:"La parte del puente que reemplaza los dientes ausentes y se une a los pilares. La unión suele ser rígida, pero puede ser resiliente con ataches. Debe tratarse como una unidad de restauración orgánica."},
+{t:"Silla de montar, modificado y cónico",r:"Silla de montar: cubre mucha cresta, muy estético pero difícil de limpiar. Silla modificada: menos contacto, mejor higiene. Cónico: contacto puntual, fácil de limpiar, menos estético."},
+{t:"Oval e higiénicos",r:"Oval: base en una depresión de la encía, muy estético, necesita encía sana. Higiénico: no toca la encía, excelente higiene, poco estético. Higiénico modificado: equilibrio entre estética e higiene."},
+{t:"Diseño anterior y posterior",r:"Anterior: contacto pasivo sin comprimir la encía y superficie gingival convexa. Posterior: sin interferencias oclusales, sin comprimir la papila, troneras anchas y sin plano inclinado hacia lingual."},
+{t:"Superficie gingival",r:"El póntico no debe presionar la encía (úlceras) y debe poder limpiarse. Si es de metal, bien pulida; si es de cerámica, bien glaseada. El acrílico no se usa en la superficie gingival por su porosidad."}],
+q:[
+{p:"¿Qué es un póntico?",o:["La parte del puente que reemplaza al diente ausente y se une a los pilares","El diente pilar tallado","El bebedero principal","La cofia metálica"],e:"El póntico reemplaza a los dientes ausentes y se une a los pilares adyacentes."},
+{p:"¿Cómo puede hacerse resiliente la unión del póntico?",o:["Con ataches","Con cera de pegar","Con más cerámica","Con cianoacrilato"],e:"Puede ser resiliente mediante el uso de ataches."},
+{p:"¿Qué póntico cubre una parte considerable de la cresta alveolar y es difícil de limpiar?",o:["En silla de montar","Higiénico","Cónico","Higiénico modificado"],e:"Silla de montar: cubre buena parte de la cresta; difícil de limpiar debajo."},
+{p:"¿Qué póntico no toca la encía en absoluto?",o:["Higiénico","Oval","Silla de montar","Silla de montar modificado"],e:"Póntico higiénico: diseñado para no tocar la encía en absoluto."},
+{p:"¿Qué póntico se ajusta en una depresión creada en la encía e imita la emergencia natural del diente?",o:["Oval","Cónico","Higiénico","Silla de montar modificado"],e:"Póntico oval: base ovalada en una depresión de la encía, muy estético."},
+{p:"¿Qué requisito tiene el póntico oval?",o:["Una encía saludable","Ser de acrílico","No tener contacto con nada","Un articulador clase IV"],e:"Requiere una encía saludable para mantener su apariencia."},
+{p:"¿Qué póntico tiene forma de cono con contacto puntual sobre la cresta?",o:["Cónico","Oval","Silla de montar","Higiénico"],e:"Póntico cónico: forma cónica, se ajusta de manera puntual en la encía."},
+{p:"¿Cómo debe ser la superficie gingival de un póntico anterior?",o:["Convexa, con contacto pasivo sin comprimir la encía","Cóncava y profunda","Plana y presionando la encía","De acrílico"],e:"Contacto pasivo sin comprimir y superficie gingival convexa para facilitar la limpieza."},
+{p:"¿Por qué no se usa acrílico en la superficie gingival del póntico?",o:["Por su porosidad y dificultad para pulirlo","Porque es muy caro","Porque es demasiado duro","Porque no se puede colorear"],e:"El acrílico no se debe usar debido a su porosidad y dificultad para pulirlo."},
+{p:"En coronas metal-cerámica posteriores, ¿de qué se recomienda el contorno mesial y distal?",o:["De metal, por el poco espacio para la cerámica","De cerámica","De acrílico","De cera"],e:"Se recomienda que el contorno mesial y distal sea de metal por el limitado espacio para la cerámica."},
+{p:"¿Qué puede causar comprimir la papila interdental?",o:["Inflamación del tejido gingival","Más estética","Mejor retención","Nada"],e:"La papila no debe ser comprimida, ya que puede causar inflamación gingival."},
+{p:"¿Qué pasa si el póntico presiona la encía?",o:["Puede causar úlceras","Mejora la higiene","Se ajusta mejor","Se evita la placa"],e:"Cualquier presión sobre la encía puede causar úlceras."},
+{p:"¿Qué ofrece el póntico higiénico modificado?",o:["Un equilibrio entre estética e higiene","La máxima estética","La peor higiene","Contacto total con la encía"],e:"Higiénico modificado: equilibrio entre estética e higiene."}]},
+
+{id:"t10",ut:"Tema 2 · Encerado de estructuras",titulo:"Pieza intermedia, modelado y comprobación",pags:"págs. 49-54",
+ap:[
+{t:"Póntico metálico con frente de acrílico",r:"Combina resistencia del metal y estética del acrílico. Pasos: modelar en cera, ahuecar (paredes uniformes), retención con perlas, hilos o cera, regularizar y fijar a los pilares con cera de pegar."},
+{t:"Interlock o apoyos",r:"Cuando los pilares tienen distinta retención o falta paralelismo. Ataches de corredera tipo Ney o microfresado. Caja profunda en sentido mesiodistal; atache de semiprecisión sobre todo en arcada inferior (los molares migran a mesial)."},
+{t:"Modelado en cera",r:"Tres principios: anatómico (cúspides, fosas, surcos), funcional (contactos, guías, puntos proximales) y estructural (grosor uniforme, refuerzo en conectores). Errores: exceso de volumen, falta de espesor, márgenes abiertos, anatomía plana."},
+{t:"Ajuste y ribete palatino",r:"Comprobar ajuste al troquel sin espacios ni presión. El ribete palatino o lingual es un refuerzo de cera fino, continuo y resistente que evita deformaciones durante el revestido y el colado."},
+{t:"Articulador y presentación",r:"En el articulador se revisan céntrica, laterales y protrusión. Los errores se corrigen en cera, porque después del colado es mucho más complejo. La cera es el espejo del metal."}],
+q:[
+{p:"¿Qué combina la pieza intermedia metálica con superficie vestibular en acrílico?",o:["La resistencia del metal con la estética del acrílico","Cerámica y cera","Yeso y metal","Dos metales"],e:"Combina la resistencia del metal con la estética del acrílico."},
+{p:"¿Con qué se crea la retención del acrílico en el póntico?",o:["Perlas de retención, hilos de plástico o cera","Cianoacrilato","Separador","Laca espaciadora"],e:"Usa perlas de retención, hilos de plástico o cera para la retención del acrílico."},
+{p:"¿Con qué se fija el póntico a los pilares del puente en cera?",o:["Con cera de pegar","Con silicona","Con pines","Con yeso"],e:"Fija el póntico a los pilares utilizando cera de pegar."},
+{p:"¿Cuándo se usan pónticos con interlock o apoyos?",o:["Cuando los pilares tienen distinta capacidad retentiva o falta paralelismo","Siempre en anteriores","Solo en coronas unitarias","Cuando no hay pilares"],e:"Se usa cuando los pilares tienen diferentes capacidades retentivas o hay dificultades de paralelismo."},
+{p:"¿Con qué se pueden hacer los interlock?",o:["Con ataches de corredera tipo Ney o por microfresado","Con pines Pindex","Con bebederos","Con llaves de silicona"],e:"Se pueden hacer con ataches de corredera tipo Ney o por micro fresado."},
+{p:"¿Por qué es especialmente importante el atache de semiprecisión en la arcada inferior?",o:["Porque los molares inferiores tienden a migrar hacia mesial","Porque hay menos saliva","Porque la encía es más fina","Porque no se usa articulador"],e:"Los molares inferiores tienden a migrar a mesial con el tiempo, lo que podría desalojar el apoyo."},
+{p:"¿Cuáles son los tres principios del modelado en cera?",o:["Anatómico, funcional y estructural","Rápido, barato y bonito","Térmico, químico y físico","Vestibular, lingual y oclusal"],e:"El modelado debe respetar tres principios: anatómico, funcional y estructural."},
+{p:"¿Cuál de estos es un error común del modelado?",o:["Márgenes abiertos","Grosor uniforme","Refuerzo en conectores","Anatomía clara"],e:"Errores comunes: exceso de volumen, falta de espesor, márgenes abiertos, anatomía plana."},
+{p:"¿Para qué sirve el ribete palatino o lingual?",o:["Reforzar el patrón de cera y evitar deformaciones en el revestido y colado","Crear espacio para el cemento","Hacer de bebedero","Marcar el margen"],e:"Refuerzo estructural que aumenta la rigidez y previene deformaciones."},
+{p:"¿Cómo debe ser el ribete palatino?",o:["Fino pero resistente y continuo","Grueso e interrumpido","Solo en vestibular","De metal"],e:"Debe ser fino pero resistente, continuo y respetar la anatomía."},
+{p:"¿Qué movimientos se revisan en el articulador?",o:["Oclusión céntrica, laterales y protrusión","Solo apertura","Solo rotación","Ninguno"],e:"Se revisan oclusión céntrica, movimientos laterales y protrusión."},
+{p:"¿Cuándo es el momento ideal para corregir errores?",o:["En cera, antes del colado","Después del colado","Al cementar","Al glasear"],e:"Si se detectan errores en cera, es el momento ideal, ya que después del colado será mucho más complejo."},
+{p:"Completa: «La cera es el espejo del…»",o:["metal","yeso","paciente","articulador"],e:"La cera es el espejo del metal."}]},
+{id:"t11",ut:"Tema 3 · Preparación para el colado",titulo:"Bebederos: funciones, tipos y colocación",pags:"págs. 55-61",
+ap:[
+{t:"Preparación para el colado",r:"Se transforma la cera en metal por cera perdida. Un error puede dar porosidades, falta de metal, deformaciones, márgenes abiertos o colados incompletos."},
+{t:"Qué son los bebederos",r:"Canales de colado: conductos de cera que comunican el patrón con el crisol. Canalizan el metal, evitan burbujas, compensan contracciones y facilitan el flujo. Calibre medio en coronas, mayor en puentes; ángulo preferible de 45º."},
+{t:"Tipos y errores",r:"De cera (los más usados, 2,5-3 mm, no dejan residuos) o de plástico (macizos o huecos). Finos dan falta de metal; mal orientados, porosidades; demasiado largos, turbulencias."},
+{t:"Cómo se colocan",r:"Gota de cera con PKT y bebedero encima (no directamente sobre el patrón). En la zona de mayor espesor, lejos de los márgenes e inclinado, nunca en ángulo recto."},
+{t:"Muchos pilares",r:"En puentes largos: barra de cera, bebederos de alimentación, barra horizontal curva de distribución, unión sin tensiones y separar y volver a pegar las cofias para liberar tensiones."}],
+q:[
+{p:"¿Qué otro nombre reciben los bebederos?",o:["Canales de colado","Troqueles","Pónticos","Cofias"],e:"Los bebederos, también llamados canales de colado."},
+{p:"¿Entre qué dos elementos crean comunicación los bebederos?",o:["El patrón de cera y el crisol","El muñón y el articulador","El yeso y la silicona","El horno y el depurador"],e:"Crean una vía de comunicación entre el patrón de cera y el crisol."},
+{p:"¿Qué ángulo de entrada es preferible para los bebederos?",o:["45º","90º","0º","180º"],e:"Ángulo de entrada: preferiblemente 45º."},
+{p:"¿Qué calibre llevan los bebederos en puentes respecto a coronas unitarias?",o:["Mayor calibre","Menor calibre","El mismo siempre","No llevan bebederos"],e:"Coronas unitarias: diámetro medio. Puentes: mayor calibre."},
+{p:"¿Qué provoca un bebedero demasiado fino?",o:["Falta de metal","Turbulencias","Exceso de metal","Nada"],e:"Bebederos finos → falta de metal."},
+{p:"¿Qué provoca un exceso de longitud del bebedero?",o:["Turbulencias","Falta de metal","Mayor precisión","Menor contracción"],e:"Exceso de longitud → turbulencias."},
+{p:"¿Qué provocan los bebederos mal orientados?",o:["Porosidades","Turbulencias","Falta de revestimiento","Grietas del cilindro"],e:"Bebederos mal orientados → porosidades."},
+{p:"¿Cuál es el grosor ideal de los bebederos de cera según la clasificación?",o:["2,5 a 3 mm de diámetro","0,5 mm","6 mm","1 cm"],e:"El grosor ideal de los bebederos de cera es de 2,5 a 3 mm de diámetro."},
+{p:"¿Cómo pueden ser los bebederos de plástico?",o:["Macizos o huecos","Solo huecos","Solo de goma","Flexibles como la cera"],e:"De plástico: estos pueden ser macizos o huecos."},
+{p:"¿Dónde debe colocarse el bebedero?",o:["En la zona de mayor espesor de la cera y lejos de los márgenes","En el margen cervical","En la zona más fina","En el centro de la cara vestibular siempre"],e:"Coloca el bebedero en el lugar de mayor espesor de la cera y lejos de los márgenes."},
+{p:"¿Por qué no se coloca el bebedero directamente sobre el patrón con la espátula?",o:["Porque la espátula caliente puede causar tensiones en la cera","Porque se pierde el bebedero","Porque se mancha","Porque se rompe el muñón"],e:"La espátula caliente puede causar tensiones en la cera; se pone antes una gota de cera."},
+{p:"¿Qué ángulo hay que evitar al colocar el bebedero?",o:["El ángulo recto","45º","Cualquier inclinación","Ninguno"],e:"Evita ángulos rectos y coloca el bebedero inclinado para evitar burbujas."},
+{p:"¿Cómo debe ser la barra horizontal de distribución en puentes con muchas piezas?",o:["Curva","Recta","En zigzag","Muy fina"],e:"Esta barra debe tener una trayectoria curva."},
+{p:"¿Por qué se separan y se vuelven a pegar las cofias tras unir la barra?",o:["Para liberar tensiones y evitar deformaciones","Para ahorrar cera","Para enfriarlas","Para añadir cerámica"],e:"Ayuda a liberar cualquier tensión o deformación originada durante la unión."}]},
+
+{id:"t12",ut:"Tema 3 · Preparación para el colado",titulo:"Centro térmico, medidas y metales no nobles",pags:"págs. 62-66",
+ap:[
+{t:"Centro térmico del cilindro",r:"Zona más caliente del revestimiento al sacarlo del horno. Las piezas van fuera y los bebederos dentro, para una solidificación gradual sin rechupados. Hay que colar justo al sacar el cilindro."},
+{t:"Grosor de los bebederos",r:"Coronas individuales 2 mm, alimentación en puentes 2 mm, barra de distribución 4 mm y bebederos de inyección 3 mm."},
+{t:"Cámara de rechupado (reservorio)",r:"Deja que el metal chupe hacia dentro al enfriarse: colado compacto sin poros. A no más de 1 mm del patrón. Bolita de cera o bebederos con cámara, como los Octan. Con bebederos cortos y gruesos puede no hacer falta."},
+{t:"Longitud",r:"Distancia del patrón al fondo del cilindro: idealmente 6 mm y no más de 1 cm. En puentes de varias piezas, cilindros ovalados en lugar de redondos."},
+{t:"Metales no nobles",r:"Técnica de barra horizontal: barra de cera o plástico de unos 5 mm, que también hace de cámara de rechupado. Bebedero de entrada mínimo 5 mm, secundarios al menos 3 mm y alimentación unos 2 mm. Uniones en embudo invertido."}],
+q:[
+{p:"¿Qué es el centro térmico del cilindro?",o:["La zona más caliente del revestimiento al sacarlo del horno","El centro del horno","El crisol","La base del formador"],e:"Zona caliente dentro del cilindro que conserva más temperatura que las capas externas."},
+{p:"Respecto al centro térmico, ¿dónde deben ir las piezas y los bebederos?",o:["Piezas fuera y bebederos dentro","Piezas dentro y bebederos fuera","Ambos dentro","Ambos fuera"],e:"Piezas → fuera del centro térmico; bebederos → dentro."},
+{p:"¿Qué se evita colocando los bebederos en el centro térmico?",o:["Rechupados que causan porosidad","La expansión","El uso de revestimiento","El encerado"],e:"El metal de los bebederos se solidifica lentamente, evitando rechupados."},
+{p:"¿Cuándo se recomienda colar?",o:["Inmediatamente después de sacar el cilindro del horno","Al día siguiente","Cuando el cilindro esté frío","Antes de meterlo al horno"],e:"Es recomendable colar inmediatamente después de sacar el cilindro del horno."},
+{p:"¿Qué grosor se recomienda para la barra de distribución?",o:["4 mm","2 mm","3 mm","1 mm"],e:"Recomendaciones: barra de distribución 4 mm."},
+{p:"¿Qué grosor se recomienda para los bebederos de inyección?",o:["3 mm","2 mm","4 mm","6 mm"],e:"Bebederos de inyección: 3 mm."},
+{p:"¿Qué grosor de bebedero se recomienda en coronas individuales?",o:["2 mm","4 mm","5 mm","0,5 mm"],e:"Coronas individuales: 2 mm."},
+{p:"¿Qué otro nombre tiene la cámara de rechupado?",o:["Reservorio","Crisol","Formador","Embudo"],e:"Cámara de rechupado, también conocida como reservorio."},
+{p:"¿A qué distancia máxima del patrón debe estar la cámara de rechupado?",o:["No más de 1 mm","6 mm","1 cm","5 mm"],e:"Debe estar colocada a no más de 1 mm de la superficie del patrón."},
+{p:"¿Qué bebederos llevan la cámara de rechupado incorporada según el temario?",o:["Los bebederos Octan","Los Pindex","Los Zeiser","Los Ney"],e:"Bebederos con la cámara incorporada, como los bebederos Octan."},
+{p:"¿Cuál es la distancia ideal entre el patrón y el fondo del cilindro?",o:["6 mm, sin pasar de 1 cm","1 mm","3 cm","No importa"],e:"Idealmente 6 mm y prácticamente no debe exceder 1 cm."},
+{p:"Para puentes de varias piezas, ¿qué forma de cilindro controla mejor la expansión?",o:["Ovalada","Redonda","Cuadrada","Triangular"],e:"Se pueden usar cilindros de forma ovalada en lugar de redonda."},
+{p:"En la técnica para metales no nobles, ¿qué grosor mínimo tiene el bebedero de entrada?",o:["5 mm","2 mm","3 mm","1 mm"],e:"Bebedero de entrada: no inferior a 5 mm."},
+{p:"¿Qué forma deben tener las conexiones de los bebederos con cofias o puentes?",o:["De embudo invertido","De ángulo recto","De bola","Planas"],e:"Todas las conexiones deben tener forma de embudo invertido."}]},
+{id:"t13",ut:"Tema 3 · Preparación para el colado",titulo:"Cilindro, revestimiento y cálculo del metal",pags:"págs. 66-71",
+ap:[
+{t:"Elegir el cilindro",r:"Según el tamaño de la estructura, el número de piezas, la aleación y un margen de 5-10 mm. Si es pequeño se fractura el revestimiento; si es grande, se desperdicia material. Pueden ser metálicos (los más usados), de goma, de papel o de plástico."},
+{t:"Preparar el cilindro",r:"Limpio y con bordes intactos. Forrado con asbesto fijado con cera de pegar y mojado. Formador del crisol bien colocado. Rebajador o tensioactivo para quitar la tensión superficial de la cera, y secarlo después."},
+{t:"Revestimientos",r:"Yesoso: aleaciones de bajo punto de fusión, yeso y sílice, unos 700 ºC. Fosfatado: alto punto de fusión y metales no nobles, más de 1000 ºC. Respetar polvo/líquido; tiempo de trabajo de 5-10 min y fraguado inicial de 15-20 min."},
+{t:"Después del llenado",r:"Tras una hora de fraguado se retira el formador del crisol y se limpia el borde. En el extremo opuesto se quita la película brillante para que salgan los gases, dejando el revestimiento a ras."},
+{t:"Cálculo del metal",r:"Metal necesario = peso del patrón de cera (con bebederos) × factor de conversión del metal, más una pequeña cantidad extra por pérdidas."}],
+q:[
+{p:"¿Qué margen de seguridad se deja alrededor de la estructura al elegir el cilindro?",o:["5-10 mm","1 mm","2 cm","No hace falta margen"],e:"Espacio mínimo de seguridad: 5-10 mm."},
+{p:"¿Qué pasa si el cilindro es demasiado pequeño?",o:["Se fractura el revestimiento","Se desperdicia material","Sale más preciso","Se enfría antes"],e:"Un cilindro demasiado pequeño genera fracturas del revestimiento."},
+{p:"¿Qué cilindros son los más utilizados?",o:["Los metálicos (acero o acero al níquel)","Los de goma","Los de papel","Los de plástico"],e:"Metálicos: los más comúnmente utilizados por su resistencia y durabilidad."},
+{p:"¿Para qué se forra el cilindro metálico con asbesto?",o:["Para permitir la expansión del revestimiento","Para que no se oxide","Para aislar el calor del técnico","Para pegar los bebederos"],e:"Para permitir la expansión del revestimiento se forra el interior con asbesto."},
+{p:"¿Qué se hace con el asbesto antes de llenar el cilindro?",o:["Fijarlo con cera de pegar y sumergirlo unos minutos en agua","Calentarlo al rojo","Pintarlo con laca","Quitarlo"],e:"Fijar el asbesto con cera de pegar y sumergirlo en agua unos minutos."},
+{p:"¿Para qué se usa el rebajador o agente tensioactivo?",o:["Reducir la tensión superficial para que el revestimiento fluya sin burbujas","Endurecer la cera","Separar yeso de yeso","Pulir el metal"],e:"Reducen la tensión superficial del agua y la cera, evitando burbujas."},
+{p:"¿Qué pasa si no se elimina la tensión superficial?",o:["Aparecen burbujas, se pierden detalles y los márgenes son imprecisos","El colado sale más rápido","Nada","El cilindro se funde"],e:"Si no se elimina: aparecen burbujas, se pierden detalles, márgenes imprecisos."},
+{p:"¿Qué revestimiento se usa con aleaciones de alto punto de fusión y metales no nobles?",o:["Fosfatado","Yesoso","De alginato","De silicona"],e:"Revestimiento fosfatado: aleaciones de alto punto de fusión y metales no nobles."},
+{p:"¿Qué temperatura máxima aproximada soporta el revestimiento yesoso según este apartado?",o:["700 ºC","300 ºC","1100 ºC","1500 ºC"],e:"Revestimiento yesoso: temperatura máxima aproximada 700 ºC."},
+{p:"¿Qué provoca una mezcla de revestimiento demasiado líquida?",o:["Reduce su resistencia","Provoca burbujas","Aumenta la resistencia","No afecta"],e:"Una mezcla demasiado líquida reduce la resistencia del revestimiento."},
+{p:"¿Cuál es el tiempo de fraguado inicial del revestimiento?",o:["15-20 minutos","1-2 minutos","Una hora","24 horas"],e:"Tiempo de fraguado inicial: 15-20 minutos."},
+{p:"¿Cuándo se retira el formador del crisol?",o:["Después de una hora de fraguado","Nada más verter","Tras 5 minutos","Después del colado"],e:"Después de una hora de fraguado se retira el formador del crisol."},
+{p:"¿Por qué se quita la película brillante del extremo opuesto del cilindro?",o:["Para facilitar la salida de gases durante el colado","Para que brille el metal","Para marcar el cilindro","Para que pese menos"],e:"Facilita la salida de gases durante el proceso de colado."},
+{p:"¿Cómo se calcula el metal necesario?",o:["Peso del patrón de cera × factor de conversión del metal","Peso del cilindro ÷ 2","Volumen del revestimiento × 3","A ojo"],e:"Metal necesario = peso del patrón de cera × factor de conversión del metal."}]},
+
+{id:"t14",ut:"Tema 3 · Preparación para el colado",titulo:"Errores frecuentes en el colado",pags:"págs. 71-74",
+ap:[
+{t:"Deformaciones",r:"Cambios en la forma de la cera o del negativo. Causas: manipular demasiado la cera, aleación o temperatura incorrectas, desajustes al fraguar. Se ven márgenes desalineados. Prevención: suavidad y verificar antes del horno."},
+{t:"Burbujas o porosidades",r:"Causas: revestimiento con aire, metal vertido rápido o frío, falta de vibración. Se ven hoyos o se oye un sonido hueco al golpear. Prevención: mezclar al vacío y colar a la temperatura correcta y de forma continua."},
+{t:"Grietas",r:"Causas: choque térmico por horno demasiado caliente, capas desiguales o húmedas, metal sobrecalentado. Prevención: precalentar poco a poco, capas uniformes bien secas y evitar cambios bruscos de temperatura."},
+{t:"Desajustes marginales",r:"La prótesis no asienta y deja holguras. Causas: contracción del metal sin compensar por la expansión, proporciones polvo/líquido erróneas, mover el cilindro. Prevención: controlar proporciones y tiempos y no mover el cilindro."}],
+q:[
+{p:"¿Cuál es una causa común de deformación de la estructura?",o:["Manipulación excesiva de la cera","Mezclar al vacío","Precalentar despacio","Usar cilindro ovalado"],e:"Causas: manipulación excesiva de la cera, aleación o temperatura incorrectas, desajustes en el fraguado."},
+{p:"¿Cómo se detecta una deformación?",o:["Márgenes desalineados con el modelo maestro","Sonido hueco","Superficie brillante","Color oscuro"],e:"Se detecta por márgenes desalineados o curvaturas irregulares."},
+{p:"¿Qué indica un sonido hueco al golpear ligeramente la pieza metálica?",o:["Burbujas o porosidades","Una grieta del cilindro","Un buen colado","Desajuste marginal"],e:"Cómo se detectan las porosidades: superficie rugosa o sonido hueco al golpear."},
+{p:"¿Cuál es una causa de burbujas o porosidades?",o:["Verter el metal demasiado rápido o a baja temperatura","Precalentar gradualmente","Usar separador","Rebajar el troquel"],e:"Causas: burbujas en el revestimiento, metal vertido demasiado rápido o a baja temperatura, falta de vibración."},
+{p:"¿Cómo se previenen las porosidades?",o:["Mezclando el revestimiento al vacío y colando a la temperatura correcta","Calentando más la cera","Usando más separador","Golpeando el cilindro"],e:"Prevención: mezclar al vacío y colar a temperatura correcta y de forma continua."},
+{p:"¿Qué causa grietas por choque térmico?",o:["Meter el cilindro en un horno demasiado caliente","Dejar fraguar una hora","Usar asbesto","Usar bebederos de cera"],e:"Choque térmico al introducir el cilindro en horno demasiado caliente."},
+{p:"¿Cómo se previenen las grietas?",o:["Precalentando el horno gradualmente y evitando cambios bruscos de temperatura","Subiendo rápido la temperatura","Usando revestimiento húmedo","Sobrecalentando el metal"],e:"Prevención: precalentar gradualmente, capas uniformes bien secas, evitar cambios bruscos."},
+{p:"¿Qué es un desajuste marginal?",o:["Que la prótesis no encaja bien y deja huecos u holguras","Una grieta en el metal","Una burbuja en oclusal","Un color incorrecto"],e:"La prótesis no encaja perfectamente sobre el muñón, dejando huecos u holguras."},
+{p:"¿Cuál es una causa de desajuste marginal?",o:["Contracción del metal no compensada por la expansión del revestimiento","Usar cilindro metálico","Usar bebederos de 2 mm","Pulir el póntico"],e:"Causas: contracción no compensada, error de proporciones polvo/líquido, movimiento del cilindro."},
+{p:"¿Qué ayuda a prevenir el desajuste marginal?",o:["Mantener el cilindro estable durante el proceso","Mover el cilindro al fraguar","Cambiar la proporción a ojo","Colar con el cilindro frío"],e:"Prevención: controlar proporciones y tiempos, mantener el cilindro estable, verificar el negativo."},
+{p:"¿Qué puede causar un metal sobrecalentado?",o:["Expansión excesiva y fisuración","Mejor ajuste","Menos burbujas","Más brillo"],e:"Metal sobrecalentado que causa expansión excesiva y fisuración."}]},
+
+{id:"t15",ut:"Tema 4 · Técnica de cera perdida",titulo:"Revestimientos según el metal",pags:"págs. 75-78",
+ap:[
+{t:"Para qué sirven",r:"Rodean la cera en el cilindro, aguantan altas temperaturas sin deformarse y forman el molde exacto. Cada aleación funde a una temperatura distinta. Uno incorrecto da deformaciones, colados incompletos, grietas, desajustes o porosidades."},
+{t:"Yeso",r:"Yeso + sílice (cuarzo o cristobalita), 700-750 ºC. Para metales nobles y bajo punto de fusión (oro). Preciso, fácil y barato, pero con poca resistencia térmica y no apto para no nobles."},
+{t:"Fosfatado",r:"Fosfatos + sílice + óxido de magnesio, 1.000-1.100 ºC. Para cromo-cobalto, cromo-níquel, metal-cerámica y estructuras extensas. Resistente y con expansión controlada, pero más caro y sensible a las proporciones."},
+{t:"Silicatado (etil silicato)",r:"Silicatos líquidos + sílice, más de 1.100 ºC. Para procesos industriales, aleaciones especiales y estructuras grandes. Muy estable, pero complejo de manejar y con vapores tóxicos sin ventilación."},
+{t:"Uso e inclusión",r:"Proporción exacta, mezcla al vacío, tiempo de trabajo limitado, expansión que compense la contracción y nunca húmedo al horno. Fraguado de unos 20-40 min. Verter despacio, vibrar suave y no mover."}],
+q:[
+{p:"¿Qué revestimiento se usa para metales nobles como el oro?",o:["A base de yeso","Fosfatado","Silicatado","Ninguno"],e:"Metales nobles → yeso → baja temperatura → alta precisión."},
+{p:"¿Cuál es la composición del revestimiento fosfatado?",o:["Fosfatos + sílice + óxido de magnesio","Yeso + sílice","Silicatos líquidos + sílice","Cera + yeso"],e:"Composición: fosfatos + sílice + óxido de magnesio."},
+{p:"¿Qué temperatura máxima aproximada soporta el revestimiento fosfatado?",o:["1.000-1.100 ºC","700-750 ºC","Más de 1.500 ºC","300 ºC"],e:"Temperatura máxima aproximada: 1.000-1.100 ºC."},
+{p:"¿Qué temperatura máxima tiene el revestimiento a base de yeso en el Tema 4?",o:["700-750 ºC","1.000-1.100 ºC","Más de 1.100 ºC","500 ºC"],e:"Revestimiento a base de yeso: 700-750 ºC."},
+{p:"¿Para qué aleaciones está indicado el revestimiento fosfatado?",o:["Cromo-cobalto y cromo-níquel","Solo oro","Solo plata","Ninguna metálica"],e:"Indicado: aleaciones cromo-cobalto y cromo-níquel, metal-cerámica, estructuras extensas."},
+{p:"¿Qué revestimiento soporta más de 1.100 ºC y se usa en grandes estructuras?",o:["Silicatado (etil silicato)","Yesoso","Fosfatado","Alginato"],e:"Grandes estructuras → silicatado → muy alta temperatura."},
+{p:"¿Cuál es una desventaja del revestimiento silicatado?",o:["Mayor toxicidad de vapores sin ventilación","Poca resistencia térmica","Solo sirve para oro","Muy barato"],e:"Desventajas: manipulación compleja, uso menos frecuente, vapores tóxicos sin ventilación."},
+{p:"¿Cuál es una desventaja del revestimiento a base de yeso?",o:["Baja resistencia térmica y no apto para metales no nobles","Es muy caro","Es tóxico","Es difícil de manipular"],e:"Desventajas: baja resistencia térmica, no apto para no nobles, riesgo de fractura."},
+{p:"¿Qué sílice puede llevar el revestimiento a base de yeso?",o:["Cuarzo o cristobalita","Óxido de magnesio","Silicato líquido","Alcohol"],e:"Composición: yeso + sílice (cuarzo o cristobalita)."},
+{p:"¿Cómo se recomienda mezclar el revestimiento?",o:["Al vacío","A mano con prisa","Con agua caliente","Sin medir"],e:"Mezclado: se recomienda mezclado al vacío para evitar burbujas."},
+{p:"¿Qué debe hacer la expansión del revestimiento?",o:["Compensar la contracción del metal al enfriar","Aumentar la contracción","Nada","Fundir la cera"],e:"Expansión: debe compensar la contracción del metal al enfriar."},
+{p:"¿Cuál es una regla del secado del revestimiento?",o:["Nunca introducirlo húmedo al horno","Meterlo siempre húmedo","Secarlo con llama","Mojarlo antes del horno"],e:"Secado: nunca introducir húmedo al horno."},
+{p:"¿Cuál de estos es un paso correcto de la inclusión en revestimiento?",o:["Vibrar suavemente y verter lentamente","Golpear el cilindro","Verter de golpe","Mover el cilindro al fraguar"],e:"Pasos: preparar sin burbujas, vibrar suavemente, verter lentamente, evitar desplazamientos, dejar fraguar sin mover."}]},
+
+{id:"t16",ut:"Tema 4 · Técnica de cera perdida",titulo:"Negativo, hornos y seguridad",pags:"págs. 79-83",
+ap:[
+{t:"El negativo",r:"Molde refractario sacado de la estructura encerada. Al calentar el cilindro la cera se funde y sale por los bebederos, dejando un molde negativo exacto que luego ocupa el metal: es la técnica de cera perdida."},
+{t:"Horno y depurador",r:"Precalentamiento de unos 30-60 min según el tamaño, para expandir el revestimiento y evaporar la cera. El depurador o extractor se enciende antes que el horno y funciona todo el proceso, porque la cera quemada da humos tóxicos."},
+{t:"Fases del calentamiento",r:"1) Precalentamiento gradual (10-15 min). 2) Evaporación de la cera. 3) Secado final. 4) Estabilización térmica. Subir rápido causa grietas y quedarse corto deja restos de cera y porosidades."},
+{t:"Colocación y control",r:"Revisar el cilindro, centrarlo sin tocar paredes ni otros cilindros y activar el programa. Cilindros pequeños, menos tiempo y grandes, más. Comprobar antes y después que no hay grietas y que los bebederos están intactos."},
+{t:"Seguridad y método",r:"Hornos en zona ventilada y zona de calor señalizada. Guantes ignífugos, gafas, manga larga no sintética y no acercar la cara al abrir. El negativo perfecto es la base del éxito en el colado."}],
+q:[
+{p:"¿Qué es el negativo de la estructura?",o:["El molde refractario obtenido de la estructura encerada","La cera sobrante","El modelo de yeso","La llave de silicona"],e:"Es el molde refractario que se obtiene de la estructura encerada y se usa para colar."},
+{p:"¿En qué se basa la técnica de cera perdida?",o:["En sustituir la cera por metal fundido","En sustituir el yeso por cera","En pegar el metal con cera","En fundir el revestimiento"],e:"Se basa en sustituir la cera por metal fundido, respetando todos los detalles."},
+{p:"¿Por dónde se elimina la cera al calentar el cilindro?",o:["A través de los bebederos","Por el fondo del cilindro","Por el asbesto","No se elimina"],e:"La cera se funde y se elimina a través de los bebederos."},
+{p:"¿Cuánto dura generalmente el precalentamiento según el tamaño del cilindro?",o:["30-60 minutos","5 minutos","4 horas","24 horas"],e:"Tiempo de precalentamiento: generalmente 30-60 min según el tamaño del cilindro."},
+{p:"¿Cuándo debe activarse el depurador de humos?",o:["Antes de encender el horno","Al final del proceso","Solo si hay humo visible","Nunca"],e:"Debe activarse antes de encender el horno y mantener el flujo todo el proceso."},
+{p:"¿Cuánto dura la fase de precalentamiento gradual?",o:["10-15 minutos","1-2 minutos","60-90 minutos","No tiene tiempo"],e:"Precalentamiento gradual: evita choque térmico; tiempo 10-15 min."},
+{p:"¿Qué ocurre si se sube la temperatura demasiado rápido?",o:["Grietas en el revestimiento","Residuos de cera","Mejor colado","Nada"],e:"Subir la temperatura demasiado rápido → grietas en el revestimiento."},
+{p:"¿Qué ocurre si se mantiene poco tiempo en el horno?",o:["Residuos de cera y porosidades","Grietas","Exceso de expansión","Metal quemado"],e:"Mantener poco tiempo → residuos de cera, porosidades."},
+{p:"¿Cómo debe colocarse el cilindro en el horno?",o:["Centrado y sin tocar las paredes ni otros cilindros","Pegado a la pared","Encima de otro cilindro","Tumbado en la puerta"],e:"Colocar centrado; el cilindro no debe tocar las paredes ni otros cilindros."},
+{p:"¿Qué tiempo necesita un cilindro grande respecto a uno pequeño?",o:["Más tiempo","Menos tiempo","El mismo","No se mete al horno"],e:"Cilindros pequeños: menor tiempo. Cilindros grandes: mayor tiempo."},
+{p:"¿Qué ropa se recomienda al trabajar con el horno?",o:["Manga larga y no sintética","Manga corta","Ropa sintética","Da igual"],e:"Mantener ropa adecuada: manga larga, no sintética."},
+{p:"Si el cilindro tiene defectos antes del colado, ¿qué se hace?",o:["Desecharlo o repararlo antes del colado","Colar igualmente","Enfriarlo con agua","Pintarlo"],e:"Si hay defectos: desechar o reparar antes del colado."},
+{p:"¿Cuál es la última fase del calentamiento antes de colar?",o:["Estabilización térmica","Precalentamiento","Evaporación","Encerado"],e:"Fases: precalentamiento, evaporación, secado final y estabilización térmica."}]}
+];
+
+</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='estructuras-metalicas-fija-v1';
+let S={sel:TEMAS.map(t=>t.id),fallos:[],stats:{}};
+try{const o=JSON.parse(localStorage.getItem(KEY)||'null');if(o)S=Object.assign(S,o)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ALL=[];TEMAS.forEach(t=>t.q.forEach((q,i)=>ALL.push({id:t.id+'-'+i,tema:t.id,...q})));
+const tit=id=>TEMAS.find(t=>t.id===id).titulo;
+
+// tabs
+const show=v=>{document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));$('#v-res').hidden=v!=='res';$('#v-test').hidden=v!=='test';window.scrollTo(0,0)};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>show(b.dataset.v));
+
+// resúmenes
+function renderTemas(){let ut='',h='';
+  TEMAS.forEach(t=>{if(t.ut!==ut){ut=t.ut;h+=`<div class="ut">${esc(ut)}</div>`}
+    const st=S.stats[t.id];const pct=st&&st.n?Math.round(st.ok/st.n*100)+'% bien':t.q.length+' T';
+    h+=`<details class="tema"><summary><span>${esc(t.titulo)}</span><span class="small">${esc(t.pags)} · ${pct}</span></summary><div class="body">${t.ap.map(a=>`<div class="ap"><strong>${esc(a.t)}</strong><p>${esc(a.r)}</p></div>`).join('')}
+    <div class="row" style="margin-top:14px"><button class="btn" data-t="${t.id}">Test de este tema</button></div></div></details>`});
+  $('#temas').innerHTML=h;
+  $('#temas').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{S.sel=[b.dataset.t];save();renderChips();show('test');start()});
+  const tot=Object.values(S.stats).reduce((a,s)=>({n:a.n+s.n,ok:a.ok+s.ok}),{n:0,ok:0});
+  $('#progreso').textContent=tot.n?`Llevas ${tot.n} respuestas, ${Math.round(tot.ok/tot.n*100)}% bien`:`${ALL.length} preguntas en total`;
+}
+
+// test setup
+let nQ=20,order='mix',quiz=null;
+function renderChips(){$('#chips').innerHTML=TEMAS.map(t=>`<label class="chip ${S.sel.includes(t.id)?'on':''}"><input type="checkbox" value="${t.id}" ${S.sel.includes(t.id)?'checked':''}>${esc(t.titulo)}</label>`).join('');
+  $('#chips').querySelectorAll('input').forEach(c=>c.onchange=()=>{S.sel=[...$('#chips').querySelectorAll('input:checked')].map(x=>x.value);save();renderChips()});
+  $('#fallos').hidden=!S.fallos.length;$('#fallos').textContent=`Repasar mis fallos (${S.fallos.length})`}
+$('#todos').onclick=()=>{S.sel=TEMAS.map(t=>t.id);save();renderChips()};
+$('#ninguno').onclick=()=>{S.sel=[];save();renderChips()};
+const seg=(id,cb)=>$(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{$(id).querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(b)});
+seg('#nseg',b=>nQ=b.textContent==='Todas'?9999:+b.textContent);seg('#oseg',b=>order=b.dataset.o);
+
+function build(pool){
+  let qs=shuffle(pool.slice()).slice(0,nQ);
+  if(order==='tema'){const idx=id=>TEMAS.findIndex(t=>t.id===id);qs.sort((a,b)=>idx(a.tema)-idx(b.tema))}
+  return qs.map(q=>({...q,ops:shuffle(q.o.map((o,i)=>({o,ok:i===0})))}));
+}
+function start(pool){
+  pool=pool||ALL.filter(q=>S.sel.includes(q.tema));
+  if(!pool.length){$('#aviso').textContent='Marca al menos un tema.';return}
+  $('#aviso').textContent='';quiz={qs:build(pool),i:0,ans:[]};$('#setup').hidden=true;$('#quiz').hidden=false;renderQ();
+}
+$('#go').onclick=()=>start();
+$('#fallos').onclick=()=>start(ALL.filter(q=>S.fallos.includes(q.id)));
+
+function renderQ(){
+  const {qs,i}=quiz;if(i>=qs.length)return end();
+  const q=qs[i],ok=quiz.ans.filter(a=>a.ok).length;
+  $('#quiz').innerHTML=`<div class="row" style="justify-content:space-between"><span class="small">Pregunta ${i+1} de ${qs.length}</span><span class="small">Aciertos: ${ok}</span></div>
+  <div class="bar"><i style="width:${i/qs.length*100}%"></i></div><span class="qtag">${esc(tit(q.tema))}</span>
+  <h2 style="font-size:21px">${esc(q.p)}</h2>
+  <div class="opts">${q.ops.map((o,k)=>`<button class="opt" data-k="${k}"><b>${'ABCD'[k]}</b><span>${esc(o.o)}</span></button>`).join('')}</div>
+  <div id="after" hidden><div class="expl" id="ex"></div><div class="row"><button class="btn" id="next">${i+1<qs.length?'Siguiente':'Ver nota'}</button><button class="btn ghost" id="salir">Salir</button></div></div>`;
+  $('#quiz').querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(+b.dataset.k));
+}
+function answer(k){
+  const q=quiz.qs[quiz.i],ok=q.ops[k].ok;quiz.ans.push({ok,q});
+  const st=S.stats[q.tema]||(S.stats[q.tema]={n:0,ok:0});st.n++;if(ok)st.ok++;
+  S.fallos=S.fallos.filter(f=>f!==q.id);if(!ok)S.fallos.push(q.id);save();
+  $('#quiz').querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true;if(q.ops[j].ok)b.classList.add('right');else if(j===k)b.classList.add('wrong')});
+  $('#ex').innerHTML=`<strong>${ok?'¡Bien!':'Casi. La buena es la verde.'}</strong> `;$('#ex').append(q.e);
+  $('#after').hidden=false;$('#next').onclick=()=>{quiz.i++;renderQ()};$('#salir').onclick=()=>{quiz.i=quiz.qs.length;renderQ()};
+  $('#next').scrollIntoView({block:'nearest',behavior:'smooth'});
+}
+function end(){
+  const a=quiz.ans,n=a.length,ok=a.filter(x=>x.ok).length;
+  if(!n){back();return}
+  const by={};a.forEach(x=>{const t=x.q.tema;by[t]=by[t]||{n:0,ok:0};by[t].n++;if(x.ok)by[t].ok++});
+  const f=a.filter(x=>!x.ok);
+  $('#quiz').innerHTML=`<h2>Tu nota</h2><div class="big">${(ok/n*10).toFixed(1).replace('.',',')}</div><p class="small">${ok} de ${n} bien</p>
+  ${Object.entries(by).map(([t,v])=>`<div class="stat"><span>${esc(tit(t))}</span><span class="small">${v.ok}/${v.n}</span></div><div class="bar"><i style="width:${v.ok/v.n*100}%"></i></div>`).join('')}
+  ${f.length?`<h3 style="margin-top:18px">Repasa estas</h3>${f.map(x=>`<div class="ap"><strong>${esc(x.q.p)}</strong><p>${esc(x.q.o[0])}</p></div>`).join('')}`:'<p>¡Todas bien! 🎉</p>'}
+  <div class="row" style="margin-top:18px">${f.length?'<button class="btn" id="rf">Otra vez solo con los fallos</button>':''}<button class="btn ghost" id="otro">Otro test</button></div>`;
+  if(f.length)$('#rf').onclick=()=>start(f.map(x=>x.q));
+  $('#otro').onclick=back;renderTemas();
+}
+function back(){$('#quiz').hidden=true;$('#setup').hidden=false;renderChips()}
+
+// pomodoro
+let pm={work:true,left:1500,t:null,n:0},ac=null;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const pdraw=()=>{$('#ptime').textContent=fmt(pm.left);$('#pomoBtn').textContent=fmt(pm.left);$('#pmode').textContent=pm.work?'A estudiar':'Descanso';$('#pgo').textContent=pm.t?'Pausa':'Empezar';$('#pomoBtn').style.background=pm.work?'#ff6b5a':'#11865a'};
+const beep=()=>{try{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.2,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+1.2);o.start();o.stop(ac.currentTime+1.2)}catch(e){}try{navigator.vibrate&&navigator.vibrate([300,100,300])}catch(e){}};
+const tick=()=>{if(--pm.left>0)return pdraw();beep();if(pm.work){pm.n++;pm.work=false;pm.left=pm.n%4?300:900}else{pm.work=true;pm.left=1500}pdraw()};
+$('#pomoBtn').onclick=()=>{const p=$('#pomo');p.hidden=!p.hidden;$('#pomoBtn').setAttribute('aria-expanded',!p.hidden)};
+$('#pgo').onclick=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}if(pm.t){clearInterval(pm.t);pm.t=null}else pm.t=setInterval(tick,1000);pdraw()};
+$('#preset').onclick=()=>{clearInterval(pm.t);pm={work:true,left:1500,t:null,n:0};pdraw()};
+
+renderTemas();renderChips();pdraw();
+}
+</script>
+</body>
+</html>
